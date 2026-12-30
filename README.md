@@ -1,1 +1,16 @@
-# breast-board
+# Breast Guideline & Journal Board
+
+乳房外科、乳房腫瘤、乳房放射的最新指引與期刊文章：https://cxrfile39-cell.github.io/breast-board/
+
+| 檔案 | 內容 | 更新方式 |
+|---|---|---|
+| `index.html` | 網頁本體 | 改版時才動 |
+| `data.json` | 各主題重點指引（含一句繁中重點）與搜尋關鍵字、期刊 | 每週一由 Claude 排程更新 |
+| `feed.json`、`abstracts.json` | PubMed 最新文章與摘要 | GitHub Actions 每天自動產生，不要手改 |
+| `scripts/build_feed.mjs` | 查詢 PubMed 的程式 | |
+
+- Secret `NCBI_API_KEY`（選用）：Settings → Secrets and variables → Actions；沒有也能跑，只是較慢。
+- 乳房限定詞與四區查詢式同時寫在 `index.html` 與 `scripts/build_feed.mjs`，修改時兩邊要一致。
+- 內容為篩選整理，請以原文為準，不構成臨床建議。
+
+製作者：JH CHIU MD，以 Claude 協助開發

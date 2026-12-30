@@ -1,0 +1,1233 @@
+{
+ "latest": "2026-12-30",
+ "updated": "2026-12-30 11:53",
+ "groups": [
+  [
+   "surg",
+   "乳房外科 Breast Surgery"
+  ],
+  [
+   "onc",
+   "乳房腫瘤 Breast Oncology"
+  ],
+  [
+   "rad",
+   "乳房放射 Breast Radiology & Radiotherapy"
+  ]
+ ],
+ "gen": [
+  "Breast",
+  "Breast Cancer Res Treat",
+  "Breast Cancer Res",
+  "NPJ Breast Cancer",
+  "Clin Breast Cancer",
+  "J Clin Oncol",
+  "Lancet Oncol",
+  "Ann Oncol",
+  "JAMA Oncol",
+  "N Engl J Med",
+  "Lancet",
+  "JAMA"
+ ],
+ "panels": [
+  {
+   "grp": "surg",
+   "id": "bcs",
+   "name": "Breast-Conserving Surgery 乳房保留手術",
+   "q": "(\"breast-conserving\"[tiab] OR \"breast conserving\"[tiab] OR lumpectom*[tiab] OR \"partial mastectomy\"[tiab] OR re-excision[tiab] OR \"surgical margin*\"[tiab] OR \"resection margin*\"[tiab] OR localization[ti])",
+   "j": [
+    "Ann Surg Oncol",
+    "Eur J Surg Oncol",
+    "JAMA Surg",
+    "Br J Surg"
+   ],
+   "g": [
+    {
+     "w": "2026-12-30",
+     "d": "2026-11",
+     "k": "Meta-analysis",
+     "o": "Eur J Surg Oncol",
+     "t": "Margin positivity and re-excision after breast-conserving surgery following neoadjuvant chemotherapy: A systematic review and meta-analysis",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42790237/",
+     "p": "術前化療後保乳的切緣陽性率（tumour on ink）合併為 9.7%，與先手術者相近；再切除率 14.0% 但各研究差異大，殘留 DCIS 與小葉癌風險較高。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-10",
+     "k": "RCT",
+     "o": "Breast",
+     "t": "Minimal incision-assisted endoscopic versus conventional open breast-conserving surgery: A multicentre randomized clinical trial",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42497645/",
+     "p": "多中心 RCT：小切口內視鏡輔助保乳的疤痕與乳房滿意度優於傳統開放手術，手術時間與併發症無顯著差異；追蹤中位數 30 個月，長期腫瘤結果仍待觀察。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-09",
+     "k": "Consensus",
+     "o": "Lancet Oncol",
+     "t": "Local management of second ipsilateral breast cancer events after primary breast-conserving therapy: an international Delphi consensus",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42526471/",
+     "p": "國際 Delphi 共識：保乳後同側再發，選擇適合的病人可再次保乳；兩次手術間隔 ≥60 個月、低風險、luminal 型較合適，HER2 陽性或三陰性並非絕對禁忌。"
+    }
+   ]
+  },
+  {
+   "grp": "surg",
+   "id": "mast",
+   "name": "Mastectomy 全乳切除與微創手術",
+   "q": "(mastectom*[tiab] OR \"nipple-sparing\"[tiab] OR \"robotic mastectomy\"[tiab] OR ((robot*[ti] OR endoscop*[ti]) AND breast[ti]))",
+   "j": [
+    "Ann Surg Oncol",
+    "Eur J Surg Oncol",
+    "JAMA Surg",
+    "Ann Surg"
+   ],
+   "g": [
+    {
+     "w": "2026-12-30",
+     "d": "2026-10",
+     "k": "RCT",
+     "o": "Ann Surg Oncol",
+     "t": "A Prospective, Multicenter Randomized Controlled Trial (RCT) of the da Vinci SP® Surgical System versus Open Surgery in Nipple-Sparing Mastectomy (NSM) Procedures for Patients with Breast Cancer",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42463607/",
+     "p": "單孔達文西（SP）與開放式乳頭保留全乳切除的多中心 RCT：安全性與切緣結果相近，機器手術時間較長（141.6 vs 83.9 分鐘）。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-07",
+     "k": "Guideline",
+     "o": "AGO · Eur J Surg Oncol",
+     "t": "AGO Breast Committee recommendations for the surgical therapy of breast cancer: Working Group on Gynecologic Cancers (AGO) update 2026",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42173036/",
+     "p": "德國 AGO 2026 外科建議：重點為部分病人省略前哨淋巴結切片，以及術前化療後由 cN+ 轉為 ycN0 者以標靶腋下切除（TAD）為首選。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-05",
+     "k": "Meta-analysis",
+     "o": "BMC Surg",
+     "t": "Robotic versus conventional nipple-sparing mastectomy in early breast cancer: a systematic review and meta-analysis",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42067887/",
+     "p": "機器人乳頭保留全乳切除未見短期安全性或切緣較差，但多為回溯性研究、追蹤短，證據量仍不足。"
+    }
+   ]
+  },
+  {
+   "grp": "surg",
+   "id": "recon",
+   "name": "Oncoplastic & Reconstruction 整形與重建",
+   "q": "(oncoplastic[tiab] OR \"breast reconstruction\"[tiab] OR \"breast implant*\"[tiab] OR prepectoral[tiab] OR \"acellular dermal matrix\"[tiab] OR \"DIEP\"[tiab] OR \"BIA-ALCL\"[tiab])",
+   "j": [
+    "Plast Reconstr Surg",
+    "J Plast Reconstr Aesthet Surg",
+    "Aesthet Surg J",
+    "Ann Surg Oncol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-30",
+     "d": "2026-12",
+     "k": "Consensus",
+     "o": "International Breastics Working Group · Eur J Surg Oncol",
+     "t": "Intraoperative core competencies in oncoplastic breast surgery: Recommendations from the international breastics Working Group",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43002851/",
+     "p": "整形保乳手術「術中」核心能力建議：涵蓋標記定位、切除與檢體定向、容積移位／補充技術、術中切緣評估與轉介時機。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-11",
+     "k": "Consensus",
+     "o": "International Breastics Working Group · Eur J Surg Oncol",
+     "t": "Preoperative core competencies in oncoplastic breast surgery: Recommendations from the international breastics working group",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42748583/",
+     "p": "整形保乳手術「術前」核心能力建議：統整知情同意、ERAS 準備與紀錄原則，作為訓練課程的第一部分。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-03",
+     "k": "RCT",
+     "o": "Plast Reconstr Surg",
+     "t": "Two-Stage Prepectoral Breast Reconstruction with and without Acellular Dermal Matrix: A Cluster-Randomized Noninferiority Trial",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41811168/",
+     "p": "兩階段胸前（prepectoral）重建：使用 ADM 的 90 天重大併發症不劣於未使用 ADM（13.2% vs 13.1%），疼痛與 BREAST-Q 相近。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2025-11",
+     "k": "Consensus",
+     "o": "EURAPS · J Plast Reconstr Aesthet Surg",
+     "t": "2024 EURAPS Expert Consensus on breast implant associated-anaplastic large cell lymphoma",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40975702/",
+     "p": "義乳相關間變性大細胞淋巴瘤（BIA-ALCL）專家共識：粗糙面義乳的盛行率高於過去認知，全囊切除可依個別風險考慮作為降風險處置。"
+    }
+   ]
+  },
+  {
+   "grp": "surg",
+   "id": "axilla",
+   "name": "Axilla & SLNB 腋下手術",
+   "q": "(axilla*[tiab] OR \"sentinel lymph node*\"[tiab] OR \"sentinel node*\"[tiab] OR SLNB[tiab] OR \"targeted axillary dissection\"[tiab])",
+   "j": [
+    "Ann Surg Oncol",
+    "Eur J Surg Oncol",
+    "JAMA Surg",
+    "Br J Surg"
+   ],
+   "g": [
+    {
+     "w": "2026-12-30",
+     "d": "2026-11",
+     "k": "Consensus",
+     "o": "Eur J Surg Oncol",
+     "t": "International consensus on axillary staging after neoadjuvant chemotherapy in node-positive breast cancer",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42259722/",
+     "p": "術前化療後腋下分期國際共識：cN1 且反應良好者首選 TAD；標記一顆病理證實的淋巴結即可，且須切除所有前哨與可觸及異常淋巴結。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-07",
+     "k": "Clinical Trial",
+     "o": "JAMA Surg",
+     "t": "Sentinel Lymph Node Biopsy for Patients With cN1 HR+/HER2- Breast Cancer and Palpable Adenopathy: A Nonrandomized Clinical Trial",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42090164/",
+     "p": "cN1 且可觸及淋巴結的 HR+/HER2− 病人先手術做 SLNB 可行：76% 只做 SLNB；須一併切除可觸及淋巴結以降低偽陰性。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2025-05",
+     "k": "Guideline",
+     "o": "ASCO · J Clin Oncol",
+     "t": "Sentinel Lymph Node Biopsy in Early-Stage Breast Cancer: ASCO Guideline Update",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40209128/",
+     "p": "停經、≥50 歲、腫瘤 ≤2 cm、第 1–2 級、HR+/HER2−、腋下超音波陰性且接受保乳治療者，不建議常規做前哨淋巴結切片。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2025-03",
+     "k": "RCT",
+     "o": "N Engl J Med",
+     "t": "Axillary Surgery in Breast Cancer - Primary Results of the INSEMA Trial",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/39665649/",
+     "p": "INSEMA：cN0、T1–T2 保乳病人省略前哨淋巴結切片，6 年追蹤結果不劣於手術組（HR 0.91），淋巴水腫與手臂症狀較少。"
+    }
+   ]
+  },
+  {
+   "grp": "surg",
+   "id": "benign",
+   "name": "Benign & High-Risk Lesions 良性與高風險病灶",
+   "q": "(\"atypical ductal hyperplasia\"[tiab] OR \"lobular neoplasia\"[tiab] OR \"flat epithelial atypia\"[tiab] OR \"B3 lesion*\"[tiab] OR papilloma*[tiab] OR \"radial scar\"[tiab] OR fibroadenoma*[tiab] OR phyllodes[tiab] OR mastitis[tiab] OR \"nipple discharge\"[tiab])",
+   "j": [
+    "Ann Surg Oncol",
+    "Breast J",
+    "J Breast Imaging",
+    "Histopathology"
+   ],
+   "g": [
+    {
+     "w": "2026-12-30",
+     "d": "2026-12",
+     "k": "Original",
+     "o": "Ann R Coll Surg Engl",
+     "t": "Controversies and consensus: multidisciplinary approaches to symptomatic B3 breast lesions",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43196597/",
+     "p": "症狀性 B3 病灶回溯研究：粗針切片後 9.12% 升級為惡性；有異型性與年齡 >50 歲是日後發生惡性的獨立危險因子。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-10",
+     "k": "Guideline",
+     "o": "ASBrS/SBI/CAP · JAMA Surg",
+     "t": "American Society of Breast Surgeons, Society of Breast Imaging, and College of American Pathology 2026 Guidelines for the Management of Proliferative Lesions With Atypia and Lobular Carcinoma In Situ",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42616513/",
+     "p": "異型增生與 LCIS 指引：多數 ADH、多形性與 florid LCIS 需切除；ALH、典型 LCIS 與單純 FEA 在影像病理一致時通常可追蹤。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-06",
+     "k": "Guideline",
+     "o": "ASBrS/SBI/CAP · JAMA Surg",
+     "t": "American Society of Breast Surgeons, Society of Breast Imaging, and College of American Pathology 2025 Guidelines for the Management of Infectious and Inflammatory Lesions of the Breast",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41920556/",
+     "p": "感染與發炎性乳房病灶指引：肉芽腫性乳腺炎須切片確診，症狀惡化時以重複病灶內類固醇注射為主，避免手術切除或反覆抽吸。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2025-07",
+     "k": "Consensus",
+     "o": "中國專家共識 · Zhonghua Nei Ke Za Zhi",
+     "t": "Multidisciplinary expert consensus on ultrasound-guided thermal ablation for non-lactating mastitis (2025 edition)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40605288/",
+     "p": "非哺乳期乳腺炎超音波導引熱消融的多專科專家共識（2025 年版，中文文獻）。"
+    }
+   ]
+  },
+  {
+   "grp": "surg",
+   "id": "risk",
+   "name": "Hereditary & Risk-Reducing 遺傳與預防性手術",
+   "q": "(BRCA*[tiab] OR PALB2[tiab] OR \"hereditary breast\"[tiab] OR \"germline test*\"[tiab] OR \"germline pathogenic\"[tiab] OR \"risk-reducing\"[tiab] OR \"prophylactic mastectomy\"[tiab])",
+   "j": [
+    "J Med Genet",
+    "Genet Med",
+    "JAMA Oncol",
+    "Ann Surg Oncol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-30",
+     "d": "2026-12",
+     "k": "Review",
+     "o": "Pathology",
+     "t": "Familial breast cancer: hereditary causes, pathological correlates and genetic testing guidelines",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43181405/",
+     "p": "家族性乳癌綜述：整理高外顯率與 DNA 修復相關基因、病理相關性與基因檢測指引，家族性乳癌最多占乳癌約 20%。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-02",
+     "k": "Guideline",
+     "o": "NCCN · J Natl Compr Canc Netw",
+     "t": "NCCN Guidelines® Insights: Genetic/Familial High-Risk Assessment: Breast, Ovarian, Pancreatic, and Prostate, Version 2.2026",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41671423/",
+     "p": "NCCN 遺傳／家族高風險評估 2.2026 版重點：說明攝護腺癌與胰臟癌篩檢建議，以及非上皮性卵巢癌的檢測條件。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2025-10",
+     "k": "Consensus",
+     "o": "UK · J Med Genet",
+     "t": "Recontact and follow-up for individuals with germline pathogenic variants in hereditary breast and ovarian cancer susceptibility genes: a UK Cancer Genetics Group consensus meeting",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41159931/",
+     "p": "英國共識：對遺傳性乳癌卵巢癌基因致病變異帶因者，訂出再聯繫與追蹤的時間點、轉介流程與告知內容。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2025-08",
+     "k": "Guideline",
+     "o": "ESMO · Ann Oncol",
+     "t": "Breast cancer germline multigene panel testing in mainstream oncology based on clinical-public health utility: ESMO Precision Oncology Working Group recommendations",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40523834/",
+     "p": "ESMO 精準醫療小組：乳癌生殖系檢測以 BRCA1/2、PALB2、RAD51C/D 與 <40 歲者的 TP53 為核心，BRIP1 可考慮；CHEK2、ATM 改善死亡率的證據不足。"
+    }
+   ]
+  },
+  {
+   "grp": "surg",
+   "id": "periop",
+   "name": "Perioperative & Lymphedema 圍手術期與淋巴水腫",
+   "q": "(lymphedema[tiab] OR lymphoedema[tiab] OR seroma[tiab] OR \"surgical site infection*\"[tiab] OR \"enhanced recovery\"[tiab] OR \"postmastectomy pain\"[tiab] OR \"nerve block\"[tiab] OR \"plane block\"[tiab] OR lymphovenous[tiab] OR lymphaticovenous[tiab])",
+   "j": [
+    "Ann Surg Oncol",
+    "Support Care Cancer",
+    "J Plast Reconstr Aesthet Surg",
+    "Lymphology"
+   ],
+   "g": [
+    {
+     "w": "2026-12-30",
+     "d": "2026-10",
+     "k": "Statement",
+     "o": "WSRM · J Reconstr Microsurg",
+     "t": "Assessment and Management of Extremity Lymphedema: Position Paper of WSRM",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42805258/",
+     "p": "四肢淋巴水腫立場文件：以標準化周徑測量與 ICG／淋巴攝影評估，先保守與壓力治療，再依嚴重度選擇 LVA、VLNT 或減積手術。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-06",
+     "k": "Meta-analysis",
+     "o": "Biomol Biomed",
+     "t": "Progressive resistance exercise for preventing breast cancer-related lymphedema after breast cancer surgery: A systematic review and meta-analysis",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42360033/",
+     "p": "漸進式阻力運動可能降低術後淋巴水腫發生率，證據等級中等，可納入術後復健。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-04",
+     "k": "Meta-analysis",
+     "o": "Eur J Surg Oncol",
+     "t": "Immediate and delayed lymphatic reconstruction of breast-cancer related lymphedema: A systematic review and network meta-analysis",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41672023/",
+     "p": "網絡統合分析：腋下反向定位（OR 0.28）與預防性淋巴靜脈吻合（OR 0.25）都能減少淋巴水腫，兩者效果無差異。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-04",
+     "k": "RCT",
+     "o": "Ann Surg Oncol",
+     "t": "Antibiotics and Surgical Site Infection in Expander-Based Breast Reconstruction Trial (ASSERT)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41085801/",
+     "p": "ASSERT：組織擴張器重建後，單次術前抗生素與術後 7 天抗生素的感染率為 17% vs 11%，未能證實不劣性，也未證明 7 天較佳。"
+    }
+   ]
+  },
+  {
+   "grp": "onc",
+   "id": "early",
+   "name": "Early Breast Cancer 早期乳癌總論",
+   "q": "(\"early breast cancer\"[tiab] OR \"early-stage breast cancer\"[tiab] OR adjuvant[tiab] OR neoadjuvant[tiab] OR \"pathologic* complete response\"[tiab] OR \"residual disease\"[tiab])",
+   "j": [
+    "Ann Surg Oncol",
+    "JCO Oncol Pract",
+    "ESMO Open",
+    "Eur J Cancer"
+   ],
+   "g": [
+    {
+     "w": "2026-12-30",
+     "d": "2026-11",
+     "k": "Guideline",
+     "o": "ESMO · Ann Oncol",
+     "t": "Early breast cancer: ESMO Clinical Practice Guideline for diagnosis, treatment and follow-up",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43085660/",
+     "p": "ESMO 早期乳癌診斷、治療與追蹤的新版臨床指引（PubMed 未提供摘要，內容請看原文）。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-01",
+     "k": "Guideline",
+     "o": "SEOM-GEICAM-SOLTI · Clin Transl Oncol",
+     "t": "SEOM-GEICAM-SOLTI clinical guidelines for early-stage breast cancer (UPDATE 2025)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41317270/",
+     "p": "西班牙早期乳癌指引 2025 更新：整合新診斷工具、免疫治療、標靶與抗體藥物複合體的治療選擇。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2025-12",
+     "k": "Consensus",
+     "o": "St Gallen · Ann Oncol",
+     "t": "Tailoring treatment to cancer risk and patient preference: the 2025 St Gallen International Breast Cancer Consensus Statement on individualizing therapy for patients with early breast cancer",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41072918/",
+     "p": "2025 St Gallen 共識：支持更多病人採用（超）低分次放療、低風險 ER+ 者可免前哨淋巴結手術，並更新基因檢測與寡轉移處置。"
+    }
+   ]
+  },
+  {
+   "grp": "onc",
+   "id": "dcis",
+   "name": "DCIS 乳管原位癌",
+   "q": "(\"ductal carcinoma in situ\"[tiab] OR DCIS[tiab])",
+   "j": [
+    "Ann Surg Oncol",
+    "JAMA Surg",
+    "JAMA Oncol",
+    "Int J Radiat Oncol Biol Phys"
+   ],
+   "g": [
+    {
+     "w": "2026-12-30",
+     "d": "2026-10",
+     "k": "Meta-analysis",
+     "o": "Breast",
+     "t": "Residual disease after radiologically complete vacuum-assisted breast excision in patients with ductal carcinoma in situ: A systematic review and meta-analysis",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42413279/",
+     "p": "影像上已完全移除的真空輔助切除後，仍約三分之二 DCIS 病人有殘留病灶，手術切除仍是標準；≤10 mm、低至中級者最適合進入追蹤試驗。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-09",
+     "k": "RCT",
+     "o": "NSABP B-35 · JAMA Surg",
+     "t": "Lumpectomy Margins and Local Recurrence in DCIS: Results From the NRG Oncology/NSABP B-35 Randomized Clinical Trial",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42384406/",
+     "p": "停經後 HR+ DCIS 接受保乳、全乳放療與內分泌治療者，切緣 <2 mm 與 ≥2 mm 的 10 年局部復發差距小（5.3% vs 3.8%），校正後切緣寬度不顯著。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-01",
+     "k": "RCT",
+     "o": "BONBIS · Int J Radiat Oncol Biol Phys",
+     "t": "Late Toxicities and Quality of Life After a Radiation Boost for Breast Ductal Carcinoma In Situ: Boost or No Boost in DCIS Randomized Trial",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40752655/",
+     "p": "DCIS 全乳放療加 boost 使 ≥2 級乳房纖維化增加（7.0% vs 2.8%），長期乳房症狀也較多；局部控制結果尚未達分析時點。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2025-12",
+     "k": "RCT",
+     "o": "JAMA Oncol",
+     "t": "Radiotherapy With a 12-Gene Expression Assay for Ductal Carcinoma In Situ: A Randomized Clinical Trial",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41100122/",
+     "p": "以 12 基因 DCIS Score 決定放療的試驗：5 年同側乳房事件約 5%，低分免放療與中高分放療者相近，樣本數小需再驗證。"
+    }
+   ]
+  },
+  {
+   "grp": "onc",
+   "id": "hr",
+   "name": "HR+ / HER2− 荷爾蒙受體陽性",
+   "par": "分型治療",
+   "q": "((\"hormone receptor-positive\"[tiab] OR \"HR-positive\"[tiab] OR \"HR+\"[tiab] OR \"ER-positive\"[tiab] OR \"estrogen receptor-positive\"[tiab] OR luminal[tiab]) OR \"CDK4/6\"[tiab] OR \"endocrine therapy\"[tiab] OR \"aromatase inhibitor*\"[tiab] OR tamoxifen[tiab])",
+   "j": [
+    "ESMO Open",
+    "Eur J Cancer",
+    "Clin Cancer Res",
+    "Nat Med"
+   ],
+   "g": [
+    {
+     "w": "2026-12-30",
+     "d": "2026-12",
+     "k": "Guideline",
+     "o": "ASCO · J Clin Oncol",
+     "t": "Medical Therapy for Hormone Receptor-Positive, Human Epidermal Growth Factor Receptor 2-Negative Stage I to III Breast Cancer: ASCO Living Guideline, Version 2026.1.0",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42647767/",
+     "p": "ASCO 動態指引：第 I–III 期 HR+/HER2− 以內分泌治療為基礎，再依臨床病理、基因檢測與復發風險決定是否加化療或標靶。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-10",
+     "k": "RCT",
+     "o": "SOFT/TEXT · Ann Oncol",
+     "t": "Final outcomes of the SOFT and TEXT phase III trials in premenopausal hormone receptor-positive early breast cancer",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42229584/",
+     "p": "SOFT／TEXT 15 年最終結果：exemestane 或卵巢抑制相較 tamoxifen 的存活好處，主要限於年輕、高級別等高風險停經前病人。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-08",
+     "k": "RCT",
+     "o": "SERENA-6 · Lancet Oncol",
+     "t": "Switching to camizestrant at ESR1 mutation emergence before disease progression during first-line treatment of hormone receptor-positive advanced breast cancer (SERENA-6): extended analysis of a double-blind, placebo-controlled, randomised, phase 3 trial",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42442380/",
+     "p": "一線治療中偵測到 ESR1 突變即改用 camizestrant 並續用 CDK4/6 抑制劑：PFS 16.8 vs 9.2 個月，PFS2 也顯著延長。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-05",
+     "k": "Meta-analysis",
+     "o": "EBCTCG · Lancet",
+     "t": "Effects of ovarian ablation or suppression on breast cancer recurrence and survival: patient-level meta-analysis of 15 000 women in 23 randomised trials",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42070572/",
+     "p": "23 項試驗、1.5 萬人的個別資料統合：停經前 ER+ 早期乳癌即使已用化療或 tamoxifen，卵巢抑制仍降低 15 年復發與死亡。"
+    }
+   ]
+  },
+  {
+   "grp": "onc",
+   "id": "her2",
+   "name": "HER2+ HER2 陽性",
+   "par": "分型治療",
+   "q": "(\"HER2-positive\"[tiab] OR \"HER2 positive\"[tiab] OR \"HER2+\"[tiab] OR trastuzumab[tiab] OR pertuzumab[tiab] OR tucatinib[tiab])",
+   "j": [
+    "ESMO Open",
+    "Eur J Cancer",
+    "Clin Cancer Res",
+    "Nat Med"
+   ],
+   "g": [
+    {
+     "w": "2026-12-30",
+     "d": "2026-12",
+     "k": "RCT",
+     "o": "PHERGain · Nat Med",
+     "t": "5-year outcomes of chemotherapy de-escalation in HER2-positive early breast cancer and exploratory circulating tumor DNA analyses from the randomized phase 2 PHERGain trial",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42957778/",
+     "p": "PHERGain 5 年：FDG-PET 有反應且未用化療即達 pCR 者，5 年 iDFS 92.4%；屬描述性結果，支持以 PET 引導減化療的研究方向。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-11",
+     "k": "RCT",
+     "o": "HEALER · N Engl J Med",
+     "t": "Anbenitamab plus HB1801 for HER2-Positive Advanced Breast Cancer",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42929681/",
+     "p": "HER2+ 晚期乳癌：anbenitamab 加 HB1801 的 24 個月 PFS 率優於 THP（58.5% vs 34.4%，HR 0.46），≥3 級不良事件較多。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-03",
+     "k": "Consensus",
+     "o": "REAL Alliance (Canada) · Curr Oncol",
+     "t": "Guidance for Canadian Breast Cancer Practice: National Consensus Recommendations for the Systemic Treatment of Patients with HER2+ Breast Cancer in Both the Early and Metastatic Settings (2025 Update)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42041719/",
+     "p": "加拿大 HER2+ 全身治療共識更新：納入 DESTINY-Breast05/09/11 與 PATINA，調整抗體藥物複合體的位置與治療順序。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-02",
+     "k": "RCT",
+     "o": "DESTINY-Breast09 · N Engl J Med",
+     "t": "Trastuzumab Deruxtecan plus Pertuzumab for HER2-Positive Metastatic Breast Cancer",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41160818/",
+     "p": "DESTINY-Breast09：HER2+ 轉移性乳癌一線使用 T-DXd 加 pertuzumab，惡化或死亡風險顯著低於 THP；間質性肺病 12.1%，須監測。"
+    }
+   ]
+  },
+  {
+   "grp": "onc",
+   "id": "tnbc",
+   "name": "TNBC 三陰性",
+   "par": "分型治療",
+   "q": "(\"triple-negative\"[tiab] OR \"triple negative\"[tiab] OR TNBC[tiab])",
+   "j": [
+    "ESMO Open",
+    "Eur J Cancer",
+    "Clin Cancer Res",
+    "Nat Med"
+   ],
+   "g": [
+    {
+     "w": "2026-12-30",
+     "d": "2026-10",
+     "k": "RCT",
+     "o": "NSABP B-59/GeparDouze · Nat Med",
+     "t": "Atezolizumab in early triple-negative breast cancer: the randomized phase 3 NSABP B-59/GeparDouze trial",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42680950/",
+     "p": "第 II–III 期 TNBC 術前化療加 atezolizumab，無事件存活未達統計顯著（HR 0.80，P=0.083）；淋巴結陽性次族群可能受益。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-08",
+     "k": "Consensus",
+     "o": "Nordic · Br J Cancer",
+     "t": "Insights on postneoadjuvant treatment among patients with triple-negative breast cancer and residual disease after neoadjuvant therapy: can expert consensus help to interpret the current evidence?",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42056378/",
+     "p": "北歐專家共識：討論 TNBC 術前治療後仍有殘留病灶者的術後治療選擇。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-08",
+     "k": "RCT",
+     "o": "TROPION-Breast02 · Ann Oncol",
+     "t": "Datopotamab deruxtecan in patients with untreated, advanced triple-negative breast cancer (TROPION-Breast02): a randomised, open-label, international, phase III trial",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41937088/",
+     "p": "不適合免疫治療的一線轉移性 TNBC：Dato-DXd 相較化療延長 PFS（10.8 vs 5.6 個月）與 OS（23.7 vs 18.7 個月）。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-04",
+     "k": "Consensus",
+     "o": "REAL Alliance (Canada) · Curr Oncol",
+     "t": "Guidance for Canadian Breast Cancer Practice: National Consensus Recommendations for the Systemic Treatment of Patients with Triple Negative Breast Cancer in Both the Early and Metastatic Setting 2025",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42187560/",
+     "p": "加拿大 TNBC 全身治療共識，共 23 項建議，涵蓋早期（11 項）與轉移性（8 項）。"
+    }
+   ]
+  },
+  {
+   "grp": "onc",
+   "id": "mbc",
+   "name": "Metastatic Breast Cancer 轉移性乳癌",
+   "q": "(\"metastatic breast cancer\"[tiab] OR \"advanced breast cancer\"[tiab] OR oligometasta*[tiab] OR \"stage IV\"[tiab] OR \"brain metasta*\"[tiab])",
+   "j": [
+    "ESMO Open",
+    "Eur J Cancer",
+    "Clin Cancer Res",
+    "JCO Oncol Pract"
+   ],
+   "g": [
+    {
+     "w": "2026-12-30",
+     "d": "2026-12",
+     "k": "Guideline",
+     "o": "ABC8 · Breast",
+     "t": "8th International consensus guidelines for the management of advanced breast cancer (ABC8 guidelines)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42893682/",
+     "p": "第 8 屆晚期乳癌國際共識指引（ABC8）：涵蓋所有亞型，附證據等級、建議強度、共識比例與更新的診療流程圖。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-11",
+     "k": "RCT",
+     "o": "NRG-BR002 · J Clin Oncol",
+     "t": "NRG-BR002: A Randomized Phase II/III Trial of Metastasis-Directed Ablation With First-Line Systemic Therapy for Oligometastatic Breast Cancer",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42842849/",
+     "p": "寡轉移乳癌一線全身治療加轉移灶消融（多為 SBRT）未改善 PFS 或 OS；除緩解症狀外，不建議在試驗外常規使用。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-09",
+     "k": "Guideline",
+     "o": "ESMO · Ann Oncol",
+     "t": "Metastatic breast cancer: ESMO Clinical Practice Guideline for diagnosis, treatment and follow-up",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42217581/",
+     "p": "ESMO 轉移性乳癌診斷、治療與追蹤的臨床指引（PubMed 未提供摘要，內容請看原文）。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-07",
+     "k": "Guideline",
+     "o": "NCCN · J Natl Compr Canc Netw",
+     "t": "Breast Cancer, Version 4.2026, NCCN Clinical Practice Guidelines In Oncology",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42425164/",
+     "p": "NCCN 乳癌指引 4.2026 版：本文聚焦復發與第 IV 期，依 HR、HER2、先前治療與無病間期分層選擇治療。"
+    }
+   ]
+  },
+  {
+   "grp": "onc",
+   "id": "path",
+   "name": "Pathology & Biomarkers 病理與生物標記",
+   "q": "(\"HER2-low\"[tiab] OR ultralow[tiab] OR \"Ki-67\"[tiab] OR \"PD-L1\"[tiab] OR ctDNA[tiab] OR \"circulating tumor DNA\"[tiab] OR ESR1[tiab] OR PIK3CA[tiab] OR \"Oncotype\"[tiab] OR \"recurrence score\"[tiab] OR \"genomic assay*\"[tiab] OR immunohistochem*[ti])",
+   "j": [
+    "Mod Pathol",
+    "Histopathology",
+    "Am J Surg Pathol",
+    "Arch Pathol Lab Med"
+   ],
+   "g": [
+    {
+     "w": "2026-12-30",
+     "d": "2026-10",
+     "k": "Guideline",
+     "o": "AGO · Breast",
+     "t": "AGO Breast Panel Recommendations for the use of treatment-relevant biomarkers in early and advanced breast cancer-2026 Update",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42497646/",
+     "p": "德國 AGO 2026 生物標記建議：更新早期與晚期乳癌中會影響治療選擇的預後與預測標記。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-07",
+     "k": "Consensus",
+     "o": "UK · Histopathology",
+     "t": "UK recommendations for Ki-67 immunohistochemical staining and interpretation in breast cancer",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42470171/",
+     "p": "英國 Ki-67 免疫染色與判讀建議：強調標準化與計分方法，討論固定切點的限制，以及用於選擇輔助 CDK4/6 抑制劑的角色。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-06",
+     "k": "Consensus",
+     "o": "Italy · Breast",
+     "t": "Integrating PIK3CA Testing into Clinical Practice for Advanced HR+/HER2- Breast Cancer: An Expert Consensus",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41999684/",
+     "p": "義大利專家共識：晚期 HR+/HER2− 乳癌 PIK3CA 檢測的檢體選擇、方法、靈敏度門檻與報告方式。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-01",
+     "k": "Consensus",
+     "o": "International · Mod Pathol",
+     "t": "International Expert Consensus Recommendations for HER2 Reporting in Breast Cancer: Focus on HER2-Low and Ultralow Categories",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41167529/",
+     "p": "HER2 報告國際共識：報告應明確區分 IHC 0（無染色）、IHC 0+（ultralow）與 HER2-low。"
+    }
+   ]
+  },
+  {
+   "grp": "onc",
+   "id": "surv",
+   "name": "Survivorship & Supportive Care 追蹤與支持照護",
+   "q": "(survivor*[tiab] OR surveillance[ti] OR fertility[tiab] OR menopaus*[ti] OR \"vasomotor\"[tiab] OR cardiotoxic*[tiab] OR \"bone health\"[tiab] OR \"bone loss\"[tiab] OR neuropathy[tiab] OR \"quality of life\"[ti] OR pregnan*[ti])",
+   "j": [
+    "Support Care Cancer",
+    "J Cancer Surviv",
+    "JCO Oncol Pract",
+    "Menopause"
+   ],
+   "g": [
+    {
+     "w": "2026-12-30",
+     "d": "2026-12",
+     "k": "Guideline",
+     "o": "Spanish Fertility Society · J Assist Reprod Genet",
+     "t": "Clinical guidelines for fertility preservation in breast cancer patients: an update from the Spanish Fertility Society",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43147398/",
+     "p": "西班牙生育學會更新乳癌病人生育保存指引：卵子冷凍、卵巢組織冷凍、letrozole 誘導排卵與 GnRH agonist 卵巢保護。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-10",
+     "k": "Guideline",
+     "o": "ASCO · J Clin Oncol",
+     "t": "Breast Cancer Follow-Up and Surveillance After Primary Treatment: ASCO Guideline Update",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42462191/",
+     "p": "ASCO 治療後追蹤指引更新：依風險調整追蹤頻率，以病史、理學檢查與乳房攝影為主；局部晚期或術前治療後有殘留者需更密切。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-01",
+     "k": "Consensus",
+     "o": "Menopause",
+     "t": "Menopausal hormone therapy for breast cancer patients: what is the current evidence?",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41025376/",
+     "p": "乳癌後使用更年期荷爾蒙治療的證據與共識：依症狀、復發風險與病人意願共同決策，並建議納入臨床研究登錄。"
+    }
+   ]
+  },
+  {
+   "grp": "rad",
+   "id": "screen",
+   "name": "Screening · Mammography / DBT 篩檢與乳房攝影",
+   "par": "影像診斷",
+   "sub": "篩檢",
+   "q": "(mammogra*[tiab] OR tomosynthesis[tiab] OR DBT[tiab] OR \"breast density\"[tiab] OR \"dense breast*\"[tiab] OR \"breast cancer screening\"[tiab] OR \"BI-RADS\"[tiab])",
+   "j": [
+    "J Breast Imaging",
+    "Radiology",
+    "Eur Radiol",
+    "AJR Am J Roentgenol",
+    "J Am Coll Radiol",
+    "Radiographics"
+   ],
+   "g": [
+    {
+     "w": "2026-12-30",
+     "d": "2026-11",
+     "k": "RCT",
+     "o": "TOSYMA-2 · Lancet Oncol",
+     "t": "Invasive interval breast cancer rates after digital breast tomosynthesis plus synthesised mammography versus digital mammography screening (TOSYMA): 24-month follow-up of the multicentre, open-label, randomised, controlled, superiority trial",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42854706/",
+     "p": "DBT 加合成 2D 與數位攝影相比，24 個月侵襲性間隔癌差異未達顯著（OR 0.76）；12 個月分析較低（OR 0.71）。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-11",
+     "k": "Guideline",
+     "o": "CAR · Can Assoc Radiol J",
+     "t": "CAR Practice Guidelines on Breast Imaging and Interventions: Mammography and Digital Breast Tomosynthesis",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42198822/",
+     "p": "加拿大放射學會乳房攝影與 DBT 實務指引：更新適應症、技術與劑量標準、BI-RADS 報告與品質指標，取代 2016 年版。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-06",
+     "k": "Guideline",
+     "o": "ACP · Ann Intern Med",
+     "t": "Screening for Breast Cancer in Asymptomatic, Average-Risk Adult Females: A Guidance Statement From the American College of Physicians (Version 2)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41996183/",
+     "p": "平均風險女性 50–74 歲每 2 年攝影；緻密乳房（C/D）可考慮加做 DBT，但不建議以 MRI 或超音波做補充篩檢。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-06",
+     "k": "Guideline",
+     "o": "Italian guideline · Radiol Med",
+     "t": "Italian guidelines for the use of digital breast tomosynthesis in breast cancer screening programmes: GRADE-ADOLOPMENT of the European guidelines",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41784888/",
+     "p": "義大利篩檢指引：DBT 或數位攝影皆可；資源有限時優先給極緻密乳房（BI-RADS d），不建議 DBT 與數位攝影併做。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-03",
+     "k": "Statement",
+     "o": "CSBI · J Breast Imaging",
+     "t": "Canadian Society Breast Imaging Position Statement on Mammographic Breast Density and Supplemental Screening",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41665986/",
+     "p": "加拿大乳房影像學會立場：緻密度 c／d 者建議補充篩檢，優先順序為 MRI、CEM、超音波（與 ACP 立場不同）。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2025-11",
+     "k": "RADS",
+     "o": "ACR",
+     "t": "ACR BI-RADS v2025 Manual: What's New",
+     "u": "https://edge.sitecorecloud.io/americancoldf5f-acrorgf92a-productioncb02-3650/media/ACR/Files/RADS/BI-RADS/BIRADS-v2025-Whats-New.pdf",
+     "p": "BI-RADS v2025：CEM 成為正式章節、新增 non-mass lesion、MRI 取消 focus，category 0 分為需加做影像或需比對舊片。"
+    }
+   ]
+  },
+  {
+   "grp": "rad",
+   "id": "cem",
+   "name": "Contrast-Enhanced Mammography 對比攝影",
+   "par": "影像診斷",
+   "sub": "檢查",
+   "q": "(\"contrast-enhanced mammography\"[tiab] OR \"contrast enhanced mammography\"[tiab] OR \"contrast-enhanced spectral mammography\"[tiab] OR CESM[tiab] OR CEDM[tiab])",
+   "j": [
+    "J Breast Imaging",
+    "Radiology",
+    "Eur Radiol",
+    "Eur J Radiol",
+    "AJR Am J Roentgenol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-30",
+     "d": "2026-12",
+     "k": "Consensus",
+     "o": "EUSOBI · Eur Radiol",
+     "t": "Contrast-enhanced mammography (CEM): recommendations from the European Society of Breast Imaging (EUSOBI)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43137774/",
+     "p": "EUSOBI 首份 CEM 建議：涵蓋術前分期、問題解決與篩檢；篩檢召回與緻密乳房的證據等級最高。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-11",
+     "k": "Guideline",
+     "o": "CAR · Can Assoc Radiol J",
+     "t": "CAR Practice Guidelines on Breast Imaging and Interventions: Contrast-Enhanced Mammography",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42198829/",
+     "p": "加拿大 CEM 實務指引：用於問題解決與術前分期；乳房 MRI 無法取得或禁忌時，可用於特定篩檢情境。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-11",
+     "k": "RCT",
+     "o": "PROCEM · Radiology",
+     "t": "Added Value of Preoperative Contrast Enhanced Mammography in Staging of Malignant Breast Lesions (PROCEM): A Randomized Controlled Trial",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42975301/",
+     "p": "術前加做 CEM 使 8.4% 病人改變治療，未達預設 10%；範圍估計較準，但全切率與再手術率無差異。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-07",
+     "k": "Meta-analysis",
+     "o": "J Breast Imaging",
+     "t": "Contrast-Enhanced Mammography for Breast Cancer Screening: A Systematic Review and Meta-Analysis",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42479629/",
+     "p": "篩檢與追蹤族群中，CEM 較低能量影像每千人多偵測 9.3 例乳癌；與 MRI 可能相近，但直接比較的研究太少。"
+    }
+   ]
+  },
+  {
+   "grp": "rad",
+   "id": "mri",
+   "name": "Breast MRI 乳房磁振造影",
+   "par": "影像診斷",
+   "sub": "檢查",
+   "q": "((MRI[tiab] OR \"magnetic resonance\"[tiab]) AND breast[ti])",
+   "j": [
+    "J Breast Imaging",
+    "Radiology",
+    "Eur Radiol",
+    "J Magn Reson Imaging",
+    "Eur J Radiol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-30",
+     "d": "2026-11",
+     "k": "Meta-analysis",
+     "o": "Eur J Radiol",
+     "t": "Abbreviated versus full diagnostic protocol MRI for breast cancer detection: a diagnostic test accuracy systematic review and meta-analysis",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42574771/",
+     "p": "縮短版 MRI 統合分析：FAST 序列維持高敏感度；診斷情境加上 ultrafast 與 T2W 可提高特異度，但多數次分析研究數少。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-11",
+     "k": "Guideline",
+     "o": "CAR · Can Assoc Radiol J",
+     "t": "CAR Practice Guidelines on Breast Imaging and Interventions: Breast Magnetic Resonance Imaging",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42198826/",
+     "p": "加拿大乳房 MRI 實務指引：更新適應症、雙側掃描技術、報告標準與 MRI 導引介入的設備要求。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-10",
+     "k": "Consensus",
+     "o": "EUSOBI/ESSO/ESP/ESTRO · Eur Radiol",
+     "t": "European consensus on pre-operative imaging in breast cancer developed jointly by EUSOBI, ESSO, ESP and ESTRO",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42301480/",
+     "p": "歐洲四學會術前影像共識：67.4% 題目達成共識，並提出涵蓋各種影像檢查的術前分期實用流程。"
+    }
+   ]
+  },
+  {
+   "grp": "rad",
+   "id": "us",
+   "name": "Ultrasound & Special Situations 超音波與特殊情境",
+   "par": "影像診斷",
+   "sub": "檢查",
+   "q": "((ultrasound[tiab] OR ultrasonograph*[tiab] OR elastograph*[tiab] OR ABUS[tiab] OR \"breast implant*\"[ti] OR lactation[ti]) AND (imaging[tiab] OR ultrasound[tiab]))",
+   "j": [
+    "J Breast Imaging",
+    "Ultrasound Med Biol",
+    "Eur Radiol",
+    "J Ultrasound Med",
+    "Ultrasonography"
+   ],
+   "g": [
+    {
+     "w": "2026-12-30",
+     "d": "2026-11",
+     "k": "Guideline",
+     "o": "CAR · Can Assoc Radiol J",
+     "t": "CAR Practice Guidelines on Breast Imaging and Interventions: Breast Ultrasound",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42198835/",
+     "p": "加拿大乳房超音波實務指引：涵蓋手持與自動全乳超音波、腋下評估、BI-RADS 結構化報告與品質保證。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-08",
+     "k": "Guideline",
+     "o": "ACR · J Am Coll Radiol",
+     "t": "ACR Appropriateness Criteria® Breast Imaging During Lactation",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41885663/",
+     "p": "ACR 適當性準則（哺乳期）：影像檢查不應因哺乳而延後；釓對比劑與多數核醫檢查不需中斷哺乳，影像導引切片安全。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-06",
+     "k": "Consensus",
+     "o": "中國超音波醫學工程學會 · Med Ultrason",
+     "t": "Clinical practice recommendations for breast contrast-enhanced ultrasound: consensus statement by Chinese association of ultrasound in medicine and engineering, superficial organs and peripheral vessels expert panel (2025 Edition)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41562214/",
+     "p": "乳房對比增強超音波（CEUS）共識：統一適應症、擷取技術、增強型態分析與報告用語。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-04",
+     "k": "Guideline",
+     "o": "ACR · J Am Coll Radiol",
+     "t": "ACR Appropriateness Criteria® Breast Implant Evaluation: Update 2025",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41711626/",
+     "p": "ACR 適當性準則（義乳）：無症狀鹽水袋不需影像；矽膠義乳疑併發症以無對比 MRI 為宜，疑義乳相關惡性可先做超音波或 MRI。"
+    }
+   ]
+  },
+  {
+   "grp": "rad",
+   "id": "nm",
+   "name": "PET & Molecular Imaging 核醫分子影像",
+   "par": "影像診斷",
+   "sub": "檢查",
+   "q": "(PET[tiab] OR \"FES\"[tiab] OR fluoroestradiol[tiab] OR FAPI[tiab] OR scintigraph*[tiab] OR radioligand[tiab])",
+   "j": [
+    "J Nucl Med",
+    "Eur J Nucl Med Mol Imaging",
+    "Clin Nucl Med",
+    "Semin Nucl Med"
+   ],
+   "g": [
+    {
+     "w": "2026-12-30",
+     "d": "2026-12",
+     "k": "Original",
+     "o": "Eur J Cancer",
+     "t": "From staging to changing strategy: [18F]FDG PET/MRI's impact on treatment planning in early breast cancer",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42967455/",
+     "p": "早期乳癌 FDG PET/MRI 使約三成病人改變治療計畫，多為手術方式；多發病灶敏感度 61.7%，須留意過度治療。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-11",
+     "k": "Meta-analysis",
+     "o": "Semin Nucl Med",
+     "t": "Fibroblast activation protein-targeted PET uptake across various histopathological and molecular subtypes of breast cancer: A systematic review and meta-analysis",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42951722/",
+     "p": "FAPI PET 在各亞型攝取一致偏高，平均 SUVmax 較 FDG 高 6.19，對低 FDG 攝取的腫瘤可能有助偵測。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-05",
+     "k": "Original",
+     "o": "Br J Cancer",
+     "t": "Prospective study on 18F-FDG PET-CT for staging locally advanced invasive lobular breast carcinoma",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41772273/",
+     "p": "局部晚期小葉癌以 FDG PET-CT 分期：13.2% 升為第 IV 期，且所有轉移皆由 PET-CT 偵測到；15.8% 原發腫瘤無攝取。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-03",
+     "k": "Meta-analysis",
+     "o": "Eur J Nucl Med Mol Imaging",
+     "t": "Progression-free survival prediction and comparative metastasis detection accuracy of 18F-FES PET/CT for ER-Positive breast cancer: Systematic review, meta-analyses and meta-regressions",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41186678/",
+     "p": "ER+ 轉移性乳癌：FES PET/CT 轉移偵測敏感度略高於 FDG（87.9% vs 83.4%），FES 攝取較高者 PFS 較長。"
+    }
+   ]
+  },
+  {
+   "grp": "rad",
+   "id": "ai",
+   "name": "AI in Breast Imaging 人工智慧",
+   "par": "影像診斷",
+   "sub": "AI",
+   "q": "((\"artificial intelligence\"[tiab] OR \"deep learning\"[tiab] OR \"machine learning\"[tiab] OR radiomic*[tiab] OR \"computer-aided\"[tiab]) AND (imaging[tiab] OR mammogra*[tiab] OR MRI[tiab] OR ultrasound[tiab]))",
+   "j": [
+    "Radiol Artif Intell",
+    "Radiology",
+    "Eur Radiol",
+    "J Breast Imaging",
+    "Lancet Digit Health"
+   ],
+   "g": [
+    {
+     "w": "2026-12-30",
+     "d": "2026-11",
+     "k": "Meta-analysis",
+     "o": "Radiol Imaging Cancer",
+     "t": "AI-integrated versus Standard Mammography Screening Pathways: A Systematic Review and Network Meta-Analysis of Diagnostic Accuracy",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43102378/",
+     "p": "網絡統合分析：AI 輔助判讀偵測率最高、AI 分流偽陽性召回最少；不支持以單獨 AI 作為主要篩檢方式。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-11",
+     "k": "Meta-analysis",
+     "o": "Eur J Radiol",
+     "t": "Diagnostic performance of FDA-cleared and CE-marked AI systems for mammography screening: a systematic review and meta-analysis",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42561891/",
+     "p": "FDA／CE 核准的 AI 用於數位攝影：單獨判讀 AUC 0.89、敏感度 76.3%、特異度 89.6%；完全取代醫師仍缺前瞻性證據。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-04",
+     "k": "Clinical Trial",
+     "o": "Nat Med",
+     "t": "AI-based triage and decision support in mammography and digital tomosynthesis for breast cancer screening: a paired, noninferiority trial",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41857202/",
+     "p": "前瞻性配對試驗：AI 分流加輔助判讀減少 63.6% 工作量、偵測率由 6.3‰ 升至 7.3‰，但召回率也上升 14.8%。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-03",
+     "k": "Guideline",
+     "o": "EUSOBI/ESR · Eur Radiol",
+     "t": "ESR Essentials: artificial intelligence in breast imaging-practice recommendations by the European Society of Breast Imaging",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40856739/",
+     "p": "ESR Essentials：AI 可提升攝影篩檢準確度與效率，但缺長期結果；現階段應視為非必要的輔助工具，醫師可推翻其結果。"
+    }
+   ]
+  },
+  {
+   "grp": "rad",
+   "id": "intv",
+   "name": "Biopsy, Localization & Ablation 切片、定位與消融",
+   "par": "影像診斷",
+   "sub": "介入",
+   "q": "(\"core needle biopsy\"[tiab] OR \"vacuum-assisted\"[tiab] OR \"image-guided\"[tiab] OR \"stereotactic biopsy\"[tiab] OR \"MRI-guided\"[tiab] OR cryoablation[tiab] OR \"radiofrequency ablation\"[tiab] OR \"microwave ablation\"[tiab] OR \"magnetic seed*\"[tiab] OR \"wire localization\"[tiab])",
+   "j": [
+    "J Breast Imaging",
+    "Radiology",
+    "J Vasc Interv Radiol",
+    "Cardiovasc Intervent Radiol",
+    "Ann Surg Oncol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-30",
+     "d": "2026-11",
+     "k": "Guideline",
+     "o": "CAR · Can Assoc Radiol J",
+     "t": "CAR Practice Guidelines on Breast Imaging and Interventions: Breast Intervention and Biopsy Procedures",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42198851/",
+     "p": "加拿大乳房介入指引：影像導引微創切片為診斷標準；涵蓋立體定位、DBT、超音波與 MRI 導引切片、標記與術前定位。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-06",
+     "k": "Meta-analysis",
+     "o": "Eur Radiol",
+     "t": "Vacuum-assisted breast biopsy vs core needle biopsy: a systematic review and meta-analysis",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41553473/",
+     "p": "真空輔助切片相較粗針切片，ADH 低估（RR 0.63）與 DCIS 低估（RR 0.47）都較少，重複切片也較少。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-05",
+     "k": "Clinical Trial",
+     "o": "FIRST · Breast Cancer Res",
+     "t": "Cryoablation for early-stage invasive breast cancer: pathologic and imaging outcomes from the prospective FIRST trial",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42157305/",
+     "p": "冷凍消融第二期試驗：侵襲癌完全消融率 97.9%（≤2 cm 為 100%）；作者強調尚不足以作為單獨根治或標準治療。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-04",
+     "k": "Clinical Trial",
+     "o": "FROST · Ann Surg Oncol",
+     "t": "Cryoablation: A Minimally Invasive Alternative for Early-Stage Breast Cancer: 6-Year Outcomes of the FROST Clinical Trial",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41538117/",
+     "p": "小型早期乳癌冷凍消融 6 年追蹤：5 年同側復發率 3.64%，無嚴重不良事件；多數病人併用內分泌治療。"
+    }
+   ]
+  },
+  {
+   "grp": "rad",
+   "id": "rtbreast",
+   "name": "Breast RT 全乳／部分乳房放療",
+   "par": "放射治療",
+   "q": "(\"whole-breast\"[tiab] OR \"whole breast irradiation\"[tiab] OR \"partial breast\"[tiab] OR \"partial-breast\"[tiab] OR hypofractionat*[tiab] OR \"tumor bed\"[tiab] OR boost[ti] OR \"breast radiotherapy\"[tiab] OR reirradiation[tiab])",
+   "j": [
+    "Int J Radiat Oncol Biol Phys",
+    "Radiother Oncol",
+    "Pract Radiat Oncol",
+    "Clin Oncol (R Coll Radiol)"
+   ],
+   "g": [
+    {
+     "w": "2026-12-30",
+     "d": "2026-11",
+     "k": "RCT",
+     "o": "J Clin Oncol",
+     "t": "Partial-Breast Irradiation Versus Whole-Breast Irradiation for Low-Risk Invasive Breast Carcinoma: 5-Year Results of the Multicenter, Randomized, Phase III IRMA Trial",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43044095/",
+     "p": "低風險侵襲癌：外照射部分乳房放療的 5 年同側復發 1.0%，全乳放療 0.8%；統計上未證實不劣性，但絕對差異 <0.2%。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-07",
+     "k": "RCT",
+     "o": "NRG/RTOG 1005 · J Clin Oncol",
+     "t": "Concurrent Versus Sequential Radiation Dose Escalation to the Surgical Cavity for Conservative Treatment of High-Risk Early Breast Cancer: NRG/RTOG 1005 Phase III Trial",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42114027/",
+     "p": "高風險早期乳癌保乳後，同步 boost 的局部復發不劣於接續 boost，毒性與美觀無差異，並縮短療程。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-06",
+     "k": "RCT",
+     "o": "FAST-Forward · Lancet Oncol",
+     "t": "Hypofractionated breast radiotherapy for 1 week versus 3 weeks (FAST-Forward): 10-year efficacy and late normal tissue effects from a multicentre, open-label, non-inferiority, phase 3, randomised controlled trial and 5-year efficacy results from a randomised axillary substudy",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42134381/",
+     "p": "FAST-Forward 10 年：26 Gy／5 次（1 週）用於乳房或胸壁有效且安全，支持作為標準治療；27 Gy 組中重度組織反應較多。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-01",
+     "k": "Statement",
+     "o": "ESTRO · Radiother Oncol",
+     "t": "ESTRO recommendations on preoperative radiation therapy in breast cancer: current and future perspectives - Endorsed by ASTRO",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41161390/",
+     "p": "ESTRO 對乳癌術前放療的觀點（ASTRO 背書）：目前資料不足以訂定正式指引，主要提供未來試驗設計方向。"
+    }
+   ]
+  },
+  {
+   "grp": "rad",
+   "id": "rtnodal",
+   "name": "PMRT & Regional Nodal RT 術後胸壁與淋巴區放療",
+   "par": "放射治療",
+   "q": "((postmastectomy[tiab] OR PMRT[tiab] OR \"regional nodal irradiation\"[tiab] OR \"internal mammary\"[tiab] OR \"chest wall irradiation\"[tiab] OR \"chest-wall irradiation\"[tiab] OR \"nodal irradiation\"[tiab] OR \"locoregional radiotherapy\"[tiab]) AND (radiotherap*[tiab] OR irradiat*[tiab] OR radiation[tiab]))",
+   "j": [
+    "Int J Radiat Oncol Biol Phys",
+    "Radiother Oncol",
+    "Pract Radiat Oncol",
+    "Clin Oncol (R Coll Radiol)"
+   ],
+   "g": [
+    {
+     "w": "2026-12-30",
+     "d": "2026-11",
+     "k": "RCT",
+     "o": "RT CHARM · J Clin Oncol",
+     "t": "Randomized Trial of Hypofractionated Postmastectomy Radiation Therapy in Women With Breast Reconstruction (RT CHARM, Alliance A221505)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42863096/",
+     "p": "乳房重建病人的術後放療：16 次低分次的 24 個月重建併發症不劣於傳統分次（12.3% vs 10.2%）；僅用義乳者併發症較高。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-07",
+     "k": "Guideline",
+     "o": "DEGRO · Strahlenther Onkol",
+     "t": "DEGRO practical guidelines: radiotherapy of breast cancer-regional nodal irradiation",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42289007/",
+     "p": "德國 DEGRO 淋巴區放療指引：分別說明先手術與術前化療後的適應症，並討論淋巴結轉陰者的減量。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2026-05",
+     "k": "RCT",
+     "o": "EORTC 22922/10925 · CA Cancer J Clin",
+     "t": "Twenty-year results of the randomized European Organization for Research and Treatment of Cancer trial 22922/10925 evaluating internal mammary chain and medial supraclavicular lymph node irradiation in stage I-III breast cancer",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42141924/",
+     "p": "內乳與鎖骨上淋巴區放療 20 年：乳癌死亡下降（18.6% vs 22.4%），但非乳癌死亡增加，整體存活無差異。"
+    },
+    {
+     "w": "2026-12-30",
+     "d": "2025-11",
+     "k": "RCT",
+     "o": "SUPREMO · N Engl J Med",
+     "t": "Ten-Year Survival after Postmastectomy Chest-Wall Irradiation in Breast Cancer",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41191939/",
+     "p": "中度風險乳癌全切後加胸壁放療未改善 10 年整體存活（81.4% vs 81.9%）；胸壁復發由 2.5% 降至 1.1%。"
+    }
+   ]
+  }
+ ]
+}
