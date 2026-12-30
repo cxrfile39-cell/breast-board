@@ -159,7 +159,6 @@ html.dk .topband{background:#331626}
 .topband .credit{color:rgba(255,255,255,.78)}
 @media (max-width:700px){.topband{margin:-12px -12px 12px;padding:12px 12px 10px}}
 
-#chips .grp[class*="g-"]{padding:7px 10px;border:1px solid color-mix(in srgb,var(--gc) 30%,transparent);border-left:4px solid var(--gc);border-radius:8px;background:color-mix(in srgb,var(--gc) 6%,transparent)}
 .bar{gap:8px}
 .gsec{grid-column:1/-1;display:flex;align-items:center;gap:10px;margin:10px 0 -2px;font:600 12px "IBM Plex Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--gc,var(--mut))}
 .gsec::after{content:"";flex:1;height:2px;background:color-mix(in srgb,var(--gc,var(--mut)) 40%,transparent)}
@@ -215,12 +214,6 @@ footer p{margin:8px 0}
 header{position:relative !important}
 #chipToggle{display:inline-flex}
 header:not(.open) #chips{display:none}
-#chips .grp[class*="g-"]{padding:4px 8px}
-.subgrp{display:flex;flex-direction:column;gap:4px;width:100%;margin:2px 0;padding:5px 8px;border:1px dashed color-mix(in srgb,var(--gc,var(--line)) 55%,transparent);border-radius:8px}
-.subgrp .sgl{font:600 11px "IBM Plex Mono",monospace;color:var(--gc,var(--mut));letter-spacing:.05em;text-transform:uppercase}
-.subrow{display:grid;grid-template-columns:52px 1fr;gap:6px;align-items:start}
-.subrow .sbc{display:flex;flex-wrap:wrap;gap:6px}
-.subrow .sbl{font:600 10.5px "IBM Plex Mono",monospace;color:var(--mut);min-width:34px;max-width:52px;line-height:1.25;padding-top:6px}
 .ph h2 .ptag{display:block;font:500 10.5px "IBM Plex Mono",monospace;color:var(--dim);letter-spacing:.04em;margin-bottom:1px}
 .bar{gap:5px}
 #wk{background:var(--panel);border:1px solid var(--line);color:var(--ink);border-radius:7px;padding:3px 6px;font:12px "IBM Plex Mono",monospace}
@@ -266,6 +259,30 @@ html:not(.dk) .dcm{color:#8b7396}
 html:not(.dk) .dcm .lut{border-color:#b79ac0}
 html:not(.dk) .dcm .ticks{border-color:#b79ac0;background-image:linear-gradient(to right,#b79ac0 1px,transparent 1px),linear-gradient(to right,#b79ac0 1px,transparent 1px)}
 html:not(.dk) .panel{box-shadow:0 2px 10px -6px rgba(150,60,110,.25)}
+
+/* 科別選單 */
+#chips{gap:10px}
+.mt,.mh{display:flex;align-items:center;gap:8px}
+.mt{font-size:12px;color:var(--mut)}
+.ma{margin-left:auto;background:none;border:0;padding:4px 2px;font:inherit;font-size:12.5px;color:var(--gc,var(--mut));cursor:pointer}
+.ma:hover{text-decoration:underline}
+.mg{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:8px 10px 10px}
+.mh{margin-bottom:4px}
+.mh b{font-size:14px;font-weight:600;color:var(--gc,var(--ink))}
+.mh small{font-size:12px;color:var(--mut);font-variant-numeric:tabular-nums}
+.mp{font-size:12px;color:var(--mut);margin:8px 0 4px}
+.mh + .mp{margin-top:0}
+.pg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 6px}
+.pk{display:flex;align-items:center;gap:7px;min-height:36px;padding:5px 8px;border:0;border-radius:8px;background:transparent;color:var(--mut);font:inherit;font-size:13.5px;line-height:1.3;text-align:left;cursor:pointer}
+.pk span{min-width:0;overflow-wrap:anywhere}
+.pk i{flex:none;width:16px;height:16px;border:1.5px solid color-mix(in srgb,var(--mut) 55%,transparent);border-radius:4px;display:grid;place-items:center}
+.pk.on{color:var(--ink);background:color-mix(in srgb,var(--gc,var(--acc)) 9%,transparent)}
+.pk.on i{background:var(--gc,var(--acc));border-color:var(--gc,var(--acc))}
+.pk.on i::after{content:"";width:8px;height:4px;border:solid var(--panel);border-width:0 0 2px 2px;transform:translateY(-1px) rotate(-45deg)}
+.pk:hover{background:color-mix(in srgb,var(--gc,var(--acc)) 16%,transparent)}
+.pk:focus-visible,.ma:focus-visible{outline:2px solid var(--gc,var(--acc));outline-offset:1px}
+@media (min-width:701px) and (max-width:1099px){header.open #chips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:start}.mt{grid-column:1/-1}.mg{padding:8px 6px 8px 8px}.pk{font-size:12.5px;padding:4px 5px;gap:5px}.pg{gap:3px 4px}}
+@media (min-width:1100px){.mg{padding:8px 6px 8px 8px}.pg{gap:3px 4px}.pk{font-size:13px;min-height:32px;padding:4px 5px;gap:6px}}
 </style>
 <script>try{if(localStorage.getItem("bb_theme")==="dark")document.documentElement.classList.add("dk")}catch(e){}</script>
 <script data-goatcounter="https://cxrfile2.goatcounter.com/count" data-goatcounter-settings='{"allow_frame":true}' async src="//gc.zgo.at/count.js"></script>
@@ -535,17 +552,14 @@ function readHash(){
   if(p.has("k")) state.custom=p.get("k").split("|").filter(Boolean);
 }
 
-/* 科別按鈕：有 par（上層類別，如 Abdominal）的面板集中成一個子框，依 sub（GI／GU／GYN）分列 */
-const chipBtn = s => `<button class="chip ${state.sel.includes(s.id)?'on':''}" data-id="${s.id}">${esc(s.name)}</button>`;
-function chipsFor(k){
-  const ps=D.panels.filter(s=>s.grp===k), done=new Set();
-  return ps.map(s=>{
-    if(!s.par) return chipBtn(s);
-    if(done.has(s.par)) return "";
-    done.add(s.par);
-    const kids=ps.filter(x=>x.par===s.par), subs=[...new Set(kids.map(x=>x.sub||""))];
-    return `<div class="subgrp"><span class="sgl">${esc(s.par)}</span>${subs.map(sb=>`<span class="subrow">${sb?`<span class="sbl">${esc(sb)}</span>`:""}<span class="sbc">${kids.filter(x=>(x.sub||"")===sb).map(chipBtn).join("")}</span></span>`).join("")}</div>`;
-  }).join("");
+/* 科別選單：每部分一張卡片，兩欄勾選清單；選單用短名，完整名稱在提示與面板標題。同一部分有兩個以上 par 時加小標 */
+const SHORT={bcs:"保留手術",mast:"全切與微創",recon:"整形重建",axilla:"腋下手術",benign:"良性與高風險",risk:"遺傳與預防",periop:"圍術期與水腫",early:"早期總論",dcis:"原位癌 DCIS",hr:"HR+／HER2−",her2:"HER2 陽性",tnbc:"三陰性 TNBC",mbc:"轉移性",path:"病理標記",surv:"追蹤與支持",screen:"篩檢攝影",cem:"對比攝影 CEM",mri:"磁振造影 MRI",us:"超音波",nm:"核醫 PET",ai:"人工智慧 AI",intv:"切片與消融",rtbreast:"乳房放療",rtnodal:"胸壁與淋巴區"};
+const pickBtn = s => {const on=state.sel.includes(s.id); return `<button class="pk${on?' on':''}" data-id="${s.id}" aria-pressed="${on}" title="${esc(s.name)}"><i aria-hidden="true"></i><span>${esc(SHORT[s.id]||s.name)}</span></button>`;};
+function menuFor(k,l){
+  const ps=D.panels.filter(s=>s.grp===k), n=ps.filter(s=>state.sel.includes(s.id)).length, pars=[...new Set(ps.map(s=>s.par||""))];
+  const grid=a=>`<div class="pg">${a.map(pickBtn).join("")}</div>`;
+  const heads=pars.filter(Boolean).length>1;
+  return `<section class="mg g-${k}"><div class="mh"><b>${esc(l.split(" ")[0])}</b><small>${n}/${ps.length}</small><button class="ma" data-g="${k}">${n===ps.length?"清除":"全選"}</button></div>${heads?pars.map(x=>`${x?`<div class="mp">${esc(x)}</div>`:""}${grid(ps.filter(s=>(s.par||"")===x))}`).join(""):grid(ps)}</section>`;
 }
 /* ---------- curated guidelines ---------- */
 const isPinned = t => !!pins[keyOf(t)];
@@ -606,8 +620,8 @@ function render(){
   document.getElementById("sub").textContent = `${D.groups.length} groups · ${D.panels.length} panels · 上次更新 ${D.updated||D.latest} · 下次更新 ${nextRun()}（台北時間）`;
   {const same=ids=>ids.length===state.sel.length&&ids.every(i=>state.sel.includes(i)), all=D.panels.map(s=>s.id);
    document.getElementById("parts").innerHTML=D.groups.map(([k,l])=>{const ids=D.panels.filter(s=>s.grp===k).map(s=>s.id), on=same(ids);return `<button class="g-${k}${on?' on':''}" data-part="${k}" aria-pressed="${on}">${esc(l.split(" ")[0])}<small>${ids.length} 個主題</small></button>`;}).join("")+`<button class="${same(all)?'on':''}" data-part="all" aria-pressed="${same(all)}">全部<small>${all.length} 個主題</small></button>`;}
-  document.getElementById("chips").innerHTML = `<div class="grp"><button class="chip none" id="selNone">✕ 全不選</button></div>` + D.groups.map(([k,l])=>`<div class="grp g-${k}"><span class="gl">${esc(l)}</span><button class="chip all" data-g="${k}">全選</button>${chipsFor(k)}</div>`).join("")
-    + (state.custom.length?`<div class="grp"><span class="gl">Custom</span>${state.custom.map(k=>`<button class="chip on" data-c="${esc(k)}">★ ${esc(k)}</button>`).join("")}</div>`:"");
+  document.getElementById("chips").innerHTML = `<div class="mt"><span>已開 ${state.sel.length+state.custom.length} 個面板</span><button class="ma" id="selNone">全部清除</button></div>` + D.groups.map(([k,l])=>menuFor(k,l)).join("")
+    + (state.custom.length?`<section class="mg"><div class="mh"><b>自訂主題</b></div><div class="pg">${state.custom.map(k=>`<button class="pk on" data-c="${esc(k)}" title="點一下移除"><i aria-hidden="true"></i><span>${esc(k)}</span></button>`).join("")}</div></section>`:"");
   {const ws=WEEKS(); if(!curWeek) curWeek="cur"; document.getElementById("wk").innerHTML=ws.map((w,i)=>`<option value="${w}" ${w===curWeek?"selected":""}>${weekLabel(w,i,ws)}</option>`).join("");}
   document.getElementById("win").innerHTML = [7,30,90,365,0].map(w=>`<button class="${state.win===w?'on':''}" data-w="${w}">${w?w+'d':'all'}</button>`).join("");
   document.getElementById("hiif").innerHTML = [0,5,10,20].map(v=>`<button class="${state.ifHi===v?'on':''}" data-hi="${v}">${v||'關'}</button>`).join("");
