@@ -185,6 +185,7 @@ chap("hr", "乳房腫瘤｜HR+/HER2− 荷爾蒙陽性", "Canadian = REAL Allian
   ("PIK3CA-mutated relapse on or within 12 months of adjuvant endocrine therapy, no prior adjuvant CDK4/6 inhibitor: inavolisib + palbociclib + fulvestrant.", "41744870 42893682"),
   ("Visceral disease without true visceral crisis: endocrine therapy plus CDK4/6 inhibitor, not chemotherapy.", "41744870"),
   ("Relapse 12 months or more after adjuvant CDK4/6 inhibitor: it may be reused. Within 12 months: choose by ESR1, PIK3CA/AKT/PTEN and BRCA results.", "42893682"),
+  T(["Situation (ESMO v2.0, 2026)", "First line"], [["De novo, or relapse >12 months after adjuvant endocrine therapy", "Aromatase inhibitor + CDK4/6 inhibitor; order of preference ribociclib, abemaciclib, palbociclib"], ["Relapse on or ≤12 months after adjuvant endocrine therapy, PIK3CA wild type", "Fulvestrant + palbociclib, ribociclib or abemaciclib"], ["Same, PIK3CA mutated", "Fulvestrant + palbociclib + inavolisib; or fulvestrant + a CDK4/6 inhibitor"]], "W_esmo_mbc", "Add ovarian suppression or ablation before and around menopause. Chemotherapy first only for imminent organ failure"),
  ]),
  ("After progression", [
   ("ESR1 mutation: switch to an oral SERD, but not one SERD after another outside trials.", "42893682"),
@@ -192,6 +193,8 @@ chap("hr", "乳房腫瘤｜HR+/HER2− 荷爾蒙陽性", "Canadian = REAL Allian
   ("SERENA-6: switching to camizestrant when ESR1 mutation appears, before progression, extended PFS (16.8 vs 9.2 months). ABC8 considers the clinical utility unproven.", "42442380 | 42893682"),
   ("HER2-low, endocrine options exhausted: T-DXd is an option as the first cytotoxic therapy. PFS improved by 5.1 months without a significant overall survival gain.", "42893682"),
   ("Sacituzumab govitecan was not better than chemotherapy as first cytotoxic therapy (ASCENT-07).", "42893682"),
+  T(["Finding (ESMO v2.0, second line)", "Options"], [["PIK3CA mutation", "Fulvestrant + capivasertib, or fulvestrant + alpelisib"], ["AKT1 or PTEN alteration", "Fulvestrant + capivasertib"], ["ESR1 mutation", "Elacestrant or imlunestrant, preferably after a long response to a CDK4/6 inhibitor"], ["Germline BRCA1/2", "Olaparib or talazoparib"], ["Germline PALB2", "Olaparib or talazoparib (not EMA or FDA approved)"], ["No target", "Everolimus + exemestane, fulvestrant or tamoxifen; CDK4/6 inhibitor switch with fulvestrant; fulvestrant alone"]], "W_esmo_mbc", "Fulvestrant combinations assume no earlier fulvestrant. Use steroid mouthwash with everolimus"),
+  T(["No longer suitable for endocrine or targeted therapy (ESMO)", "Options"], [["No previous chemotherapy", "Single-agent chemotherapy; T-DXd if HER2-low or ultralow"], ["Previous chemotherapy", "Sacituzumab govitecan or Dato-DXd; T-DXd if HER2-low"]], "W_esmo_mbc", "Give at least two endocrine-based lines first when possible. Test DPD before capecitabine"),
  ]),
 ])
 
@@ -210,11 +213,14 @@ chap("her2", "乳房腫瘤｜HER2 陽性 HER2-positive", "Canadian = REAL Allian
   ("THP then maintenance remains a standard; T-DXd + pertuzumab is an alternative by shared decision.", "42041719"),
   ("DESTINY-Breast09: median PFS 40.7 vs 26.9 months against THP. Interstitial lung disease occurred in 12.1%, with 2 deaths, so CT surveillance is needed.", "42893682"),
   T(["Maintenance after taxane induction", "Add", "Median PFS"], [["ER+ (PATINA)", "Palbociclib + endocrine therapy", "44.3 vs 29.1 months"], ["ER− preferred (HER2CLIMB-05)", "Tucatinib", "24.9 vs 16.3 months"]], "42893682", "Preferences stated by ABC8"),
+  T(["ESMO v2.0 (2026)", "First line"], [["Suitable for chemotherapy", "Docetaxel + trastuzumab + pertuzumab (at least six docetaxel cycles), or T-DXd + pertuzumab"], ["Maintenance, ER+", "Pertuzumab + trastuzumab + endocrine therapy + palbociclib preferred; alternatives are endocrine therapy without palbociclib, or tucatinib"], ["Maintenance, ER−", "Pertuzumab + trastuzumab, with or without tucatinib"], ["Not suitable for chemotherapy, ER+", "Endocrine therapy + HER2-directed therapy"], ["Not suitable for chemotherapy, ER−", "Trastuzumab with or without pertuzumab"]], "W_esmo_mbc", "Palbociclib and tucatinib maintenance are FDA approved but not EMA approved at this version. Relapse within 6–12 months of adjuvant pertuzumab–trastuzumab or T-DM1 may be treated as second line"),
  ]),
  ("Later lines and brain metastases", [
   ("Second line: T-DXd if not used before. After T-DXd: tucatinib + capecitabine + trastuzumab is preferred.", "42041719"),
   ("Consider brain screening in asymptomatic HER2+ metastatic disease at baseline and at progression (expert opinion).", "42041719"),
   ("Stable or active brain metastases after first line: T-DXd or the tucatinib regimen, sequenced with local therapy by the team.", "42041719"),
+  ("ESMO v2.0, second line: T-DXd preferred, then tucatinib + trastuzumab + capecitabine. T-DM1 is for when T-DXd is not available.", "W_esmo_mbc"),
+  ("Active brain metastases needing local treatment without progression elsewhere: treat locally and keep the same systemic therapy (ESMO).", "W_esmo_mbc"),
  ]),
 ])
 
@@ -234,6 +240,12 @@ chap("tnbc", "乳房腫瘤｜三陰性 TNBC", "Canadian = REAL Alliance 2025; dr
   ("Dato-DXd (TROPION-Breast02): PFS 10.8 vs 5.6 months and OS 23.7 vs 18.7 months against chemotherapy.", "41937088"),
   T(["", "Sacituzumab govitecan", "Dato-DXd"], [["Schedule (21 days)", "Days 1 and 8", "Day 1"], ["Main toxicity", "Hematologic toxicity, diarrhea", "Stomatitis, ocular events"], ["Relapse within 6 months", "Excluded from ASCENT-03", "Included in TROPION-Breast02"]], "42893682", "No head-to-head data"),
   ("Do not routinely give one ADC after another: cross-resistance is unresolved.", "42893682"),
+  T(["ESMO v2.0 (2026)", "First line"], [["PD-L1 positive", "Pembrolizumab + sacituzumab govitecan, or pembrolizumab + chemotherapy (CPS ≥10); atezolizumab + nab-paclitaxel (immune cell PD-L1 ≥1%)"], ["PD-L1 negative, germline BRCA mutated", "Olaparib, talazoparib or carboplatin-based chemotherapy; PARP inhibitors are not approved in first line"], ["PD-L1 negative, BRCA wild type", "Dato-DXd or sacituzumab govitecan if available; otherwise single-agent chemotherapy, or with bevacizumab"]], "W_esmo_mbc", "Dato-DXd is preferred when relapse comes within 6 months of adjuvant therapy. Immunotherapy needs an adequate disease-free interval: ≥6 months for pembrolizumab, ≥12 months for atezolizumab"),
+ ]),
+ ("Metastatic, second line and beyond (ESMO v2.0, 2026)", [
+  ("Germline BRCA wild type: sacituzumab govitecan if not used before, or eribulin, capecitabine or vinorelbine.", "W_esmo_mbc"),
+  ("Germline BRCA or PALB2 mutated: olaparib or talazoparib if not used before, or carboplatin-based chemotherapy.", "W_esmo_mbc"),
+  ("HER2-low after further progression: T-DXd.", "W_esmo_mbc"),
  ]),
 ])
 
@@ -241,8 +253,15 @@ chap("mbc", "乳房腫瘤｜轉移性總論 Metastatic", "", [
  ("Definitions (ABC8)", [
   T(["Endocrine resistance", "Definition"], [["Primary", "Relapse in the first 2 years of adjuvant therapy, or progression within 6 months of first line"], ["Early acquired", "Relapse on therapy after 2 years or within 1 year of finishing, or progression at 6–12 months"], ["Late acquired", "Relapse more than 12 months after finishing, or progression after 12 months"], ["Insensitivity", "Progression within 3 months of any line"]], "42893682", "Mostly prognostic; mainly intended for trials"),
  ]),
+ ("Work-up at diagnosis (ESMO v2.0, 2026)", [
+  ("Biopsy a metastatic lesion to confirm histology and retest ER, PR and HER2. If receptors differ from the primary, treatment can follow the metastasis.", "W_esmo_mbc"),
+  ("Staging: chest and abdominal CT plus bone scan, or FDG PET-CT. Use MRI for suspected cord compression, and CT or X-ray to judge fracture risk.", "W_esmo_mbc"),
+  ("Brain imaging: always with symptoms. Without symptoms, only when finding metastases would change systemic therapy.", "W_esmo_mbc"),
+  T(["Subtype", "Tests that guide treatment"], [["ER+/HER2−", "HER2-low, ultralow or 0; germline BRCA1/2 and PALB2; PIK3CA; ESR1 after progression on an aromatase inhibitor; AKT1 and PTEN in endocrine resistance"], ["TNBC", "PD-L1; HER2-low, ultralow or 0; germline BRCA1/2 and PALB2"], ["Any, if a drug is available", "MSI-H/dMMR, TMB-H, NTRK, BRAF, RET"]], "W_esmo_mbc"),
+ ]),
  ("Local treatment", [
   ("NRG-BR002: adding ablation (93% SBRT) to first-line therapy did not improve PFS (HR 0.92) or OS (HR 1.07) in oligometastatic disease. Keep it for trials or palliation.", "42842849"),
+  ("ESMO v2.0: discuss suspected oligometastatic disease in a multidisciplinary team, start with systemic therapy and decide by response. Ablation of individual lesions may be considered case by case.", "W_esmo_mbc"),
  ]),
  ("Brain metastases", [
   ("Prospective screening at metastatic diagnosis found asymptomatic brain metastases in 24% of TNBC and 17% of HER2+ patients.", "42893682"),

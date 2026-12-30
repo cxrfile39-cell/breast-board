@@ -22,9 +22,10 @@ chap("upd", "先看這裡 What changed 2025–2026", "Updates most likely to cha
    ["HER2+ residual disease, high risk", "T-DXd instead of T-DM1 (DESTINY-Breast05)"],
    ["TNBC, first line, no immunotherapy", "TROP2-directed ADC; Dato-DXd improved overall survival (TROPION-Breast02)"],
    ["Oligometastatic disease", "NRG-BR002: adding ablation did not improve PFS or OS"],
+   ["Metastatic breast cancer", "ESMO living guideline v2.0 (August 2026): TROP2 ADCs for TNBC and T-DXd + pertuzumab for HER2+ are first-line options; inavolisib for early relapse with PIK3CA mutation"],
    ["Early breast cancer", "New ESMO guideline (November 2026) replaces the 2024 version: no routine SLNB in selected low-risk patients; adjuvant giredestrant added as an option"],
    ["Breast cancer in pregnancy", "RCOG third edition (2025): surgery in any trimester, chemotherapy from the second trimester, HER2 and endocrine drugs after birth"]],
-   "43085660 40855616 40209128 42259722 42173036 42616513 42041719 42893682 41937088 42842849", "Surgery and medical oncology"),
+   "43085660 40855616 W_esmo_mbc 40209128 42259722 42173036 42616513 42041719 42893682 41937088 42842849", "Surgery and medical oncology"),
  ]),
 ])
 

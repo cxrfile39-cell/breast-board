@@ -3,5 +3,10 @@
   "t": "BI-RADS v2025: What's New",
   "s": "American College of Radiology",
   "u": "https://edge.sitecorecloud.io/americancoldf5f-acrorgf92a-productioncb02-3650/media/ACR/Files/RADS/BI-RADS/BIRADS-v2025-Whats-New.pdf"
+ },
+ "W_esmo_mbc": {
+  "t": "ESMO Living Guideline: Metastatic Breast Cancer, v2.0 (August 2026)",
+  "s": "de Azambuja et al. ESMO; based on Ann Oncol 2026;37:1203-1219",
+  "u": "https://www.esmo.org/guidelines/living-guidelines/esmo-living-guideline-metastatic-breast-cancer"
  }
 }
