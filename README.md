@@ -14,3 +14,5 @@
 - 內容為篩選整理，請以原文為準，不構成臨床建議。
 
 製作者：JH CHIU MD，以 Claude 協助開發
+
+`nhi.html`：乳癌用藥健保給付規定。開啟時讀取同網域 `/-nhi-drug-rules/data/`（repo cxrfile39-cell/-nhi-drug-rules）的 meta、changes 與各章 JSON，篩出提到乳癌的條文；本 repo 不另存條文。該站改網址或資料格式時要同步調整。
