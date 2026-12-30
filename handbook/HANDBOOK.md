@@ -1,6 +1,6 @@
 # 乳房重點筆記
 
-更新：2026-12-30　內容 388 條、來源 158 筆。此檔由 `build.py` 產生，請改 `content_a.py`／`content_b.py`。
+更新：2026-12-30　內容 416 條、來源 168 筆。此檔由 `build.py` 產生，請改 `content_a.py`／`content_b.py`。
 
 個人整理，僅供參考；非任何學會或醫院的官方文件，不能取代院內規範或原始文獻。
 
@@ -17,6 +17,7 @@
 - [乳房放射｜人工智慧 AI](#ai)
 - [乳房放射｜核醫 PET](#nm)
 - [乳房放射｜放射治療 Radiotherapy](#rt)
+- [放射重點筆記補充 From Radiology notes](#radsync)
 - [乳房外科｜乳房保留手術 Breast conservation](#bcs)
 - [乳房外科｜全切除與重建 Mastectomy & reconstruction](#mast)
 - [乳房外科｜腋下手術 Axilla](#ax)
@@ -566,26 +567,128 @@ Wire-free options are acceptable alternatives [[75]](#r75)[[76]](#r76)[[77]](#r7
 - DEGRO 2026 separates indications for upfront surgery from those after neoadjuvant therapy, including de-escalation when nodes become negative. [[98]](#r98)
 - ESMO 2026: do not routinely irradiate regional nodes when cT1–3 cN1 disease becomes ypN0 after neoadjuvant chemotherapy. [[10]](#r10)
 
+<a id="radsync"></a>
+
+## 放射重點筆記補充 From Radiology notes
+
+*以下是「放射重點筆記」對應章節中、本筆記尚未收錄的條目，每週一自動同步；條目與來源原樣取自放射重點筆記。本筆記之後寫入相同內容時，會自動從這裡移除。*
+
+### Screening and density
+
+- Taiwan data: about 4–5 cancers per 1000 screens; recall rate fell from 9.90% to 8.15%. [[23]](#r23)
+- Supplemental US in dense breasts finds about 1.8–4.6 more cancers per 1000. [[37]](#r37)
+
+### BI-RADS and calcifications
+
+- BI-RADS 3 follow-up at 6 and 12 months from recall, then continue if stable. [[39]](#r39)
+- The 5th edition US lexicon had no “nonmass” term; v2025 adds non-mass lesion, in line with the Japanese guideline. [[1]](#r1)[[99]](#r99)
+
+### BI-RADS v2025: what’s new
+
+
+| Section | Change |
+|---|---|
+| Category 0 | Split into need for additional imaging and need for prior comparison |
+| Mammography: mass | On DBT, two views not required; microlobulated removed (use indistinct); lobular becomes lobulated |
+| Mammography: calcifications | Popcorn and dystrophic merged into coarse; milk of calcium becomes layering |
+| Mammography: asymmetry | Developing asymmetry removed |
+| Ultrasound | Non-mass lesion added; combined posterior features removed |
+| MRI | Focus removed; irregular margin under non-circumscribed; rim becomes thick rim; NME multiple regions removed |
+| CEM | Now a full chapter instead of a supplement |
+
+[[1]](#r1)
+
+- EUSOBI 2026 on contrast-enhanced mammography: strongest evidence for screening recalls and dense breasts; MRI remains better for some indications. [[6]](#r6)
+
+### Breast MRI and CEM
+
+- Interpret morphology together with kinetics; silicone-specific sequences are the most accurate for implant rupture. [[48]](#r48)
+- CEM: iodinated contrast 1.5 mL/kg; low-energy images resemble standard mammography; high energy about 45 kVp exploits the iodine K-edge. [[41]](#r41)
+- CEM adds the descriptor lesion conspicuity (low, moderate, high), which correlates with malignancy. [[41]](#r41)
+
+### Male breast and biopsy
+
+- DBT-guided biopsy may succeed more often than stereotactic biopsy, and faster. [[34]](#r34)
+
+### Cancer types, treatment response and implants
+
+- DCIS: linear or segmental calcifications on mammography, nonmass enhancement on MRI. [[100]](#r100)
+- Invasive lobular carcinoma: spiculated mass or architectural distortion; mammographic sensitivity 34–92%. [[101]](#r101) MRI and contrast-enhanced mammography are more sensitive and size it better. [[101]](#r101)
+- Silicone implant rupture can be intra- or extracapsular; silicone may reach axillary, internal mammary and mediastinal nodes, and even liver and spleen. [[102]](#r102) In nodes it gives a “snowstorm” on US. [[103]](#r103)
+
+### Nipple discharge
+
+- Suspicious: spontaneous, unilateral, uniductal, persistent, bloody or serous, or with a mass. [[61]](#r61) Papilloma and ductal ectasia are the most common causes. [[61]](#r61)
+- Mammography comes first but has only 20–25% sensitivity here, so a negative study does not exclude disease. [[61]](#r61)
+
+### Pregnancy and lactation
+
+- Pregnancy-associated breast cancer: diagnosed during pregnancy, the first year postpartum or breastfeeding. [[60]](#r60)
+- Ultrasound is the initial test. [[60]](#r60) Mammography is recommended when cancer is clinically suspected (sensitivity 78–90%). [[60]](#r60)
+- Gadolinium crosses the placenta, so MRI is not routine in pregnancy; it is safe during breastfeeding. [[60]](#r60)
+
+### Axillary lymph nodes
+
+- Normal node: oval or bean-shaped, usually no larger than 1 cm. [[63]](#r63)
+
+### B3 (high-risk) lesions: 2023 international consensus
+
+
+| Lesion on core biopsy | Panel preference |
+|---|---|
+| Atypical ductal hyperplasia | Open excision (76%) |
+| Phyllodes tumor, benign or borderline | Open excision (94%) |
+| Classical lobular neoplasia | Vacuum-assisted excision (78%) |
+| Flat epithelial atypia | Vacuum-assisted (60%) or open excision |
+| Papilloma without atypia | Vacuum-assisted (55%) or open excision |
+| Radial scar | Vacuum-assisted excision (58%) |
+
+Next step after core needle biopsy [[74]](#r74)
+
+- Surveillance is acceptable after complete vacuum-assisted removal for most B3 lesions other than atypical ductal hyperplasia. [[74]](#r74)
+- Atypical ductal hyperplasia often shows fine pleomorphic, linear or segmental calcifications. [[74]](#r74)
+
+### Inflammatory breast cancer
+
+- Clinical diagnosis: rapid onset (&lt;6 months) of erythema and edema or peau d’orange. [[104]](#r104)
+- Do mammography and ultrasound for diffuse skin or parenchymal change, multicentric disease and suspicious nodes. [[104]](#r104) MRI and skin biopsy help when no mass is found. [[104]](#r104)
+
+### After mastectomy and reconstruction
+
+
+| Situation (ACR AC) | Imaging |
+|---|---|
+| Screening, no reconstruction | Usually not appropriate |
+| Screening, implant reconstruction | Usually not appropriate |
+| Screening, autologous reconstruction after cancer | Mammography or DBT may be appropriate |
+| Palpable lump or significant pain | Ultrasound first |
+
+Imaging on the mastectomy side [[105]](#r105)
+
+- Fat necrosis: oil cyst, coarse calcification, focal asymmetry, microcalcifications or a spiculated mass. [[106]](#r106) It can mimic carcinoma. [[106]](#r106)
+- MRI after flap reconstruction: fibrosis has low signal with no or minimal gradual enhancement; recurrence enhances strongly with washout. [[107]](#r107)
+- Free silicone on ultrasound: echogenic nodule with dirty shadowing (snowstorm sign). [[108]](#r108)
+
 <a id="bcs"></a>
 
 ## 乳房外科｜乳房保留手術 Breast conservation
 
 ### Margins and re-excision
 
-- DCIS after lumpectomy, whole-breast RT and endocrine therapy (postmenopausal, HR+): 10-year local recurrence was 5.3% with margins below 2 mm vs 3.8% with wider margins. [[99]](#r99) Margin width was not significant after adjustment, so re-excision for close margins can be reconsidered. [[99]](#r99)
-- After neoadjuvant chemotherapy: positive margins (tumor on ink) 9.7% and re-excision 14.0%, the latter varying widely between studies. [[100]](#r100) Residual DCIS and lobular cancer raise the risk. [[100]](#r100)
+- DCIS after lumpectomy, whole-breast RT and endocrine therapy (postmenopausal, HR+): 10-year local recurrence was 5.3% with margins below 2 mm vs 3.8% with wider margins. [[109]](#r109) Margin width was not significant after adjustment, so re-excision for close margins can be reconsidered. [[109]](#r109)
+- After neoadjuvant chemotherapy: positive margins (tumor on ink) 9.7% and re-excision 14.0%, the latter varying widely between studies. [[110]](#r110) Residual DCIS and lobular cancer raise the risk. [[110]](#r110)
 - Lesion type matters: pleomorphic and florid LCIS need negative margins; ADH does not. [[16]](#r16)
 - ESMO 2026 margins: no ink on tumor for invasive cancer, at least 2 mm for DCIS. [[10]](#r10) Clip the tumor bed to guide radiotherapy. [[10]](#r10)
 
 ### Second conservation after ipsilateral recurrence
 
-- An international Delphi panel accepts repeat breast conservation in selected patients. [[101]](#r101)
-- More suitable: at least 60 months since first surgery, low-risk by partial-breast criteria, luminal type, and no grade 3 late toxicity. [[101]](#r101)
-- HER2-positive or triple-negative disease is not an absolute contraindication. [[101]](#r101) Clear margins and tumor-bed reirradiation matter. [[101]](#r101)
+- An international Delphi panel accepts repeat breast conservation in selected patients. [[111]](#r111)
+- More suitable: at least 60 months since first surgery, low-risk by partial-breast criteria, luminal type, and no grade 3 late toxicity. [[111]](#r111)
+- HER2-positive or triple-negative disease is not an absolute contraindication. [[111]](#r111) Clear margins and tumor-bed reirradiation matter. [[111]](#r111)
 
 ### Technique
 
-- Minimal-incision endoscopic conservation improved scar and satisfaction scores over open surgery in a multicenter trial. [[102]](#r102) Median follow-up was 30 months, too short for oncologic conclusions. [[102]](#r102)
+- Minimal-incision endoscopic conservation improved scar and satisfaction scores over open surgery in a multicenter trial. [[112]](#r112) Median follow-up was 30 months, too short for oncologic conclusions. [[112]](#r112)
 
 <a id="mast"></a>
 
@@ -593,14 +696,14 @@ Wire-free options are acceptable alternatives [[75]](#r75)[[76]](#r76)[[77]](#r7
 
 ### Robotic nipple-sparing mastectomy
 
-- Single-port robotic vs open (randomized, 74 patients): similar margins and complications, but longer operating time (141.6 vs 83.9 min). [[103]](#r103)
-- Meta-analysis: no short-term safety or margin disadvantage; the evidence is mostly retrospective and still insufficient. [[104]](#r104)
+- Single-port robotic vs open (randomized, 74 patients): similar margins and complications, but longer operating time (141.6 vs 83.9 min). [[113]](#r113)
+- Meta-analysis: no short-term safety or margin disadvantage; the evidence is mostly retrospective and still insufficient. [[114]](#r114)
 
 ### Reconstruction
 
-- Two-stage prepectoral reconstruction: major 90-day complications were 13.2% with ADM and 13.1% without, so ADM was noninferior. [[105]](#r105)
-- Antibiotics with tissue expanders (ASSERT): infection 17% after one preoperative dose vs 11% with 7 postoperative days. [[106]](#r106) Noninferiority was not shown, nor was the longer course proven better. [[106]](#r106)
-- BIA-ALCL (EURAPS): prevalence with textured implants is higher than previously believed. [[107]](#r107) Total capsulectomy may be considered for risk reduction, case by case. [[107]](#r107)
+- Two-stage prepectoral reconstruction: major 90-day complications were 13.2% with ADM and 13.1% without, so ADM was noninferior. [[115]](#r115)
+- Antibiotics with tissue expanders (ASSERT): infection 17% after one preoperative dose vs 11% with 7 postoperative days. [[116]](#r116) Noninferiority was not shown, nor was the longer course proven better. [[116]](#r116)
+- BIA-ALCL (EURAPS): prevalence with textured implants is higher than previously believed. [[117]](#r117) Total capsulectomy may be considered for risk reduction, case by case. [[117]](#r117)
 - Omit or delay immediate reconstruction when locoregional recurrence risk is high or RT is urgent; generally avoid it in T4d disease (ESMO). [[10]](#r10)
 - Treating BIA-ALCL (ESMO): remove the implant with complete capsulectomy in early-stage disease. [[10]](#r10) Advanced disease needs multimodal lymphoma therapy. [[10]](#r10)
 
@@ -612,10 +715,10 @@ Wire-free options are acceptable alternatives [[75]](#r75)[[76]](#r76)[[77]](#r7
 
 - ASCO 2025: do not routinely perform SLNB when all apply: postmenopausal and ≥50 years, tumor ≤2 cm, grade 1–2, HR+/HER2−, negative axillary ultrasound, and breast-conserving therapy. [[13]](#r13)
 - No ALND with one or two positive sentinel nodes if breast conservation and whole-breast RT are given. [[13]](#r13) After mastectomy, RT with regional nodal irradiation may replace ALND. [[13]](#r13)
-- INSEMA (cN0, T1–T2, breast conservation): omitting SLNB was noninferior at 6 years (HR 0.91). [[108]](#r108) Axillary recurrence was 1.0% vs 0.3%, with less lymphedema and arm pain. [[108]](#r108)
-- SENOMAC (cN0, one or two sentinel macrometastases): omitting ALND was noninferior for 5-year recurrence-free survival (89.7% vs 88.7%). [[109]](#r109) About 89% received nodal RT. [[109]](#r109)
-- HR+/HER2−: do not perform ALND only to decide on systemic therapy when one or two sentinel nodes are positive (Canada). [[110]](#r110)
-- Palpable cN1 HR+/HER2− disease: SLNB alone was used in 76% of a single-arm trial. [[111]](#r111) Resect the palpable nodes, because they were blue or radioactive in only 66.5%. [[111]](#r111)
+- INSEMA (cN0, T1–T2, breast conservation): omitting SLNB was noninferior at 6 years (HR 0.91). [[118]](#r118) Axillary recurrence was 1.0% vs 0.3%, with less lymphedema and arm pain. [[118]](#r118)
+- SENOMAC (cN0, one or two sentinel macrometastases): omitting ALND was noninferior for 5-year recurrence-free survival (89.7% vs 88.7%). [[119]](#r119) About 89% received nodal RT. [[119]](#r119)
+- HR+/HER2−: do not perform ALND only to decide on systemic therapy when one or two sentinel nodes are positive (Canada). [[120]](#r120)
+- Palpable cN1 HR+/HER2− disease: SLNB alone was used in 76% of a single-arm trial. [[121]](#r121) Resect the palpable nodes, because they were blue or radioactive in only 66.5%. [[121]](#r121)
 - ESMO 2026 also advises against routine SLNB in low-risk patients having breast conservation with whole-breast RT. [[10]](#r10) Its example is slightly stricter than ASCO: tumor &lt;2 cm and no lymphovascular invasion. [[10]](#r10)[[13]](#r13)
 - ESMO: axillary RT can replace ALND in T1–2 cN0 with one or two positive sentinel nodes. [[10]](#r10) More than two positive nodes: completion ALND. [[10]](#r10)
 
@@ -645,47 +748,47 @@ International surgeon consensus; eligibility agreed for up to three involved nod
 
 ### Mastitis and abscess
 
-- Lactational mastitis: separate noninfectious (supportive care) from infectious (often needs intervention). [[112]](#r112)
-- Thick collections usually need a stab incision with a drain and no packing. [[112]](#r112) Operative drainage is for patients who cannot tolerate an office procedure. [[112]](#r112)
-- Phlegmon: antibiotics for at least 10 days. [[112]](#r112)
+- Lactational mastitis: separate noninfectious (supportive care) from infectious (often needs intervention). [[122]](#r122)
+- Thick collections usually need a stab incision with a drain and no packing. [[122]](#r122) Operative drainage is for patients who cannot tolerate an office procedure. [[122]](#r122)
+- Phlegmon: antibiotics for at least 10 days. [[122]](#r122)
 
 ### Granulomatous mastitis
 
-- Confirm on core biopsy. [[112]](#r112) It often recurs and can take up to 18 months to resolve. [[112]](#r112)
-- Cystic neutrophilic type (Corynebacterium): empiric doxycycline. [[112]](#r112) Without these features or another organism, empiric antibiotics have no role. [[112]](#r112)
-- Worsening symptoms: repeated intralesional steroid. [[112]](#r112) Avoid excision and repeated aspiration. [[112]](#r112)
-- Refractory: oral steroids, then methotrexate or azathioprine. [[112]](#r112)
+- Confirm on core biopsy. [[122]](#r122) It often recurs and can take up to 18 months to resolve. [[122]](#r122)
+- Cystic neutrophilic type (Corynebacterium): empiric doxycycline. [[122]](#r122) Without these features or another organism, empiric antibiotics have no role. [[122]](#r122)
+- Worsening symptoms: repeated intralesional steroid. [[122]](#r122) Avoid excision and repeated aspiration. [[122]](#r122)
+- Refractory: oral steroids, then methotrexate or azathioprine. [[122]](#r122)
 
 ### Periductal mastitis (SMOLD)
 
-- Antibiotics and aspiration first; excise the diseased ducts for fistula or recurrence. [[112]](#r112)
+- Antibiotics and aspiration first; excise the diseased ducts for fistula or recurrence. [[122]](#r122)
 
 ### Phyllodes tumor
 
-- Benign, borderline and malignant types need different strategies. [[113]](#r113) Evidence is thinnest for borderline tumors. [[114]](#r114)
-- Margin: one meta-analysis favors at least 1 cm. [[115]](#r115) Adjuvant RT lowered recurrence only in malignant tumors. [[115]](#r115)
-- Borderline or malignant: breast conservation has more local recurrence than mastectomy (RR 2.25), but no worse survival. [[116]](#r116) Offer it where feasible. [[116]](#r116)
+- Benign, borderline and malignant types need different strategies. [[123]](#r123) Evidence is thinnest for borderline tumors. [[124]](#r124)
+- Margin: one meta-analysis favors at least 1 cm. [[125]](#r125) Adjuvant RT lowered recurrence only in malignant tumors. [[125]](#r125)
+- Borderline or malignant: breast conservation has more local recurrence than mastectomy (RR 2.25), but no worse survival. [[126]](#r126) Offer it where feasible. [[126]](#r126)
 - Benign and borderline tumors: wide local excision, without routine node dissection or systemic therapy (ESMO). [[10]](#r10)
 
 ### Intraductal papilloma without atypia
 
-- Concordant on imaging: carcinoma was found at excision in only 1.4%, so surveillance is reasonable. [[117]](#r117)
-- Consider surgery with risk factors such as size ≥10 mm, palpable mass, multiple papillomas, calcification, or a history of breast cancer. [[118]](#r118)
+- Concordant on imaging: carcinoma was found at excision in only 1.4%, so surveillance is reasonable. [[127]](#r127)
+- Consider surgery with risk factors such as size ≥10 mm, palpable mass, multiple papillomas, calcification, or a history of breast cancer. [[128]](#r128)
 
 ### Breast pain and nipple discharge
 
-- Breast pain without a mass or other finding rarely means cancer. [[119]](#r119) Try conservative measures first, and drugs only for severe symptoms. [[119]](#r119)
-- Tamoxifen helps long-standing mastalgia; 10 mg worked as well as 20 mg over 3 months. [[120]](#r120)
-- Pathologic nipple discharge hides a malignancy in 5–12%. [[121]](#r121) Add MRI when mammography and ultrasound show no cause. [[121]](#r121)
+- Breast pain without a mass or other finding rarely means cancer. [[129]](#r129) Try conservative measures first, and drugs only for severe symptoms. [[129]](#r129)
+- Tamoxifen helps long-standing mastalgia; 10 mg worked as well as 20 mg over 3 months. [[130]](#r130)
+- Pathologic nipple discharge hides a malignancy in 5–12%. [[131]](#r131) Add MRI when mammography and ultrasound show no cause. [[131]](#r131)
 
 ### Paget disease of the nipple
 
-- Itching, scaling and erythema of the nipple can mimic eczema. [[122]](#r122) Nearly all cases have an underlying in situ or invasive cancer, so image and biopsy. [[122]](#r122)
+- Itching, scaling and erythema of the nipple can mimic eczema. [[132]](#r132) Nearly all cases have an underlying in situ or invasive cancer, so image and biopsy. [[132]](#r132)
 
 ### After a diagnosis of atypia
 
 - ADH, ALH and classic LCIS raise future cancer risk: offer formal risk assessment and risk-reduction counseling. [[16]](#r16) Flat epithelial atypia has no proven increase. [[16]](#r16)
-- Symptomatic B3 lesions (241 cases): 9.12% were upgraded to malignancy. [[123]](#r123) Atypia and age over 50 predicted later cancer. [[123]](#r123)
+- Symptomatic B3 lesions (241 cases): 9.12% were upgraded to malignancy. [[133]](#r133) Atypia and age over 50 predicted later cancer. [[133]](#r133)
 
 <a id="gen"></a>
 
@@ -693,10 +796,10 @@ International surgeon consensus; eligibility agreed for up to three involved nod
 
 ### Germline testing
 
-- ESMO panel for breast cancer patients: BRCA1, BRCA2, PALB2, RAD51C, RAD51D, and TP53 when diagnosed before 40; BRIP1 is optional. [[124]](#r124)
-- CHEK2 and ATM lacked enough evidence of lowering mortality. [[124]](#r124) Syndromic genes (STK11, PTEN, NF1, CDH1) are strongly discouraged on this panel. [[124]](#r124)
-- Other guidance is broader, so follow the panel used locally. [[124]](#r124) In TNBC, offer multigene testing to every patient (Canada). [[125]](#r125)
-- Test BRCA1/2 whenever the result may guide treatment, regardless of family history (AGO). [[126]](#r126)
+- ESMO panel for breast cancer patients: BRCA1, BRCA2, PALB2, RAD51C, RAD51D, and TP53 when diagnosed before 40; BRIP1 is optional. [[134]](#r134)
+- CHEK2 and ATM lacked enough evidence of lowering mortality. [[134]](#r134) Syndromic genes (STK11, PTEN, NF1, CDH1) are strongly discouraged on this panel. [[134]](#r134)
+- Other guidance is broader, so follow the panel used locally. [[134]](#r134) In TNBC, offer multigene testing to every patient (Canada). [[135]](#r135)
+- Test BRCA1/2 whenever the result may guide treatment, regardless of family history (AGO). [[136]](#r136)
 - Family history alone misses about half of carriers (ESMO 2022). [[27]](#r27) Test adult relatives only, except for TP53. [[27]](#r27)
 
 ### Treatment consequences
@@ -708,7 +811,7 @@ International surgeon consensus; eligibility agreed for up to three involved nod
 | HR+/HER2−, after upfront surgery and chemotherapy | ≥4 positive nodes |
 | TNBC, after neoadjuvant chemotherapy | No pCR |
 
-Germline BRCA1/2 pathogenic variant [[126]](#r126)
+Germline BRCA1/2 pathogenic variant [[136]](#r136)
 
 
 ### Lifetime risk by gene (ESMO 2022)
@@ -785,9 +888,9 @@ Adjust to family history. Salpingectomy with delayed oophorectomy only in trials
 | Premenopausal, ≥35 years, childbearing complete | Tamoxifen 20 mg/day for 5 years |
 | Postmenopausal | Tamoxifen 20 mg, raloxifene 60 mg, exemestane 25 mg or anastrozole 1 mg daily |
 
-Do not give raloxifene or aromatase inhibitors to premenopausal women for risk reduction [[127]](#r127)
+Do not give raloxifene or aromatase inhibitors to premenopausal women for risk reduction [[137]](#r137)
 
-- Low-dose tamoxifen (5 mg/day for 3 years) after ADH, LCIS or DCIS: 10-year recurrence HR 0.58, and 0.50 in DCIS. [[128]](#r128) Serious adverse events were not increased. [[128]](#r128)
+- Low-dose tamoxifen (5 mg/day for 3 years) after ADH, LCIS or DCIS: 10-year recurrence HR 0.58, and 0.50 in DCIS. [[138]](#r138) Serious adverse events were not increased. [[138]](#r138)
 
 <a id="peri"></a>
 
@@ -795,19 +898,19 @@ Do not give raloxifene or aromatase inhibitors to premenopausal women for risk r
 
 ### Prevention
 
-- Progressive resistance exercise lowers lymphedema risk (RR 0.68, 11 trials, moderate certainty). [[129]](#r129)
-- Axillary reverse mapping (OR 0.28) and preventive lymphovenous anastomosis (OR 0.25) both reduce lymphedema, with no difference between them. [[130]](#r130)
+- Progressive resistance exercise lowers lymphedema risk (RR 0.68, 11 trials, moderate certainty). [[139]](#r139)
+- Axillary reverse mapping (OR 0.28) and preventive lymphovenous anastomosis (OR 0.25) both reduce lymphedema, with no difference between them. [[140]](#r140)
 
 ### Enhanced recovery (ERAS)
 
-- Reconstruction: minimal fasting and early feeding, opioid-sparing analgesia, nausea prophylaxis, warming and early mobilization. [[131]](#r131)
-- DIEP flap: ERAS shortened stay by 1.12 days and reduced opioid use, without more serious adverse outcomes. [[132]](#r132)
+- Reconstruction: minimal fasting and early feeding, opioid-sparing analgesia, nausea prophylaxis, warming and early mobilization. [[141]](#r141)
+- DIEP flap: ERAS shortened stay by 1.12 days and reduced opioid use, without more serious adverse outcomes. [[142]](#r142)
 
 ### Established lymphedema (WSRM)
 
-- Assess with standardized circumference measurements and photographs, plus lymphoscintigraphy or ICG lymphography. [[133]](#r133)
-- Conservative therapy and compression come first. [[133]](#r133) Then choose physiologic surgery (anastomosis or node transfer) or debulking such as liposuction by severity. [[133]](#r133)
-- After surgery: review every 3 months, image yearly, and follow for up to 5 years. [[133]](#r133)
+- Assess with standardized circumference measurements and photographs, plus lymphoscintigraphy or ICG lymphography. [[143]](#r143)
+- Conservative therapy and compression come first. [[143]](#r143) Then choose physiologic surgery (anastomosis or node transfer) or debulking such as liposuction by severity. [[143]](#r143)
+- After surgery: review every 3 months, image yearly, and follow for up to 5 years. [[143]](#r143)
 
 <a id="path"></a>
 
@@ -815,7 +918,7 @@ Do not give raloxifene or aromatase inhibitors to premenopausal women for risk r
 
 ### ER, PR and HER2
 
-- ER or PR positive: at least 1% of tumor nuclei. [[126]](#r126) ER 1–10% is reported as ER low positive, with uncertain endocrine benefit. [[126]](#r126)
+- ER or PR positive: at least 1% of tumor nuclei. [[136]](#r136) ER 1–10% is reported as ER low positive, with uncertain endocrine benefit. [[136]](#r136)
 
 | HER2 category | Definition |
 |---|---|
@@ -824,15 +927,15 @@ Do not give raloxifene or aromatase inhibitors to premenopausal women for risk r
 | Ultralow | IHC 0 with faint membrane staining |
 | Null | IHC 0 with no staining |
 
-Report null and ultralow separately [[126]](#r126)[[134]](#r134)
+Report null and ultralow separately [[136]](#r136)[[144]](#r144)
 
-- Re-biopsy recurrent or metastatic disease whenever feasible, because receptor status can change. [[126]](#r126)
+- Re-biopsy recurrent or metastatic disease whenever feasible, because receptor status can change. [[136]](#r136)
 
 ### Ki-67, PD-L1 and gene assays
 
-- Ki-67: fixed cut-offs have limits, and value depends on standardized staining and scoring (UK). [[135]](#r135)
-- PD-L1: 22C3 CPS ≥10 is for pembrolizumab in metastatic TNBC. [[126]](#r126) It is not interchangeable with SP142, and early TNBC needs no PD-L1 test for pembrolizumab. [[126]](#r126)
-- Gene expression assays: use in HR+/HER2− N0–1 on untreated tissue, together with clinical and pathologic factors. [[126]](#r126)
+- Ki-67: fixed cut-offs have limits, and value depends on standardized staining and scoring (UK). [[145]](#r145)
+- PD-L1: 22C3 CPS ≥10 is for pembrolizumab in metastatic TNBC. [[136]](#r136) It is not interchangeable with SP142, and early TNBC needs no PD-L1 test for pembrolizumab. [[136]](#r136)
+- Gene expression assays: use in HR+/HER2− N0–1 on untreated tissue, together with clinical and pathologic factors. [[136]](#r136)
 - ESMO 2026 on gene assays before chemotherapy in HR+/HER2−: recommended after menopause up to pN2. [[10]](#r10) Before menopause they can be used in pN0, with individual discussion in pN1. [[10]](#r10)
 - OPTIMA (age >40, 0–9 positive nodes): omitting chemotherapy by assay result was noninferior. [[10]](#r10) ESMO wants longer follow-up before broad use in premenopausal and pN2 patients. [[10]](#r10)
 - Early TNBC: tumor-infiltrating lymphocytes give prognostic information; PD-L1 should not guide treatment (ESMO). [[10]](#r10)
@@ -849,18 +952,18 @@ Report null and ultralow separately [[126]](#r126)[[134]](#r134)
 
 ### Local treatment
 
-- Radiotherapy guided by the 12-gene DCIS Score: 5-year ipsilateral events were about 5% both with a low score without RT and with a higher score with RT. [[136]](#r136) The trial was small and needs confirmation. [[136]](#r136)
-- COMET (low-risk DCIS, median follow-up 36.9 months): active monitoring was noninferior to surgery. [[137]](#r137) Two-year ipsilateral invasive cancer was 4.2% vs 5.9%. [[137]](#r137)
-- COMET quality of life, anxiety and depression were similar in both groups over 2 years. [[138]](#r138)
-- Vacuum excision alone is not enough: residual disease remained in 67.4% even when imaging showed complete removal. [[139]](#r139)
-- Small (≤10 mm), low- or intermediate-grade lesions are the best candidates for active surveillance trials. [[139]](#r139)
+- Radiotherapy guided by the 12-gene DCIS Score: 5-year ipsilateral events were about 5% both with a low score without RT and with a higher score with RT. [[146]](#r146) The trial was small and needs confirmation. [[146]](#r146)
+- COMET (low-risk DCIS, median follow-up 36.9 months): active monitoring was noninferior to surgery. [[147]](#r147) Two-year ipsilateral invasive cancer was 4.2% vs 5.9%. [[147]](#r147)
+- COMET quality of life, anxiety and depression were similar in both groups over 2 years. [[148]](#r148)
+- Vacuum excision alone is not enough: residual disease remained in 67.4% even when imaging showed complete removal. [[149]](#r149)
+- Small (≤10 mm), low- or intermediate-grade lesions are the best candidates for active surveillance trials. [[149]](#r149)
 - ESMO 2026: active monitoring, with or without endocrine therapy, may be offered to selected patients with low-risk DCIS by shared decision. [[10]](#r10)
 - RT after breast conservation halves local recurrence without improving survival. [[10]](#r10) Omitting it adds about 1% recurrence per year (ESMO). [[10]](#r10)
 
 ### Endocrine therapy
 
-- Tamoxifen reduced in-breast recurrence in trials (HR 0.69). [[140]](#r140) Neither trials nor cohorts showed a breast cancer–specific survival benefit. [[140]](#r140)
-- Low-dose tamoxifen (5 mg/day for 3 years) halved recurrence in the DCIS subgroup (HR 0.50). [[128]](#r128)
+- Tamoxifen reduced in-breast recurrence in trials (HR 0.69). [[150]](#r150) Neither trials nor cohorts showed a breast cancer–specific survival benefit. [[150]](#r150)
+- Low-dose tamoxifen (5 mg/day for 3 years) halved recurrence in the DCIS subgroup (HR 0.50). [[138]](#r138)
 - ESMO 2026: tamoxifen or an aromatase inhibitor after breast conservation for HR+ DCIS. [[10]](#r10) Low-dose tamoxifen is an alternative when full dose is not tolerated, mainly after menopause. [[10]](#r10)
 
 <a id="hr"></a>
@@ -871,9 +974,9 @@ Report null and ultralow separately [[126]](#r126)[[134]](#r134)
 
 ### Premenopausal endocrine therapy
 
-- Ovarian suppression lowers 15-year recurrence and death even after chemotherapy or tamoxifen (EBCTCG, 23 trials). [[141]](#r141)
-- In trials with tamoxifen as background, the gain looked larger below 45 years (recurrence RR 0.73) than at 45–54 (RR 0.95). [[141]](#r141)
-- SOFT/TEXT at 15 years: meaningful survival benefit from exemestane or ovarian suppression is limited to high-risk patients, such as very young or high-grade. [[142]](#r142)
+- Ovarian suppression lowers 15-year recurrence and death even after chemotherapy or tamoxifen (EBCTCG, 23 trials). [[151]](#r151)
+- In trials with tamoxifen as background, the gain looked larger below 45 years (recurrence RR 0.73) than at 45–54 (RR 0.95). [[151]](#r151)
+- SOFT/TEXT at 15 years: meaningful survival benefit from exemestane or ovarian suppression is limited to high-risk patients, such as very young or high-grade. [[152]](#r152)
 
 ### Adjuvant intensification
 
@@ -884,10 +987,10 @@ Report null and ultralow separately [[126]](#r126)[[134]](#r134)
 | Ribociclib | Any positive node; T3; or T2N0 with Ki-67 >20%, grade 3 or high genomic risk | 3 years |
 | Olaparib | Germline BRCA1/2 with high risk | 1 year |
 
-With endocrine therapy [[126]](#r126)
+With endocrine therapy [[136]](#r136)
 
-- Bisphosphonates for postmenopausal women, natural or induced, at higher risk (Canada). [[110]](#r110)
-- Base CDK4/6 eligibility on the stage at presentation, not on the stage after neoadjuvant therapy. [[110]](#r110)
+- Bisphosphonates for postmenopausal women, natural or induced, at higher risk (Canada). [[120]](#r120)
+- Base CDK4/6 eligibility on the stage at presentation, not on the stage after neoadjuvant therapy. [[120]](#r120)
 
 | Drug (ESMO 2026) | Who | Duration |
 |---|---|---|
@@ -905,14 +1008,14 @@ Premenopausal patients also need ovarian suppression with ribociclib or giredest
 
 ### Neoadjuvant choices
 
-- cN2–3 or inflammatory disease: neoadjuvant chemotherapy. [[110]](#r110) Postmenopausal T1–2N1: surgery first (Canada). [[110]](#r110)
-- Do not use neoadjuvant CDK4/6 inhibitors with curative intent, or neoadjuvant immunotherapy, outside trials. [[110]](#r110)
+- cN2–3 or inflammatory disease: neoadjuvant chemotherapy. [[120]](#r120) Postmenopausal T1–2N1: surgery first (Canada). [[120]](#r120)
+- Do not use neoadjuvant CDK4/6 inhibitors with curative intent, or neoadjuvant immunotherapy, outside trials. [[120]](#r120)
 
 ### Metastatic, first line
 
 - CDK4/6 inhibitor plus endocrine therapy is standard for most patients. [[18]](#r18) Endocrine therapy alone is acceptable in carefully selected ones (ABC8). [[18]](#r18)
-- PIK3CA-mutated relapse on or within 12 months of adjuvant endocrine therapy, no prior adjuvant CDK4/6 inhibitor: inavolisib + palbociclib + fulvestrant. [[143]](#r143)[[18]](#r18)
-- Visceral disease without true visceral crisis: endocrine therapy plus CDK4/6 inhibitor, not chemotherapy. [[143]](#r143)
+- PIK3CA-mutated relapse on or within 12 months of adjuvant endocrine therapy, no prior adjuvant CDK4/6 inhibitor: inavolisib + palbociclib + fulvestrant. [[153]](#r153)[[18]](#r18)
+- Visceral disease without true visceral crisis: endocrine therapy plus CDK4/6 inhibitor, not chemotherapy. [[153]](#r153)
 - Relapse 12 months or more after adjuvant CDK4/6 inhibitor: it may be reused. [[18]](#r18) Within 12 months: choose by ESR1, PIK3CA/AKT/PTEN and BRCA results. [[18]](#r18)
 
 | Situation (ESMO v2.0, 2026) | First line |
@@ -927,8 +1030,8 @@ Add ovarian suppression or ablation before and around menopause. Chemotherapy fi
 ### After progression
 
 - ESR1 mutation: switch to an oral SERD, but not one SERD after another outside trials. [[18]](#r18)
-- PI3K/AKT/PTEN alteration: capivasertib + fulvestrant (Canada). [[143]](#r143)
-- SERENA-6: switching to camizestrant when ESR1 mutation appears, before progression, extended PFS (16.8 vs 9.2 months). [[144]](#r144) ABC8 considers the clinical utility unproven. [[18]](#r18)
+- PI3K/AKT/PTEN alteration: capivasertib + fulvestrant (Canada). [[153]](#r153)
+- SERENA-6: switching to camizestrant when ESR1 mutation appears, before progression, extended PFS (16.8 vs 9.2 months). [[154]](#r154) ABC8 considers the clinical utility unproven. [[18]](#r18)
 - HER2-low, endocrine options exhausted: T-DXd is an option as the first cytotoxic therapy. [[18]](#r18) PFS improved by 5.1 months without a significant overall survival gain. [[18]](#r18)
 - Sacituzumab govitecan was not better than chemotherapy as first cytotoxic therapy (ASCENT-07). [[18]](#r18)
 
@@ -980,8 +1083,8 @@ Initial treatment [[17]](#r17)
 Canadian consensus; AGO adds pertuzumab after pCR if initially node positive [[17]](#r17)
 
 - DESTINY-Breast05: 3-year invasive disease–free survival 92.4% with T-DXd vs 83.7% with T-DM1. [[18]](#r18) Interstitial lung disease was more frequent (9.6% vs 1.6%). [[18]](#r18)
-- Dropping carboplatin: THP was noninferior to TCbHP for pCR (64.1% vs 65.9%), with fewer grade 3–4 events (20.7% vs 34.6%). [[145]](#r145)
-- PHERGain: PET responders who reached pCR without chemotherapy had 92.4% invasive disease–free survival at 5 years. [[146]](#r146) This is descriptive, not proof that chemotherapy can be omitted. [[146]](#r146)
+- Dropping carboplatin: THP was noninferior to TCbHP for pCR (64.1% vs 65.9%), with fewer grade 3–4 events (20.7% vs 34.6%). [[155]](#r155)
+- PHERGain: PET responders who reached pCR without chemotherapy had 92.4% invasive disease–free survival at 5 years. [[156]](#r156) This is descriptive, not proof that chemotherapy can be omitted. [[156]](#r156)
 
 | Situation (ESMO 2026) | Treatment |
 |---|---|
@@ -1038,7 +1141,7 @@ Palbociclib and tucatinib maintenance are FDA approved but not EMA approved at t
 
 ### Early disease
 
-- ER and PR ≤10% without HER2 overexpression: preferably treat as TNBC. [[125]](#r125) Start treatment ideally within 30 days of the biopsy result. [[125]](#r125)
+- ER and PR ≤10% without HER2 overexpression: preferably treat as TNBC. [[135]](#r135) Start treatment ideally within 30 days of the biopsy result. [[135]](#r135)
 
 | Stage I, node negative | Systemic therapy (Canada) |
 |---|---|
@@ -1046,9 +1149,9 @@ Palbociclib and tucatinib maintenance are FDA approved but not EMA approved at t
 | T1b (>0.5–1.0 cm) | Could be considered |
 | T1c (>1–2 cm) | Should be considered; no immunotherapy |
 
-After upfront surgery [[125]](#r125)
+After upfront surgery [[135]](#r135)
 
-- Stage II–III: neoadjuvant taxane + carboplatin then anthracycline + cyclophosphamide, with pembrolizumab continued after surgery for up to 9 cycles. [[125]](#r125)
+- Stage II–III: neoadjuvant taxane + carboplatin then anthracycline + cyclophosphamide, with pembrolizumab continued after surgery for up to 9 cycles. [[135]](#r135)
 
 | Residual disease | Adjuvant treatment |
 |---|---|
@@ -1056,9 +1159,9 @@ After upfront surgery [[125]](#r125)
 | BRCA wild type | Capecitabine |
 | Prior neoadjuvant pembrolizumab | Consider continuing pembrolizumab with either drug (expert opinion) |
 
-[[125]](#r125)
+[[135]](#r135)
 
-- Atezolizumab did not significantly improve event-free survival in NSABP B-59/GeparDouze (HR 0.80, P = 0.083). [[147]](#r147)
+- Atezolizumab did not significantly improve event-free survival in NSABP B-59/GeparDouze (HR 0.80, P = 0.083). [[157]](#r157)
 
 | Situation (ESMO 2026) | Treatment |
 |---|---|
@@ -1081,7 +1184,7 @@ Low-grade adenoid cystic, stage I low-grade metaplastic and low-risk apocrine ca
 | ≥10 | Pembrolizumab + chemotherapy, or pembrolizumab + sacituzumab govitecan |
 | &lt;10 or no immunotherapy | TROP2-directed ADC, or chemotherapy |
 
-Canadian consensus and ABC8 [[125]](#r125)[[18]](#r18)
+Canadian consensus and ABC8 [[135]](#r135)[[18]](#r18)
 
 - Dato-DXd (TROPION-Breast02): PFS 10.8 vs 5.6 months and OS 23.7 vs 18.7 months against chemotherapy. [[19]](#r19)
 
@@ -1154,7 +1257,7 @@ Mostly prognostic; mainly intended for trials [[18]](#r18)
 
 ### Supportive care
 
-- Bone metastases: denosumab reduced skeletal events (RR 0.77) and renal adverse events compared with bisphosphonates; jaw osteonecrosis was similar. [[148]](#r148)
+- Bone metastases: denosumab reduced skeletal events (RR 0.77) and renal adverse events compared with bisphosphonates; jaw osteonecrosis was similar. [[158]](#r158)
 - Structured, supervised exercise reduces fatigue and improves quality of life. [[18]](#r18) With bone metastases, it requires stable bone disease without impending fracture. [[18]](#r18)
 
 <a id="surv"></a>
@@ -1163,30 +1266,30 @@ Mostly prognostic; mainly intended for trials [[18]](#r18)
 
 ### Follow-up
 
-- ASCO 2026: history, physical examination and mammography form the core; visits may be virtual or in person. [[149]](#r149)
-- Closer follow-up for locally advanced disease or residual disease after neoadjuvant chemotherapy. [[149]](#r149)
+- ASCO 2026: history, physical examination and mammography form the core; visits may be virtual or in person. [[159]](#r159)
+- Closer follow-up for locally advanced disease or residual disease after neoadjuvant chemotherapy. [[159]](#r159)
 - ESMO 2026: clinical review every 6 months for 5 years, then yearly, with annual mammography. [[10]](#r10) Add ultrasound or MRI only when indicated, and investigate by symptoms. [[10]](#r10)
 
 ### Fertility and menopause
 
-- Discuss fertility preservation before treatment in every patient of childbearing potential. [[110]](#r110)
-- Options: oocyte vitrification, ovarian tissue cryopreservation and in vitro maturation; letrozole-based stimulation and GnRH agonist protection are also covered (Spain 2026). [[150]](#r150)
-- Menopausal hormone therapy after breast cancer: decide together on symptoms, possible added relapse risk and preference, ideally within a study. [[151]](#r151)
-- POSITIVE at 5 years: pausing endocrine therapy to try for pregnancy did not raise breast cancer events (12.3% vs 13.2% in matched controls). [[152]](#r152) 69% had at least one live birth. [[152]](#r152)
-- Hot flashes on endocrine therapy: elinzanetant cut about 3.5 more episodes a day than placebo. [[153]](#r153) Headache, fatigue and somnolence were common. [[153]](#r153)
+- Discuss fertility preservation before treatment in every patient of childbearing potential. [[120]](#r120)
+- Options: oocyte vitrification, ovarian tissue cryopreservation and in vitro maturation; letrozole-based stimulation and GnRH agonist protection are also covered (Spain 2026). [[160]](#r160)
+- Menopausal hormone therapy after breast cancer: decide together on symptoms, possible added relapse risk and preference, ideally within a study. [[161]](#r161)
+- POSITIVE at 5 years: pausing endocrine therapy to try for pregnancy did not raise breast cancer events (12.3% vs 13.2% in matched controls). [[162]](#r162) 69% had at least one live birth. [[162]](#r162)
+- Hot flashes on endocrine therapy: elinzanetant cut about 3.5 more episodes a day than placebo. [[163]](#r163) Headache, fatigue and somnolence were common. [[163]](#r163)
 - ESMO 2026: with lower-risk HR+/HER2− disease, endocrine therapy may be interrupted after 18–30 months, for up to 2 years, to attempt pregnancy. [[10]](#r10)
 
 ### Bone and heart
 
-- Adjuvant bone agents (ASCO-OH): clodronate, ibandronate or zoledronic acid, started early. [[154]](#r154) Do not use denosumab to prevent recurrence. [[154]](#r154)
-- Aromatase inhibitor bone loss: calcium and vitamin D alone did not prevent it in a 5-year cohort. [[155]](#r155) Monitor BMD and use antiresorptive therapy by guideline. [[155]](#r155)
-- Anthracycline cardioprotection: several drugs limit the fall in ejection fraction in small trials, but the best choice is unsettled. [[156]](#r156)
+- Adjuvant bone agents (ASCO-OH): clodronate, ibandronate or zoledronic acid, started early. [[164]](#r164) Do not use denosumab to prevent recurrence. [[164]](#r164)
+- Aromatase inhibitor bone loss: calcium and vitamin D alone did not prevent it in a 5-year cohort. [[165]](#r165) Monitor BMD and use antiresorptive therapy by guideline. [[165]](#r165)
+- Anthracycline cardioprotection: several drugs limit the fall in ejection fraction in small trials, but the best choice is unsettled. [[166]](#r166)
 
 ### Male breast cancer (ASCO)
 
-- Hormone receptor–positive: tamoxifen for 5 years. [[157]](#r157) If contraindicated, a GnRH analog plus an aromatase inhibitor. [[157]](#r157)
-- Offer germline testing to every man with breast cancer. [[157]](#r157)
-- After lumpectomy: yearly ipsilateral mammography. [[157]](#r157) Routine breast MRI is not recommended. [[157]](#r157)
+- Hormone receptor–positive: tamoxifen for 5 years. [[167]](#r167) If contraindicated, a GnRH analog plus an aromatase inhibitor. [[167]](#r167)
+- Offer germline testing to every man with breast cancer. [[167]](#r167)
+- After lumpectomy: yearly ipsilateral mammography. [[167]](#r167) Routine breast MRI is not recommended. [[167]](#r167)
 - ESMO 2026: tamoxifen first; tamoxifen or an aromatase inhibitor with gonadal suppression is an alternative. [[10]](#r10) Chemotherapy and targeted therapy follow the same rules as in women. [[10]](#r10)
 
 ### Older patients (ESMO 2026)
@@ -1280,24 +1383,24 @@ Largely manufacturer advice; check the current local label [[11]](#r11)
 
 ### Principles
 
-- Young age alone is not a reason for more aggressive treatment. [[158]](#r158) Decide by stage, biology, genetics, comorbidity and preference. [[158]](#r158)
-- Before any treatment, discuss genetics, fertility, premature menopause, sexual health, and work and family support. [[158]](#r158)
-- Offer genetic counseling to every young patient, preferably before treatment. [[158]](#r158) Use a fast track when the result could change surgery or drugs. [[158]](#r158)
+- Young age alone is not a reason for more aggressive treatment. [[168]](#r168) Decide by stage, biology, genetics, comorbidity and preference. [[168]](#r168)
+- Before any treatment, discuss genetics, fertility, premature menopause, sexual health, and work and family support. [[168]](#r168)
+- Offer genetic counseling to every young patient, preferably before treatment. [[168]](#r168) Use a fast track when the result could change surgery or drugs. [[168]](#r168)
 
 ### Imaging
 
-- No routine screening for healthy average-risk young women. [[158]](#r158)
-- Ultrasound is the first test for a clinical abnormality. [[158]](#r158) DBT is preferred over digital mammography when mammography is needed. [[158]](#r158)
-- Staging and follow-up imaging are the same as in older women. [[158]](#r158)
-- TP53 carriers: offer yearly whole-body and brain MRI, and avoid ionizing radiation where possible. [[158]](#r158)
+- No routine screening for healthy average-risk young women. [[168]](#r168)
+- Ultrasound is the first test for a clinical abnormality. [[168]](#r168) DBT is preferred over digital mammography when mammography is needed. [[168]](#r168)
+- Staging and follow-up imaging are the same as in older women. [[168]](#r168)
+- TP53 carriers: offer yearly whole-body and brain MRI, and avoid ionizing radiation where possible. [[168]](#r168)
 
 ### Surgery and radiotherapy
 
-- Breast conservation is the first option when suitable. [[158]](#r158) Bilateral mastectomy does not improve survival in women without a high-risk variant. [[158]](#r158)
-- Offer immediate reconstruction after mastectomy, except in inflammatory cancer. [[158]](#r158)
-- After breast conservation: whole-breast RT plus boost. [[158]](#r158) Do not use partial-breast irradiation in this age group. [[158]](#r158)
-- Moderate hypofractionation is standard. [[158]](#r158) BCY5 did not accept 5-fraction schedules for young women, whereas ESMO 2026 lists 26 Gy in 5 fractions as standard without an age limit. [[158]](#r158)[[10]](#r10)
-- RT indications do not depend on BRCA status. [[158]](#r158) TP53: RT is relatively contraindicated, so mastectomy is preferred; ATM and CHEK2 need individual discussion. [[158]](#r158)
+- Breast conservation is the first option when suitable. [[168]](#r168) Bilateral mastectomy does not improve survival in women without a high-risk variant. [[168]](#r168)
+- Offer immediate reconstruction after mastectomy, except in inflammatory cancer. [[168]](#r168)
+- After breast conservation: whole-breast RT plus boost. [[168]](#r168) Do not use partial-breast irradiation in this age group. [[168]](#r168)
+- Moderate hypofractionation is standard. [[168]](#r168) BCY5 did not accept 5-fraction schedules for young women, whereas ESMO 2026 lists 26 Gy in 5 fractions as standard without an age limit. [[168]](#r168)[[10]](#r10)
+- RT indications do not depend on BRCA status. [[168]](#r168) TP53: RT is relatively contraindicated, so mastectomy is preferred; ATM and CHEK2 need individual discussion. [[168]](#r168)
 
 ### Endocrine therapy
 
@@ -1308,32 +1411,32 @@ Largely manufacturer advice; check the current local label [[11]](#r11)
 | Higher | Ovarian suppression + aromatase inhibitor preferred; ovarian suppression + tamoxifen if not tolerated |
 | High, after 5 years | Consider tamoxifen up to 10 years; switch to an aromatase inhibitor only if definitely postmenopausal |
 
-Never give an aromatase inhibitor without ovarian suppression before menopause [[158]](#r158)
+Never give an aromatase inhibitor without ovarian suppression before menopause [[168]](#r168)
 
-- Give the GnRH agonist monthly, especially under 35 years or with an aromatase inhibitor. [[158]](#r158) Longer-acting forms need close monitoring of ovarian function. [[158]](#r158)
-- Check estradiol if suppression is in doubt, such as with breakthrough bleeding. [[158]](#r158) In SOFT-EST, up to 17% were not optimally suppressed. [[158]](#r158)
-- Chemotherapy-induced amenorrhea is not menopause: ovarian function can return. [[158]](#r158)
-- Do not use neoadjuvant endocrine therapy outside trials. [[158]](#r158)
+- Give the GnRH agonist monthly, especially under 35 years or with an aromatase inhibitor. [[168]](#r168) Longer-acting forms need close monitoring of ovarian function. [[168]](#r168)
+- Check estradiol if suppression is in doubt, such as with breakthrough bleeding. [[168]](#r168) In SOFT-EST, up to 17% were not optimally suppressed. [[168]](#r168)
+- Chemotherapy-induced amenorrhea is not menopause: ovarian function can return. [[168]](#r168)
+- Do not use neoadjuvant endocrine therapy outside trials. [[168]](#r168)
 
 ### Chemotherapy and targeted therapy
 
-- Gene assays: women under 40 are few in the trials. [[158]](#r158) In RxPONDER (1–3 nodes, score 0–25), premenopausal women gained 5.2% in invasive disease–free survival from chemotherapy, possibly partly through ovarian suppression. [[158]](#r158)
-- Omitting chemotherapy at age ≤35 is appropriate only in highly selected low-risk ER+ disease. [[158]](#r158)
-- Immunotherapy can cause irreversible endocrine disorders, and its effect on fertility is unknown. [[158]](#r158) Discuss this before pembrolizumab. [[158]](#r158)
+- Gene assays: women under 40 are few in the trials. [[168]](#r168) In RxPONDER (1–3 nodes, score 0–25), premenopausal women gained 5.2% in invasive disease–free survival from chemotherapy, possibly partly through ovarian suppression. [[168]](#r168)
+- Omitting chemotherapy at age ≤35 is appropriate only in highly selected low-risk ER+ disease. [[168]](#r168)
+- Immunotherapy can cause irreversible endocrine disorders, and its effect on fertility is unknown. [[168]](#r168) Discuss this before pembrolizumab. [[168]](#r168)
 - For CDK4/6 inhibitors, HER2 residual disease and pembrolizumab, use the 2026 ESMO recommendations in the subtype chapters; BCY5 predates them. [[10]](#r10)
 
 ### Fertility, pregnancy and contraception
 
-- Refer for fertility preservation before any therapy; current methods generally do not delay chemotherapy. [[158]](#r158)
-- Offer a GnRH agonist during chemotherapy to protect ovarian function. [[158]](#r158) It does not replace oocyte or embryo storage. [[158]](#r158)
-- Pregnancy after breast cancer should not be discouraged, even with HR+ disease or a BRCA variant. [[158]](#r158) In HR+ disease, complete at least 18–24 months of endocrine therapy first and resume it afterwards. [[158]](#r158)
-- Amenorrhea on treatment does not exclude pregnancy: use non-hormonal contraception. [[158]](#r158)
+- Refer for fertility preservation before any therapy; current methods generally do not delay chemotherapy. [[168]](#r168)
+- Offer a GnRH agonist during chemotherapy to protect ovarian function. [[168]](#r168) It does not replace oocyte or embryo storage. [[168]](#r168)
+- Pregnancy after breast cancer should not be discouraged, even with HR+ disease or a BRCA variant. [[168]](#r168) In HR+ disease, complete at least 18–24 months of endocrine therapy first and resume it afterwards. [[168]](#r168)
+- Amenorrhea on treatment does not exclude pregnancy: use non-hormonal contraception. [[168]](#r168)
 
 ### Advanced disease and survivorship
 
-- ER+ advanced disease: ovarian suppression or ablation, then treat as postmenopausal. [[158]](#r158)
-- Premature menopause thins bone, so monitor and treat. [[158]](#r158) Zoledronic acid every 6 months may be discussed during ovarian suppression, but take care if pregnancy is planned. [[158]](#r158)
-- Psychosocial distress is more frequent than in older patients: assess it regularly and involve partner and family early. [[158]](#r158)
+- ER+ advanced disease: ovarian suppression or ablation, then treat as postmenopausal. [[168]](#r168)
+- Premature menopause thins bone, so monitor and treat. [[168]](#r168) Zoledronic acid every 6 months may be discussed during ovarian suppression, but take care if pregnancy is planned. [[168]](#r168)
+- Psychosocial distress is more frequent than in older patients: assess it regularly and involve partner and family early. [[168]](#r168)
 
 <a id="refs"></a>
 
@@ -1437,63 +1540,73 @@ Never give an aromatase inhibitor without ovarian suppression before menopause [
 96. <a id="r96"></a>[Hypofractionated Versus Conventionally Fractionated Postmastectomy Radiotherapy With Internal Mammary Node Irradiation for High-Risk Breast Cancer (HypoMast-IMNI): A Randomized Phase III Trial](<https://pubmed.ncbi.nlm.nih.gov/42896129/>). Wang et al. J Clin Oncol 2026;44:3594-3604 [doi:10.1200/JCO-25-02843](https://doi.org/10.1200/JCO-25-02843)（核對依據：摘要）
 97. <a id="r97"></a>[Twenty-year results of the randomized European Organization for Research and Treatment of Cancer trial 22922/10925 evaluating internal mammary chain and medial supraclavicular lymph node irradiation in stage I-III breast cancer](<https://pubmed.ncbi.nlm.nih.gov/42141924/>). Kaidar-Person et al. CA Cancer J Clin 2026;76:e70082 [doi:10.3322/caac.70082](https://doi.org/10.3322/caac.70082)（核對依據：摘要）
 98. <a id="r98"></a>[DEGRO practical guidelines: radiotherapy of breast cancer-regional nodal irradiation](<https://pubmed.ncbi.nlm.nih.gov/42289007/>). Borm et al. Strahlenther Onkol 2026;202:692-707 [doi:10.1007/s00066-026-02554-9](https://doi.org/10.1007/s00066-026-02554-9)（核對依據：摘要）
-99. <a id="r99"></a>[Lumpectomy Margins and Local Recurrence in DCIS: Results From the NRG Oncology/NSABP B-35 Randomized Clinical Trial](<https://pubmed.ncbi.nlm.nih.gov/42384406/>). Wapnir et al. JAMA Surg 2026;161:861-869 [doi:10.1001/jamasurg.2026.2340](https://doi.org/10.1001/jamasurg.2026.2340)（核對依據：摘要）
-100. <a id="r100"></a>[Margin positivity and re-excision after breast-conserving surgery following neoadjuvant chemotherapy: A systematic review and meta-analysis](<https://pubmed.ncbi.nlm.nih.gov/42790237/>). Keating et al. Eur J Surg Oncol 2026;52:112128 [doi:10.1016/j.ejso.2026.112128](https://doi.org/10.1016/j.ejso.2026.112128)（核對依據：摘要）
-101. <a id="r101"></a>[Local management of second ipsilateral breast cancer events after primary breast-conserving therapy: an international Delphi consensus](<https://pubmed.ncbi.nlm.nih.gov/42526471/>). Hannoun-Levi et al. Lancet Oncol 2026;27:e407-e419 [doi:10.1016/S1470-2045(26)00177-4](https://doi.org/10.1016/S1470-2045(26)00177-4)（核對依據：摘要）
-102. <a id="r102"></a>[Minimal incision-assisted endoscopic versus conventional open breast-conserving surgery: A multicentre randomized clinical trial](<https://pubmed.ncbi.nlm.nih.gov/42497645/>). Qiu et al. Breast 2026;89:104876 [doi:10.1016/j.breast.2026.104876](https://doi.org/10.1016/j.breast.2026.104876)（核對依據：摘要）
-103. <a id="r103"></a>[A Prospective, Multicenter Randomized Controlled Trial (RCT) of the da Vinci SP® Surgical System versus Open Surgery in Nipple-Sparing Mastectomy (NSM) Procedures for Patients with Breast Cancer](<https://pubmed.ncbi.nlm.nih.gov/42463607/>). Kopkash et al. Ann Surg Oncol 2026;33:9662-9673 [doi:10.1245/s10434-026-20201-6](https://doi.org/10.1245/s10434-026-20201-6)（核對依據：摘要）
-104. <a id="r104"></a>[Robotic versus conventional nipple-sparing mastectomy in early breast cancer: a systematic review and meta-analysis](<https://pubmed.ncbi.nlm.nih.gov/42067887/>). Wang et al. BMC Surg 2026;26 [doi:10.1186/s12893-026-03799-y](https://doi.org/10.1186/s12893-026-03799-y)（核對依據：摘要）
-105. <a id="r105"></a>[Two-Stage Prepectoral Breast Reconstruction with and without Acellular Dermal Matrix: A Cluster-Randomized Noninferiority Trial](<https://pubmed.ncbi.nlm.nih.gov/41811168/>). Nelson et al. Plast Reconstr Surg 2027;159:27e-36e [doi:10.1097/PRS.0000000000013019](https://doi.org/10.1097/PRS.0000000000013019)（核對依據：摘要）
-106. <a id="r106"></a>[Antibiotics and Surgical Site Infection in Expander-Based Breast Reconstruction Trial (ASSERT)](<https://pubmed.ncbi.nlm.nih.gov/41085801/>). Kaur et al. Ann Surg Oncol 2026;33:3033-3044 [doi:10.1245/s10434-025-18472-6](https://doi.org/10.1245/s10434-025-18472-6)（核對依據：摘要）
-107. <a id="r107"></a>[2024 EURAPS Expert Consensus on breast implant associated-anaplastic large cell lymphoma](<https://pubmed.ncbi.nlm.nih.gov/40975702/>). Sorotos et al. J Plast Reconstr Aesthet Surg 2025;110:269-290 [doi:10.1016/j.bjps.2025.07.045](https://doi.org/10.1016/j.bjps.2025.07.045)（核對依據：摘要）
-108. <a id="r108"></a>[Axillary Surgery in Breast Cancer - Primary Results of the INSEMA Trial](<https://pubmed.ncbi.nlm.nih.gov/39665649/>). Reimer et al. N Engl J Med 2025;392:1051-1064 [doi:10.1056/NEJMoa2412063](https://doi.org/10.1056/NEJMoa2412063)（核對依據：摘要）
-109. <a id="r109"></a>[Omitting Axillary Dissection in Breast Cancer with Sentinel-Node Metastases](<https://pubmed.ncbi.nlm.nih.gov/38598571/>). de Boniface et al. N Engl J Med 2024;390:1163-1175 [doi:10.1056/NEJMoa2313487](https://doi.org/10.1056/NEJMoa2313487)（核對依據：摘要）
-110. <a id="r110"></a>[Guidance for Canadian Breast Cancer Practice: National Consensus Recommendations for the Systemic Treatment of Patients with HR+/HER2- Early Breast Cancer 2025](<https://pubmed.ncbi.nlm.nih.gov/41744876/>). Sehdev et al. Curr Oncol 2026;33 [doi:10.3390/curroncol33020112](https://doi.org/10.3390/curroncol33020112)（核對依據：全文）
-111. <a id="r111"></a>[Sentinel Lymph Node Biopsy for Patients With cN1 HR+/HER2- Breast Cancer and Palpable Adenopathy: A Nonrandomized Clinical Trial](<https://pubmed.ncbi.nlm.nih.gov/42090164/>). Mamtani et al. JAMA Surg 2026;161:662-668 [doi:10.1001/jamasurg.2026.1268](https://doi.org/10.1001/jamasurg.2026.1268)（核對依據：摘要）
-112. <a id="r112"></a>[American Society of Breast Surgeons, Society of Breast Imaging, and College of American Pathology 2025 Guidelines for the Management of Infectious and Inflammatory Lesions of the Breast](<https://pubmed.ncbi.nlm.nih.gov/41920556/>). Mitchell et al. JAMA Surg 2026;161:637-645 [doi:10.1001/jamasurg.2026.0613](https://doi.org/10.1001/jamasurg.2026.0613)（核對依據：摘要）
-113. <a id="r113"></a>[Contemporary management of phyllodes tumours of the breast: proposal for recommendations from the UK Association of Breast Surgery](<https://pubmed.ncbi.nlm.nih.gov/39835453/>). Bishr et al. Br J Surg 2024;112 [doi:10.1093/bjs/znae277](https://doi.org/10.1093/bjs/znae277)（核對依據：摘要）
-114. <a id="r114"></a>[Phyllodes Tumors of the Breast: Canadian National Consensus Document Using Modified Delphi Methodology](<https://pubmed.ncbi.nlm.nih.gov/37556009/>). Bogach et al. Ann Surg Oncol 2023;30:6386-6397 [doi:10.1245/s10434-023-13912-7](https://doi.org/10.1245/s10434-023-13912-7)（核對依據：摘要）
-115. <a id="r115"></a>[Management of phyllodes tumor: A systematic review and meta-analysis of real-world evidence](<https://pubmed.ncbi.nlm.nih.gov/36328344/>). Yu et al. Int J Surg 2022;107:106969 [doi:10.1016/j.ijsu.2022.106969](https://doi.org/10.1016/j.ijsu.2022.106969)（核對依據：摘要）
-116. <a id="r116"></a>[Impact of Surgical Approach on Survival and Recurrence in Borderline and Malignant Phyllodes Tumours: A Systematic Review and Meta-Analysis](<https://pubmed.ncbi.nlm.nih.gov/41808300/>). Harris et al. ANZ J Surg 2026;96:1450-1458 [doi:10.1111/ans.70585](https://doi.org/10.1111/ans.70585)（核對依據：摘要）
-117. <a id="r117"></a>[Malignant upgrade rate and associated clinicopathologic predictors for concordant intraductal papilloma without atypia: A systematic review and meta-analysis](<https://pubmed.ncbi.nlm.nih.gov/38305061/>). Keating et al. J Surg Oncol 2024;129:1025-1033 [doi:10.1002/jso.27592](https://doi.org/10.1002/jso.27592)（核對依據：摘要）
-118. <a id="r118"></a>[Treatment Strategy for Breast Benign Intraductal Papilloma: A Meta-Analysis](<https://pubmed.ncbi.nlm.nih.gov/38608144/>). Lou et al. J Environ Pathol Toxicol Oncol 2024;43:39-49 [doi:10.1615/JEnvironPatholToxicolOncol.2024052888](https://doi.org/10.1615/JEnvironPatholToxicolOncol.2024052888)（核對依據：摘要）
-119. <a id="r119"></a>[Current Management and Treatment Options for Breast Pain](<https://pubmed.ncbi.nlm.nih.gov/32138883/>). Cornell et al. Mayo Clin Proc 2020;95:574-580 [doi:10.1016/j.mayocp.2019.12.014](https://doi.org/10.1016/j.mayocp.2019.12.014)（核對依據：摘要）
-120. <a id="r120"></a>[Tamoxifen in Mastalgia: A Meta-Analysis](<https://pubmed.ncbi.nlm.nih.gov/35752405/>). Sinha et al. J Obstet Gynaecol Can 2022;44:1084-1094 [doi:10.1016/j.jogc.2022.06.006](https://doi.org/10.1016/j.jogc.2022.06.006)（核對依據：摘要）
-121. <a id="r121"></a>[Nipple Discharge: When is it Worrisome?](<https://pubmed.ncbi.nlm.nih.gov/37460358/>). Gulati et al. Curr Probl Diagn Radiol 2023;52:560-569 [doi:10.1067/j.cpradiol.2023.06.017](https://doi.org/10.1067/j.cpradiol.2023.06.017)（核對依據：摘要）
-122. <a id="r122"></a>[Paget disease of the breast: An often-overlooked malignancy](<https://pubmed.ncbi.nlm.nih.gov/42273835/>). Kuzmiak et al. Breast Dis 2024;43:293-301 [doi:10.1177/15581551241289263](https://doi.org/10.1177/15581551241289263)（核對依據：摘要）
-123. <a id="r123"></a>[Controversies and consensus: multidisciplinary approaches to symptomatic B3 breast lesions](<https://pubmed.ncbi.nlm.nih.gov/43196597/>). Luton et al. Ann R Coll Surg Engl 2026 [doi:10.1308/rcsann.2026.0136](https://doi.org/10.1308/rcsann.2026.0136)（核對依據：摘要）
-124. <a id="r124"></a>[Breast cancer germline multigene panel testing in mainstream oncology based on clinical-public health utility: ESMO Precision Oncology Working Group recommendations](<https://pubmed.ncbi.nlm.nih.gov/40523834/>). Turnbull et al. Ann Oncol 2025;36:853-865 [doi:10.1016/j.annonc.2025.04.012](https://doi.org/10.1016/j.annonc.2025.04.012)（核對依據：摘要）
-125. <a id="r125"></a>[Guidance for Canadian Breast Cancer Practice: National Consensus Recommendations for the Systemic Treatment of Patients with Triple Negative Breast Cancer in Both the Early and Metastatic Setting 2025](<https://pubmed.ncbi.nlm.nih.gov/42187560/>). Simmons et al. Curr Oncol 2026;33 [doi:10.3390/curroncol33050243](https://doi.org/10.3390/curroncol33050243)（核對依據：全文）
-126. <a id="r126"></a>[AGO Breast Panel Recommendations for the use of treatment-relevant biomarkers in early and advanced breast cancer-2026 Update](<https://pubmed.ncbi.nlm.nih.gov/42497646/>). Hartkopf et al. Breast 2026;89:104873 [doi:10.1016/j.breast.2026.104873](https://doi.org/10.1016/j.breast.2026.104873)（核對依據：全文）
-127. <a id="r127"></a>[Use of Endocrine Therapy for Breast Cancer Risk Reduction: ASCO Clinical Practice Guideline Update](<https://pubmed.ncbi.nlm.nih.gov/31479306/>). Visvanathan et al. J Clin Oncol 2019;37:3152-3165 [doi:10.1200/JCO.19.01472](https://doi.org/10.1200/JCO.19.01472)（核對依據：摘要）
-128. <a id="r128"></a>[Randomized Placebo Controlled Trial of Low-Dose Tamoxifen to Prevent Recurrence in Breast Noninvasive Neoplasia: A 10-Year Follow-Up of TAM-01 Study](<https://pubmed.ncbi.nlm.nih.gov/36917758/>). Lazzeroni et al. J Clin Oncol 2023;41:3116-3121 [doi:10.1200/JCO.22.02900](https://doi.org/10.1200/JCO.22.02900)（核對依據：摘要）
-129. <a id="r129"></a>[Progressive resistance exercise for preventing breast cancer-related lymphedema after breast cancer surgery: A systematic review and meta-analysis](<https://pubmed.ncbi.nlm.nih.gov/42360033/>). Chen et al. Biomol Biomed 2026;26:2590-2607 [doi:10.17305/bb.2026.14006](https://doi.org/10.17305/bb.2026.14006)（核對依據：摘要）
-130. <a id="r130"></a>[Immediate and delayed lymphatic reconstruction of breast-cancer related lymphedema: A systematic review and network meta-analysis](<https://pubmed.ncbi.nlm.nih.gov/41672023/>). Zhang et al. Eur J Surg Oncol 2026;52:111394 [doi:10.1016/j.ejso.2026.111394](https://doi.org/10.1016/j.ejso.2026.111394)（核對依據：摘要）
-131. <a id="r131"></a>[Consensus Review of Optimal Perioperative Care in Breast Reconstruction: Enhanced Recovery after Surgery (ERAS) Society Recommendations](<https://pubmed.ncbi.nlm.nih.gov/28445352/>). Temple-Oberle et al. Plast Reconstr Surg 2017;139:1056e-1071e [doi:10.1097/PRS.0000000000003242](https://doi.org/10.1097/PRS.0000000000003242)（核對依據：摘要）
-132. <a id="r132"></a>[Enhanced recovery after surgery pathways for deep inferior epigastric perforator flap breast reconstruction: A systematic review and meta-analysis](<https://pubmed.ncbi.nlm.nih.gov/37924717/>). Pierzchajlo et al. J Plast Reconstr Aesthet Surg 2023;87:259-272 [doi:10.1016/j.bjps.2023.10.058](https://doi.org/10.1016/j.bjps.2023.10.058)（核對依據：摘要）
-133. <a id="r133"></a>[Assessment and Management of Extremity Lymphedema: Position Paper of WSRM](<https://pubmed.ncbi.nlm.nih.gov/42805258/>). Neligan et al. J Reconstr Microsurg 2026 [doi:10.1055/a-2968-4476](https://doi.org/10.1055/a-2968-4476)（核對依據：摘要）
-134. <a id="r134"></a>[International Expert Consensus Recommendations for HER2 Reporting in Breast Cancer: Focus on HER2-Low and Ultralow Categories](<https://pubmed.ncbi.nlm.nih.gov/41167529/>). Rakha et al. Mod Pathol 2026;39:100925 [doi:10.1016/j.modpat.2025.100925](https://doi.org/10.1016/j.modpat.2025.100925)（核對依據：摘要）
-135. <a id="r135"></a>[UK recommendations for Ki-67 immunohistochemical staining and interpretation in breast cancer](<https://pubmed.ncbi.nlm.nih.gov/42470171/>). Shaaban et al. Histopathology 2027;90:22-38 [doi:10.1111/his.70235](https://doi.org/10.1111/his.70235)（核對依據：摘要）
-136. <a id="r136"></a>[Radiotherapy With a 12-Gene Expression Assay for Ductal Carcinoma In Situ: A Randomized Clinical Trial](<https://pubmed.ncbi.nlm.nih.gov/41100122/>). Khan et al. JAMA Oncol 2025;11:1507-1511 [doi:10.1001/jamaoncol.2025.4079](https://doi.org/10.1001/jamaoncol.2025.4079)（核對依據：摘要）
-137. <a id="r137"></a>[Active Monitoring With or Without Endocrine Therapy for Low-Risk Ductal Carcinoma In Situ: The COMET Randomized Clinical Trial](<https://pubmed.ncbi.nlm.nih.gov/39665585/>). Hwang et al. JAMA 2025;333:972-980 [doi:10.1001/jama.2024.26698](https://doi.org/10.1001/jama.2024.26698)（核對依據：摘要）
-138. <a id="r138"></a>[Patient-Reported Outcomes for Low-Risk Ductal Carcinoma In Situ: A Secondary Analysis of the COMET Randomized Clinical Trial](<https://pubmed.ncbi.nlm.nih.gov/39665588/>). Partridge et al. JAMA Oncol 2025;11:300-309 [doi:10.1001/jamaoncol.2024.6556](https://doi.org/10.1001/jamaoncol.2024.6556)（核對依據：摘要）
-139. <a id="r139"></a>[Residual disease after radiologically complete vacuum-assisted breast excision in patients with ductal carcinoma in situ: A systematic review and meta-analysis](<https://pubmed.ncbi.nlm.nih.gov/42413279/>). Kang et al. Breast 2026;89:104856 [doi:10.1016/j.breast.2026.104856](https://doi.org/10.1016/j.breast.2026.104856)（核對依據：摘要）
-140. <a id="r140"></a>[The effects of adjuvant endocrine therapy on long-term outcomes from ductal carcinoma in situ: a systematic review and meta-analysis](<https://pubmed.ncbi.nlm.nih.gov/40540939/>). Chen et al. Breast 2025;82:104521 [doi:10.1016/j.breast.2025.104521](https://doi.org/10.1016/j.breast.2025.104521)（核對依據：摘要）
-141. <a id="r141"></a>[Effects of ovarian ablation or suppression on breast cancer recurrence and survival: patient-level meta-analysis of 15 000 women in 23 randomised trials](<https://pubmed.ncbi.nlm.nih.gov/42070572/>). Early Breast Cancer Trialists' Collaborative Group (EBCTCG). Electronic address: bc.overview@ndph.ox.ac.uk et al. Lancet 2026;407:1699-1711 [doi:10.1016/S0140-6736(26)00313-2](https://doi.org/10.1016/S0140-6736(26)00313-2)（核對依據：摘要）
-142. <a id="r142"></a>[Final outcomes of the SOFT and TEXT phase III trials in premenopausal hormone receptor-positive early breast cancer](<https://pubmed.ncbi.nlm.nih.gov/42229584/>). Francis et al. Ann Oncol 2026;37:1367-1385 [doi:10.1016/j.annonc.2026.05.704](https://doi.org/10.1016/j.annonc.2026.05.704)（核對依據：摘要）
-143. <a id="r143"></a>[Guidance for Canadian Breast Cancer Practice: National Consensus Recommendations for the Systemic Treatment of Patients with HR+/HER2- Metastatic Breast Cancer 2025](<https://pubmed.ncbi.nlm.nih.gov/41744870/>). Jerzak et al. Curr Oncol 2026;33 [doi:10.3390/curroncol33020106](https://doi.org/10.3390/curroncol33020106)（核對依據：全文）
-144. <a id="r144"></a>[Switching to camizestrant at ESR1 mutation emergence before disease progression during first-line treatment of hormone receptor-positive advanced breast cancer (SERENA-6): extended analysis of a double-blind, placebo-controlled, randomised, phase 3 trial](<https://pubmed.ncbi.nlm.nih.gov/42442380/>). Turner et al. Lancet Oncol 2026;27:941-958 [doi:10.1016/S1470-2045(26)00287-1](https://doi.org/10.1016/S1470-2045(26)00287-1)（核對依據：摘要）
-145. <a id="r145"></a>[Neoadjuvant Taxane Plus Trastuzumab and Pertuzumab With or Without Carboplatin in Human Epidermal Growth Factor Receptor 2-Positive Breast Cancer: The Randomized Noninferiority Phase III neoCARHP Trial](<https://pubmed.ncbi.nlm.nih.gov/41576297/>). Gao et al. J Clin Oncol 2026;44:1587-1596 [doi:10.1200/JCO-25-02176](https://doi.org/10.1200/JCO-25-02176)（核對依據：摘要）
-146. <a id="r146"></a>[5-year outcomes of chemotherapy de-escalation in HER2-positive early breast cancer and exploratory circulating tumor DNA analyses from the randomized phase 2 PHERGain trial](<https://pubmed.ncbi.nlm.nih.gov/42957778/>). Pérez-García et al. Nat Med 2026;32:4481-4490 [doi:10.1038/s41591-026-04723-w](https://doi.org/10.1038/s41591-026-04723-w)（核對依據：摘要）
-147. <a id="r147"></a>[Atezolizumab in early triple-negative breast cancer: the randomized phase 3 NSABP B-59/GeparDouze trial](<https://pubmed.ncbi.nlm.nih.gov/42680950/>). Loibl et al. Nat Med 2026;32:3801-3811 [doi:10.1038/s41591-026-04565-6](https://doi.org/10.1038/s41591-026-04565-6)（核對依據：摘要）
-148. <a id="r148"></a>[Denosumab versus bisphosphonates for the management of bone metastases originating from breast cancer: a systematic review and meta-analysis](<https://pubmed.ncbi.nlm.nih.gov/42227119/>). Boutros et al. Future Oncol 2026;22:1839-1852 [doi:10.1080/14796694.2026.2681673](https://doi.org/10.1080/14796694.2026.2681673)（核對依據：摘要）
-149. <a id="r149"></a>[Breast Cancer Follow-Up and Surveillance After Primary Treatment: ASCO Guideline Update](<https://pubmed.ncbi.nlm.nih.gov/42462191/>). Nahleh et al. J Clin Oncol 2026;44:2953-2971 [doi:10.1200/JCO-26-01700](https://doi.org/10.1200/JCO-26-01700)（核對依據：摘要）
-150. <a id="r150"></a>[Clinical guidelines for fertility preservation in breast cancer patients: an update from the Spanish Fertility Society](<https://pubmed.ncbi.nlm.nih.gov/43147398/>). Subirá et al. J Assist Reprod Genet 2026 [doi:10.1007/s10815-026-04052-4](https://doi.org/10.1007/s10815-026-04052-4)（核對依據：摘要）
-151. <a id="r151"></a>[Menopausal hormone therapy for breast cancer patients: what is the current evidence?](<https://pubmed.ncbi.nlm.nih.gov/41025376/>). Glynne et al. Menopause 2026;33:88-117 [doi:10.1097/GME.0000000000002627](https://doi.org/10.1097/GME.0000000000002627)（核對依據：摘要）
-152. <a id="r152"></a>[Updated results of the POSITIVE (Pregnancy Outcome and Safety of Interrupting Therapy for Women with Endocrine Responsive Breast Cancer) trial](<https://pubmed.ncbi.nlm.nih.gov/42214557/>). Pagani et al. Ann Oncol 2026;37:1230-1241 [doi:10.1016/j.annonc.2026.05.699](https://doi.org/10.1016/j.annonc.2026.05.699)（核對依據：摘要）
-153. <a id="r153"></a>[Elinzanetant for Vasomotor Symptoms from Endocrine Therapy for Breast Cancer](<https://pubmed.ncbi.nlm.nih.gov/40454634/>). Cardoso et al. N Engl J Med 2025;393:753-763 [doi:10.1056/NEJMoa2415566](https://doi.org/10.1056/NEJMoa2415566)（核對依據：摘要）
-154. <a id="r154"></a>[Use of Adjuvant Bisphosphonates and Other Bone-Modifying Agents in Breast Cancer: ASCO-OH (CCO) Guideline Update](<https://pubmed.ncbi.nlm.nih.gov/35041467/>). Eisen et al. J Clin Oncol 2022;40:787-800 [doi:10.1200/JCO.21.02647](https://doi.org/10.1200/JCO.21.02647)（核對依據：摘要）
-155. <a id="r155"></a>[Calcium and vitamin D supplementation does not prevent aromatase inhibitor-associated bone loss in postmenopausal breast cancer patients](<https://pubmed.ncbi.nlm.nih.gov/43107133/>). Hong et al. J Bone Oncol 2026;61:100817 [doi:10.1016/j.jbo.2026.100817](https://doi.org/10.1016/j.jbo.2026.100817)（核對依據：摘要）
-156. <a id="r156"></a>[Pharmacological interventions for anthracycline-induced cardiotoxicity in breast cancer: a systematic review and meta-analysis of randomized controlled trials](<https://pubmed.ncbi.nlm.nih.gov/40762867/>). Vacharanukrauh et al. Breast Cancer Res Treat 2025;214:1-23 [doi:10.1007/s10549-025-07791-7](https://doi.org/10.1007/s10549-025-07791-7)（核對依據：摘要）
-157. <a id="r157"></a>[Management of Male Breast Cancer: ASCO Guideline](<https://pubmed.ncbi.nlm.nih.gov/32058842/>). Hassett et al. J Clin Oncol 2020;38:1849-1863 [doi:10.1200/JCO.19.03120](https://doi.org/10.1200/JCO.19.03120)（核對依據：摘要）
-158. <a id="r158"></a>[ESO-ESMO fifth international consensus guidelines for breast cancer in young women (BCY5)](<https://pubmed.ncbi.nlm.nih.gov/35934170/>). Paluch-Shimon et al. Ann Oncol 2022;33:1097-1118 [doi:10.1016/j.annonc.2022.07.007](https://doi.org/10.1016/j.annonc.2022.07.007)（核對依據：全文）
+99. <a id="r99"></a>[Beyond BI-RADS: Nonmass Abnormalities on Breast Ultrasound](<https://pubmed.ncbi.nlm.nih.gov/38238012/>). Tsunoda et al. Korean J Radiol 2024;25:134-145 [doi:10.3348/kjr.2023.0769](https://doi.org/10.3348/kjr.2023.0769)（核對依據：全文）
+100. <a id="r100"></a>[Ductal Carcinoma in Situ: Current Concepts in Biology, Imaging, and Treatment](<https://pubmed.ncbi.nlm.nih.gov/31538141/>). Shehata et al. J Breast Imaging 2019;1:166-176 [doi:10.1093/jbi/wbz039](https://doi.org/10.1093/jbi/wbz039)（核對依據：摘要）
+101. <a id="r101"></a>[Invasive Lobular Carcinoma: A Review of Imaging Modalities with Special Focus on Pathology Concordance](<https://pubmed.ncbi.nlm.nih.gov/36900751/>). Pereslucha et al. Healthcare (Basel) 2023;11: [doi:10.3390/healthcare11050746](https://doi.org/10.3390/healthcare11050746)（核對依據：全文）
+102. <a id="r102"></a>[Imaging findings of mammary and systemic silicone deposition secondary to breast implants](<https://pubmed.ncbi.nlm.nih.gov/29658786/>). Samreen et al. Br J Radiol 2018;91:20180098 [doi:10.1259/bjr.20180098](https://doi.org/10.1259/bjr.20180098)（核對依據：摘要）
+103. <a id="r103"></a>[Fundamentals of Breast Implant Illness and Device Imaging](<https://pubmed.ncbi.nlm.nih.gov/35996624/>). de Faria Castro Fleury et al. Int J Inflam 2022;2022:4155530 [doi:10.1155/2022/4155530](https://doi.org/10.1155/2022/4155530)（核對依據：全文）
+104. <a id="r104"></a>[How to Define Inflammatory Breast Cancer: A Systematic Review](<https://pubmed.ncbi.nlm.nih.gov/40337028/>). Alipour et al. Indian J Surg Oncol 2025;16:393-400 [doi:10.1007/s13193-024-02094-7](https://doi.org/10.1007/s13193-024-02094-7)（核對依據：摘要）
+105. <a id="r105"></a>[ACR Appropriateness Criteria® Imaging After Mastectomy and Breast Reconstruction](<https://pubmed.ncbi.nlm.nih.gov/33153553/>). Expert Panel on Breast Imaging et al. J Am Coll Radiol 2020;17:S403-S414 [doi:10.1016/j.jacr.2020.09.009](https://doi.org/10.1016/j.jacr.2020.09.009)（核對依據：全文）
+106. <a id="r106"></a>[Fat Necrosis of the Breast: A Pictorial Review of the Mammographic, Ultrasound, CT, and MRI Findings with Histopathologic Correlation](<https://pubmed.ncbi.nlm.nih.gov/25861475/>). Kerridge et al. Radiol Res Pract 2015;2015:613139 [doi:10.1155/2015/613139](https://doi.org/10.1155/2015/613139)（核對依據：全文）
+107. <a id="r107"></a>[Imaging of the Reconstructed Breast](<https://pubmed.ncbi.nlm.nih.gov/37892007/>). Kanavou et al. Diagnostics (Basel) 2023;13: [doi:10.3390/diagnostics13203186](https://doi.org/10.3390/diagnostics13203186)（核對依據：全文）
+108. <a id="r108"></a>[Imaging Spectrum of Augmented Breast and Post-Mastectomy Reconstructed Breast with Common Complications: A Pictorial Essay](<https://pubmed.ncbi.nlm.nih.gov/33938642/>). Krisnan et al. Korean J Radiol 2021;22:1005-1020 [doi:10.3348/kjr.2020.0779](https://doi.org/10.3348/kjr.2020.0779)（核對依據：全文）
+109. <a id="r109"></a>[Lumpectomy Margins and Local Recurrence in DCIS: Results From the NRG Oncology/NSABP B-35 Randomized Clinical Trial](<https://pubmed.ncbi.nlm.nih.gov/42384406/>). Wapnir et al. JAMA Surg 2026;161:861-869 [doi:10.1001/jamasurg.2026.2340](https://doi.org/10.1001/jamasurg.2026.2340)（核對依據：摘要）
+110. <a id="r110"></a>[Margin positivity and re-excision after breast-conserving surgery following neoadjuvant chemotherapy: A systematic review and meta-analysis](<https://pubmed.ncbi.nlm.nih.gov/42790237/>). Keating et al. Eur J Surg Oncol 2026;52:112128 [doi:10.1016/j.ejso.2026.112128](https://doi.org/10.1016/j.ejso.2026.112128)（核對依據：摘要）
+111. <a id="r111"></a>[Local management of second ipsilateral breast cancer events after primary breast-conserving therapy: an international Delphi consensus](<https://pubmed.ncbi.nlm.nih.gov/42526471/>). Hannoun-Levi et al. Lancet Oncol 2026;27:e407-e419 [doi:10.1016/S1470-2045(26)00177-4](https://doi.org/10.1016/S1470-2045(26)00177-4)（核對依據：摘要）
+112. <a id="r112"></a>[Minimal incision-assisted endoscopic versus conventional open breast-conserving surgery: A multicentre randomized clinical trial](<https://pubmed.ncbi.nlm.nih.gov/42497645/>). Qiu et al. Breast 2026;89:104876 [doi:10.1016/j.breast.2026.104876](https://doi.org/10.1016/j.breast.2026.104876)（核對依據：摘要）
+113. <a id="r113"></a>[A Prospective, Multicenter Randomized Controlled Trial (RCT) of the da Vinci SP® Surgical System versus Open Surgery in Nipple-Sparing Mastectomy (NSM) Procedures for Patients with Breast Cancer](<https://pubmed.ncbi.nlm.nih.gov/42463607/>). Kopkash et al. Ann Surg Oncol 2026;33:9662-9673 [doi:10.1245/s10434-026-20201-6](https://doi.org/10.1245/s10434-026-20201-6)（核對依據：摘要）
+114. <a id="r114"></a>[Robotic versus conventional nipple-sparing mastectomy in early breast cancer: a systematic review and meta-analysis](<https://pubmed.ncbi.nlm.nih.gov/42067887/>). Wang et al. BMC Surg 2026;26 [doi:10.1186/s12893-026-03799-y](https://doi.org/10.1186/s12893-026-03799-y)（核對依據：摘要）
+115. <a id="r115"></a>[Two-Stage Prepectoral Breast Reconstruction with and without Acellular Dermal Matrix: A Cluster-Randomized Noninferiority Trial](<https://pubmed.ncbi.nlm.nih.gov/41811168/>). Nelson et al. Plast Reconstr Surg 2027;159:27e-36e [doi:10.1097/PRS.0000000000013019](https://doi.org/10.1097/PRS.0000000000013019)（核對依據：摘要）
+116. <a id="r116"></a>[Antibiotics and Surgical Site Infection in Expander-Based Breast Reconstruction Trial (ASSERT)](<https://pubmed.ncbi.nlm.nih.gov/41085801/>). Kaur et al. Ann Surg Oncol 2026;33:3033-3044 [doi:10.1245/s10434-025-18472-6](https://doi.org/10.1245/s10434-025-18472-6)（核對依據：摘要）
+117. <a id="r117"></a>[2024 EURAPS Expert Consensus on breast implant associated-anaplastic large cell lymphoma](<https://pubmed.ncbi.nlm.nih.gov/40975702/>). Sorotos et al. J Plast Reconstr Aesthet Surg 2025;110:269-290 [doi:10.1016/j.bjps.2025.07.045](https://doi.org/10.1016/j.bjps.2025.07.045)（核對依據：摘要）
+118. <a id="r118"></a>[Axillary Surgery in Breast Cancer - Primary Results of the INSEMA Trial](<https://pubmed.ncbi.nlm.nih.gov/39665649/>). Reimer et al. N Engl J Med 2025;392:1051-1064 [doi:10.1056/NEJMoa2412063](https://doi.org/10.1056/NEJMoa2412063)（核對依據：摘要）
+119. <a id="r119"></a>[Omitting Axillary Dissection in Breast Cancer with Sentinel-Node Metastases](<https://pubmed.ncbi.nlm.nih.gov/38598571/>). de Boniface et al. N Engl J Med 2024;390:1163-1175 [doi:10.1056/NEJMoa2313487](https://doi.org/10.1056/NEJMoa2313487)（核對依據：摘要）
+120. <a id="r120"></a>[Guidance for Canadian Breast Cancer Practice: National Consensus Recommendations for the Systemic Treatment of Patients with HR+/HER2- Early Breast Cancer 2025](<https://pubmed.ncbi.nlm.nih.gov/41744876/>). Sehdev et al. Curr Oncol 2026;33 [doi:10.3390/curroncol33020112](https://doi.org/10.3390/curroncol33020112)（核對依據：全文）
+121. <a id="r121"></a>[Sentinel Lymph Node Biopsy for Patients With cN1 HR+/HER2- Breast Cancer and Palpable Adenopathy: A Nonrandomized Clinical Trial](<https://pubmed.ncbi.nlm.nih.gov/42090164/>). Mamtani et al. JAMA Surg 2026;161:662-668 [doi:10.1001/jamasurg.2026.1268](https://doi.org/10.1001/jamasurg.2026.1268)（核對依據：摘要）
+122. <a id="r122"></a>[American Society of Breast Surgeons, Society of Breast Imaging, and College of American Pathology 2025 Guidelines for the Management of Infectious and Inflammatory Lesions of the Breast](<https://pubmed.ncbi.nlm.nih.gov/41920556/>). Mitchell et al. JAMA Surg 2026;161:637-645 [doi:10.1001/jamasurg.2026.0613](https://doi.org/10.1001/jamasurg.2026.0613)（核對依據：摘要）
+123. <a id="r123"></a>[Contemporary management of phyllodes tumours of the breast: proposal for recommendations from the UK Association of Breast Surgery](<https://pubmed.ncbi.nlm.nih.gov/39835453/>). Bishr et al. Br J Surg 2024;112 [doi:10.1093/bjs/znae277](https://doi.org/10.1093/bjs/znae277)（核對依據：摘要）
+124. <a id="r124"></a>[Phyllodes Tumors of the Breast: Canadian National Consensus Document Using Modified Delphi Methodology](<https://pubmed.ncbi.nlm.nih.gov/37556009/>). Bogach et al. Ann Surg Oncol 2023;30:6386-6397 [doi:10.1245/s10434-023-13912-7](https://doi.org/10.1245/s10434-023-13912-7)（核對依據：摘要）
+125. <a id="r125"></a>[Management of phyllodes tumor: A systematic review and meta-analysis of real-world evidence](<https://pubmed.ncbi.nlm.nih.gov/36328344/>). Yu et al. Int J Surg 2022;107:106969 [doi:10.1016/j.ijsu.2022.106969](https://doi.org/10.1016/j.ijsu.2022.106969)（核對依據：摘要）
+126. <a id="r126"></a>[Impact of Surgical Approach on Survival and Recurrence in Borderline and Malignant Phyllodes Tumours: A Systematic Review and Meta-Analysis](<https://pubmed.ncbi.nlm.nih.gov/41808300/>). Harris et al. ANZ J Surg 2026;96:1450-1458 [doi:10.1111/ans.70585](https://doi.org/10.1111/ans.70585)（核對依據：摘要）
+127. <a id="r127"></a>[Malignant upgrade rate and associated clinicopathologic predictors for concordant intraductal papilloma without atypia: A systematic review and meta-analysis](<https://pubmed.ncbi.nlm.nih.gov/38305061/>). Keating et al. J Surg Oncol 2024;129:1025-1033 [doi:10.1002/jso.27592](https://doi.org/10.1002/jso.27592)（核對依據：摘要）
+128. <a id="r128"></a>[Treatment Strategy for Breast Benign Intraductal Papilloma: A Meta-Analysis](<https://pubmed.ncbi.nlm.nih.gov/38608144/>). Lou et al. J Environ Pathol Toxicol Oncol 2024;43:39-49 [doi:10.1615/JEnvironPatholToxicolOncol.2024052888](https://doi.org/10.1615/JEnvironPatholToxicolOncol.2024052888)（核對依據：摘要）
+129. <a id="r129"></a>[Current Management and Treatment Options for Breast Pain](<https://pubmed.ncbi.nlm.nih.gov/32138883/>). Cornell et al. Mayo Clin Proc 2020;95:574-580 [doi:10.1016/j.mayocp.2019.12.014](https://doi.org/10.1016/j.mayocp.2019.12.014)（核對依據：摘要）
+130. <a id="r130"></a>[Tamoxifen in Mastalgia: A Meta-Analysis](<https://pubmed.ncbi.nlm.nih.gov/35752405/>). Sinha et al. J Obstet Gynaecol Can 2022;44:1084-1094 [doi:10.1016/j.jogc.2022.06.006](https://doi.org/10.1016/j.jogc.2022.06.006)（核對依據：摘要）
+131. <a id="r131"></a>[Nipple Discharge: When is it Worrisome?](<https://pubmed.ncbi.nlm.nih.gov/37460358/>). Gulati et al. Curr Probl Diagn Radiol 2023;52:560-569 [doi:10.1067/j.cpradiol.2023.06.017](https://doi.org/10.1067/j.cpradiol.2023.06.017)（核對依據：摘要）
+132. <a id="r132"></a>[Paget disease of the breast: An often-overlooked malignancy](<https://pubmed.ncbi.nlm.nih.gov/42273835/>). Kuzmiak et al. Breast Dis 2024;43:293-301 [doi:10.1177/15581551241289263](https://doi.org/10.1177/15581551241289263)（核對依據：摘要）
+133. <a id="r133"></a>[Controversies and consensus: multidisciplinary approaches to symptomatic B3 breast lesions](<https://pubmed.ncbi.nlm.nih.gov/43196597/>). Luton et al. Ann R Coll Surg Engl 2026 [doi:10.1308/rcsann.2026.0136](https://doi.org/10.1308/rcsann.2026.0136)（核對依據：摘要）
+134. <a id="r134"></a>[Breast cancer germline multigene panel testing in mainstream oncology based on clinical-public health utility: ESMO Precision Oncology Working Group recommendations](<https://pubmed.ncbi.nlm.nih.gov/40523834/>). Turnbull et al. Ann Oncol 2025;36:853-865 [doi:10.1016/j.annonc.2025.04.012](https://doi.org/10.1016/j.annonc.2025.04.012)（核對依據：摘要）
+135. <a id="r135"></a>[Guidance for Canadian Breast Cancer Practice: National Consensus Recommendations for the Systemic Treatment of Patients with Triple Negative Breast Cancer in Both the Early and Metastatic Setting 2025](<https://pubmed.ncbi.nlm.nih.gov/42187560/>). Simmons et al. Curr Oncol 2026;33 [doi:10.3390/curroncol33050243](https://doi.org/10.3390/curroncol33050243)（核對依據：全文）
+136. <a id="r136"></a>[AGO Breast Panel Recommendations for the use of treatment-relevant biomarkers in early and advanced breast cancer-2026 Update](<https://pubmed.ncbi.nlm.nih.gov/42497646/>). Hartkopf et al. Breast 2026;89:104873 [doi:10.1016/j.breast.2026.104873](https://doi.org/10.1016/j.breast.2026.104873)（核對依據：全文）
+137. <a id="r137"></a>[Use of Endocrine Therapy for Breast Cancer Risk Reduction: ASCO Clinical Practice Guideline Update](<https://pubmed.ncbi.nlm.nih.gov/31479306/>). Visvanathan et al. J Clin Oncol 2019;37:3152-3165 [doi:10.1200/JCO.19.01472](https://doi.org/10.1200/JCO.19.01472)（核對依據：摘要）
+138. <a id="r138"></a>[Randomized Placebo Controlled Trial of Low-Dose Tamoxifen to Prevent Recurrence in Breast Noninvasive Neoplasia: A 10-Year Follow-Up of TAM-01 Study](<https://pubmed.ncbi.nlm.nih.gov/36917758/>). Lazzeroni et al. J Clin Oncol 2023;41:3116-3121 [doi:10.1200/JCO.22.02900](https://doi.org/10.1200/JCO.22.02900)（核對依據：摘要）
+139. <a id="r139"></a>[Progressive resistance exercise for preventing breast cancer-related lymphedema after breast cancer surgery: A systematic review and meta-analysis](<https://pubmed.ncbi.nlm.nih.gov/42360033/>). Chen et al. Biomol Biomed 2026;26:2590-2607 [doi:10.17305/bb.2026.14006](https://doi.org/10.17305/bb.2026.14006)（核對依據：摘要）
+140. <a id="r140"></a>[Immediate and delayed lymphatic reconstruction of breast-cancer related lymphedema: A systematic review and network meta-analysis](<https://pubmed.ncbi.nlm.nih.gov/41672023/>). Zhang et al. Eur J Surg Oncol 2026;52:111394 [doi:10.1016/j.ejso.2026.111394](https://doi.org/10.1016/j.ejso.2026.111394)（核對依據：摘要）
+141. <a id="r141"></a>[Consensus Review of Optimal Perioperative Care in Breast Reconstruction: Enhanced Recovery after Surgery (ERAS) Society Recommendations](<https://pubmed.ncbi.nlm.nih.gov/28445352/>). Temple-Oberle et al. Plast Reconstr Surg 2017;139:1056e-1071e [doi:10.1097/PRS.0000000000003242](https://doi.org/10.1097/PRS.0000000000003242)（核對依據：摘要）
+142. <a id="r142"></a>[Enhanced recovery after surgery pathways for deep inferior epigastric perforator flap breast reconstruction: A systematic review and meta-analysis](<https://pubmed.ncbi.nlm.nih.gov/37924717/>). Pierzchajlo et al. J Plast Reconstr Aesthet Surg 2023;87:259-272 [doi:10.1016/j.bjps.2023.10.058](https://doi.org/10.1016/j.bjps.2023.10.058)（核對依據：摘要）
+143. <a id="r143"></a>[Assessment and Management of Extremity Lymphedema: Position Paper of WSRM](<https://pubmed.ncbi.nlm.nih.gov/42805258/>). Neligan et al. J Reconstr Microsurg 2026 [doi:10.1055/a-2968-4476](https://doi.org/10.1055/a-2968-4476)（核對依據：摘要）
+144. <a id="r144"></a>[International Expert Consensus Recommendations for HER2 Reporting in Breast Cancer: Focus on HER2-Low and Ultralow Categories](<https://pubmed.ncbi.nlm.nih.gov/41167529/>). Rakha et al. Mod Pathol 2026;39:100925 [doi:10.1016/j.modpat.2025.100925](https://doi.org/10.1016/j.modpat.2025.100925)（核對依據：摘要）
+145. <a id="r145"></a>[UK recommendations for Ki-67 immunohistochemical staining and interpretation in breast cancer](<https://pubmed.ncbi.nlm.nih.gov/42470171/>). Shaaban et al. Histopathology 2027;90:22-38 [doi:10.1111/his.70235](https://doi.org/10.1111/his.70235)（核對依據：摘要）
+146. <a id="r146"></a>[Radiotherapy With a 12-Gene Expression Assay for Ductal Carcinoma In Situ: A Randomized Clinical Trial](<https://pubmed.ncbi.nlm.nih.gov/41100122/>). Khan et al. JAMA Oncol 2025;11:1507-1511 [doi:10.1001/jamaoncol.2025.4079](https://doi.org/10.1001/jamaoncol.2025.4079)（核對依據：摘要）
+147. <a id="r147"></a>[Active Monitoring With or Without Endocrine Therapy for Low-Risk Ductal Carcinoma In Situ: The COMET Randomized Clinical Trial](<https://pubmed.ncbi.nlm.nih.gov/39665585/>). Hwang et al. JAMA 2025;333:972-980 [doi:10.1001/jama.2024.26698](https://doi.org/10.1001/jama.2024.26698)（核對依據：摘要）
+148. <a id="r148"></a>[Patient-Reported Outcomes for Low-Risk Ductal Carcinoma In Situ: A Secondary Analysis of the COMET Randomized Clinical Trial](<https://pubmed.ncbi.nlm.nih.gov/39665588/>). Partridge et al. JAMA Oncol 2025;11:300-309 [doi:10.1001/jamaoncol.2024.6556](https://doi.org/10.1001/jamaoncol.2024.6556)（核對依據：摘要）
+149. <a id="r149"></a>[Residual disease after radiologically complete vacuum-assisted breast excision in patients with ductal carcinoma in situ: A systematic review and meta-analysis](<https://pubmed.ncbi.nlm.nih.gov/42413279/>). Kang et al. Breast 2026;89:104856 [doi:10.1016/j.breast.2026.104856](https://doi.org/10.1016/j.breast.2026.104856)（核對依據：摘要）
+150. <a id="r150"></a>[The effects of adjuvant endocrine therapy on long-term outcomes from ductal carcinoma in situ: a systematic review and meta-analysis](<https://pubmed.ncbi.nlm.nih.gov/40540939/>). Chen et al. Breast 2025;82:104521 [doi:10.1016/j.breast.2025.104521](https://doi.org/10.1016/j.breast.2025.104521)（核對依據：摘要）
+151. <a id="r151"></a>[Effects of ovarian ablation or suppression on breast cancer recurrence and survival: patient-level meta-analysis of 15 000 women in 23 randomised trials](<https://pubmed.ncbi.nlm.nih.gov/42070572/>). Early Breast Cancer Trialists' Collaborative Group (EBCTCG). Electronic address: bc.overview@ndph.ox.ac.uk et al. Lancet 2026;407:1699-1711 [doi:10.1016/S0140-6736(26)00313-2](https://doi.org/10.1016/S0140-6736(26)00313-2)（核對依據：摘要）
+152. <a id="r152"></a>[Final outcomes of the SOFT and TEXT phase III trials in premenopausal hormone receptor-positive early breast cancer](<https://pubmed.ncbi.nlm.nih.gov/42229584/>). Francis et al. Ann Oncol 2026;37:1367-1385 [doi:10.1016/j.annonc.2026.05.704](https://doi.org/10.1016/j.annonc.2026.05.704)（核對依據：摘要）
+153. <a id="r153"></a>[Guidance for Canadian Breast Cancer Practice: National Consensus Recommendations for the Systemic Treatment of Patients with HR+/HER2- Metastatic Breast Cancer 2025](<https://pubmed.ncbi.nlm.nih.gov/41744870/>). Jerzak et al. Curr Oncol 2026;33 [doi:10.3390/curroncol33020106](https://doi.org/10.3390/curroncol33020106)（核對依據：全文）
+154. <a id="r154"></a>[Switching to camizestrant at ESR1 mutation emergence before disease progression during first-line treatment of hormone receptor-positive advanced breast cancer (SERENA-6): extended analysis of a double-blind, placebo-controlled, randomised, phase 3 trial](<https://pubmed.ncbi.nlm.nih.gov/42442380/>). Turner et al. Lancet Oncol 2026;27:941-958 [doi:10.1016/S1470-2045(26)00287-1](https://doi.org/10.1016/S1470-2045(26)00287-1)（核對依據：摘要）
+155. <a id="r155"></a>[Neoadjuvant Taxane Plus Trastuzumab and Pertuzumab With or Without Carboplatin in Human Epidermal Growth Factor Receptor 2-Positive Breast Cancer: The Randomized Noninferiority Phase III neoCARHP Trial](<https://pubmed.ncbi.nlm.nih.gov/41576297/>). Gao et al. J Clin Oncol 2026;44:1587-1596 [doi:10.1200/JCO-25-02176](https://doi.org/10.1200/JCO-25-02176)（核對依據：摘要）
+156. <a id="r156"></a>[5-year outcomes of chemotherapy de-escalation in HER2-positive early breast cancer and exploratory circulating tumor DNA analyses from the randomized phase 2 PHERGain trial](<https://pubmed.ncbi.nlm.nih.gov/42957778/>). Pérez-García et al. Nat Med 2026;32:4481-4490 [doi:10.1038/s41591-026-04723-w](https://doi.org/10.1038/s41591-026-04723-w)（核對依據：摘要）
+157. <a id="r157"></a>[Atezolizumab in early triple-negative breast cancer: the randomized phase 3 NSABP B-59/GeparDouze trial](<https://pubmed.ncbi.nlm.nih.gov/42680950/>). Loibl et al. Nat Med 2026;32:3801-3811 [doi:10.1038/s41591-026-04565-6](https://doi.org/10.1038/s41591-026-04565-6)（核對依據：摘要）
+158. <a id="r158"></a>[Denosumab versus bisphosphonates for the management of bone metastases originating from breast cancer: a systematic review and meta-analysis](<https://pubmed.ncbi.nlm.nih.gov/42227119/>). Boutros et al. Future Oncol 2026;22:1839-1852 [doi:10.1080/14796694.2026.2681673](https://doi.org/10.1080/14796694.2026.2681673)（核對依據：摘要）
+159. <a id="r159"></a>[Breast Cancer Follow-Up and Surveillance After Primary Treatment: ASCO Guideline Update](<https://pubmed.ncbi.nlm.nih.gov/42462191/>). Nahleh et al. J Clin Oncol 2026;44:2953-2971 [doi:10.1200/JCO-26-01700](https://doi.org/10.1200/JCO-26-01700)（核對依據：摘要）
+160. <a id="r160"></a>[Clinical guidelines for fertility preservation in breast cancer patients: an update from the Spanish Fertility Society](<https://pubmed.ncbi.nlm.nih.gov/43147398/>). Subirá et al. J Assist Reprod Genet 2026 [doi:10.1007/s10815-026-04052-4](https://doi.org/10.1007/s10815-026-04052-4)（核對依據：摘要）
+161. <a id="r161"></a>[Menopausal hormone therapy for breast cancer patients: what is the current evidence?](<https://pubmed.ncbi.nlm.nih.gov/41025376/>). Glynne et al. Menopause 2026;33:88-117 [doi:10.1097/GME.0000000000002627](https://doi.org/10.1097/GME.0000000000002627)（核對依據：摘要）
+162. <a id="r162"></a>[Updated results of the POSITIVE (Pregnancy Outcome and Safety of Interrupting Therapy for Women with Endocrine Responsive Breast Cancer) trial](<https://pubmed.ncbi.nlm.nih.gov/42214557/>). Pagani et al. Ann Oncol 2026;37:1230-1241 [doi:10.1016/j.annonc.2026.05.699](https://doi.org/10.1016/j.annonc.2026.05.699)（核對依據：摘要）
+163. <a id="r163"></a>[Elinzanetant for Vasomotor Symptoms from Endocrine Therapy for Breast Cancer](<https://pubmed.ncbi.nlm.nih.gov/40454634/>). Cardoso et al. N Engl J Med 2025;393:753-763 [doi:10.1056/NEJMoa2415566](https://doi.org/10.1056/NEJMoa2415566)（核對依據：摘要）
+164. <a id="r164"></a>[Use of Adjuvant Bisphosphonates and Other Bone-Modifying Agents in Breast Cancer: ASCO-OH (CCO) Guideline Update](<https://pubmed.ncbi.nlm.nih.gov/35041467/>). Eisen et al. J Clin Oncol 2022;40:787-800 [doi:10.1200/JCO.21.02647](https://doi.org/10.1200/JCO.21.02647)（核對依據：摘要）
+165. <a id="r165"></a>[Calcium and vitamin D supplementation does not prevent aromatase inhibitor-associated bone loss in postmenopausal breast cancer patients](<https://pubmed.ncbi.nlm.nih.gov/43107133/>). Hong et al. J Bone Oncol 2026;61:100817 [doi:10.1016/j.jbo.2026.100817](https://doi.org/10.1016/j.jbo.2026.100817)（核對依據：摘要）
+166. <a id="r166"></a>[Pharmacological interventions for anthracycline-induced cardiotoxicity in breast cancer: a systematic review and meta-analysis of randomized controlled trials](<https://pubmed.ncbi.nlm.nih.gov/40762867/>). Vacharanukrauh et al. Breast Cancer Res Treat 2025;214:1-23 [doi:10.1007/s10549-025-07791-7](https://doi.org/10.1007/s10549-025-07791-7)（核對依據：摘要）
+167. <a id="r167"></a>[Management of Male Breast Cancer: ASCO Guideline](<https://pubmed.ncbi.nlm.nih.gov/32058842/>). Hassett et al. J Clin Oncol 2020;38:1849-1863 [doi:10.1200/JCO.19.03120](https://doi.org/10.1200/JCO.19.03120)（核對依據：摘要）
+168. <a id="r168"></a>[ESO-ESMO fifth international consensus guidelines for breast cancer in young women (BCY5)](<https://pubmed.ncbi.nlm.nih.gov/35934170/>). Paluch-Shimon et al. Ann Oncol 2022;33:1097-1118 [doi:10.1016/j.annonc.2022.07.007](https://doi.org/10.1016/j.annonc.2022.07.007)（核對依據：全文）

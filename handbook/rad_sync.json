@@ -1,0 +1,11 @@
+{
+ "breast": {
+  "files": [
+   "content_a.py",
+   "content_b.py"
+  ],
+  "chapters": [
+   "br"
+  ]
+ }
+}
