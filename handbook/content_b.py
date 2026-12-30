@@ -95,9 +95,35 @@ chap("gen", "乳房外科｜遺傳與降風險 Hereditary", "", [
   ("CHEK2 and ATM lacked enough evidence of lowering mortality. Syndromic genes (STK11, PTEN, NF1, CDH1) are strongly discouraged on this panel.", "40523834"),
   ("Other guidance is broader, so follow the panel used locally. In TNBC, offer multigene testing to every patient (Canada).", "40523834 | 42187560"),
   ("Test BRCA1/2 whenever the result may guide treatment, regardless of family history (AGO).", "42497646"),
+  ("Family history alone misses about half of carriers (ESMO 2022). Test adult relatives only, except for TP53.", "36307055"),
  ]),
  ("Treatment consequences", [
   T(["Setting", "Adjuvant olaparib for 1 year (AGO)"], [["HR+/HER2−, after neoadjuvant chemotherapy", "No pCR and CPS-EG ≥3"], ["HR+/HER2−, after upfront surgery and chemotherapy", "≥4 positive nodes"], ["TNBC, after neoadjuvant chemotherapy", "No pCR"]], "42497646", "Germline BRCA1/2 pathogenic variant"),
+ ]),
+ ("Lifetime risk by gene (ESMO 2022)", [
+  T(["Gene", "Breast", "Tubo-ovarian", "Other"], [["BRCA1", ">60%", "40–60%", "Pancreas <5%"], ["BRCA2", ">60%", "15–30%", "Prostate 33%, pancreas <5%"], ["PALB2", "40–60%", "3–5%", "Pancreas 2–3%"], ["TP53", "40%", "No", "Sarcoma, brain, leukemia, adrenocortical"], ["CDH1", "40% (lobular)", "No", "Diffuse gastric 35–45%"], ["PTEN", "40%", "No", "Thyroid 20%, endometrium 20%, colon 10%"], ["STK11", "40%", "No", "Colon 30%, gastric 30%, pancreas 10–30%"], ["ATM", "25–30%", "≤5%", "Prostate 30%, pancreas <5%"], ["CHEK2", "25–30%", "No", "Colon 15% (conflicting data)"], ["BARD1", "About 20%", "No", "No"], ["RAD51C", "20%", "10%", "No"], ["RAD51D", "10%", "10%", "No"], ["BRIP1", "No", "5–10%", "No"]], "36307055", "Average-risk population: breast 11%, ovary 1.3%, pancreas 1.6%, colon 4%"),
+ ]),
+ ("Breast screening for carriers (ESMO 2022)", [
+  T(["Gene", "Start MRI", "Interval"], [["BRCA1", "Age 30, or 5 years before the youngest affected relative", "Consider every 6 months"], ["BRCA2, PALB2", "Same", "Every year"], ["CDH1, PTEN, STK11", "Same", "Every year"], ["TP53", "Age 20", "Every year"], ["ATM, BARD1, truncating CHEK2, RAD51C, RAD51D", "By full individual risk assessment; for ATM and CHEK2 consider adding MRI from 40", "—"]], "36307055", "MRI is the essential component; clinical breast examination has no value as a screening tool"),
+  ("BRCA1, when MRI every 6 months is not available: alternate annual MRI with ultrasound at 30–39 years, or with mammography from 40.", "36307055"),
+  ("Mammography adds little to MRI in BRCA1 carriers and possibly some benefit in BRCA2.", "36307055"),
+  ("Do not switch from MRI to mammography when density falls with age. There is no evidence-based stopping age.", "36307055"),
+  ("After risk-reducing mastectomy: no routine imaging. One baseline MRI in the first year to assess residual tissue is reasonable.", "36307055"),
+ ]),
+ ("Risk-reducing surgery (ESMO 2022)", [
+  T(["Gene", "Salpingo-oophorectomy, after childbearing"], [["BRCA1", "35–40 years"], ["BRCA2", "40–45 years"], ["BRIP1, RAD51C, RAD51D", "Consider at 45–50 years"], ["PALB2", "May be considered after menopause"]], "36307055", "Adjust to family history. Salpingectomy with delayed oophorectomy only in trials"),
+  ("In BRCA1/2 carriers it lowers gynecologic cancer by 80–90% and lowers all-cause mortality. Do not perform it specifically to prevent breast cancer.", "36307055"),
+  ("Bilateral mastectomy lowers breast cancer risk by about 90%. Discuss it with BRCA1/2 carriers, and individually for TP53, PTEN, STK11, CDH1 and PALB2.", "36307055"),
+  ("Benefit is likely greatest from age 30 and weak beyond 55. Nipple-sparing technique is a reasonable alternative; offer immediate reconstruction.", "36307055"),
+  ("Existing stage I–III cancer in a high-risk carrier (not TP53): breast conservation with RT is a safe alternative. Contralateral mastectomy lowers new cancers without proven survival benefit.", "36307055"),
+  ("Hysterectomy is not routine at salpingo-oophorectomy without another indication.", "36307055"),
+ ]),
+ ("Medication, hormones and other organs (ESMO 2022)", [
+  ("Risk-reducing drugs may be considered when surgery is declined or not warranted. Tamoxifen is the only option before menopause, and evidence in carriers is very limited.", "36307055"),
+  ("Ovarian screening (transvaginal ultrasound every 6 months plus CA-125) has uncertain benefit. It may be offered from the age when surgery is advised until it is done.", "36307055"),
+  ("After early salpingo-oophorectomy in a carrier without cancer: short-term hormone therapy may be offered, and assess bone density.", "36307055"),
+  ("Men with BRCA2: yearly PSA from 40; may also be considered for ATM. Consider yearly mammography or ultrasound from 50 only with added risk such as gynecomastia or Klinefelter syndrome.", "36307055"),
+  ("Pancreas: MRI or endoscopic ultrasound yearly may be considered from 50 for BRCA1/2, ATM, PALB2 or TP53 with an affected first- or second-degree relative, and from 35 for STK11.", "36307055"),
  ]),
 ])
 
@@ -347,5 +373,50 @@ chap("preg", "乳房腫瘤｜懷孕與乳癌 Pregnancy", "RCOG Green-top Guideli
   ("Pregnancy after early breast cancer does not raise recurrence risk.", "40855616"),
   ("Contraception: non-hormonal, such as a copper IUD. Emergency hormonal contraception is allowed.", "40855616"),
   ("Previous anthracycline or HER2 therapy: offer echocardiography in pregnancy. Refer to cardiology if there was treatment-related ventricular dysfunction.", "40855616"),
+ ]),
+])
+
+chap("young", "乳房腫瘤｜年輕乳癌 Young women (<40)", "ESO–ESMO BCY5 (meeting 2020, published 2022). Where newer 2026 guidance differs, it is stated", [
+ ("Principles", [
+  ("Young age alone is not a reason for more aggressive treatment. Decide by stage, biology, genetics, comorbidity and preference.", "35934170"),
+  ("Before any treatment, discuss genetics, fertility, premature menopause, sexual health, and work and family support.", "35934170"),
+  ("Offer genetic counseling to every young patient, preferably before treatment. Use a fast track when the result could change surgery or drugs.", "35934170"),
+ ]),
+ ("Imaging", [
+  ("No routine screening for healthy average-risk young women.", "35934170"),
+  ("Ultrasound is the first test for a clinical abnormality. DBT is preferred over digital mammography when mammography is needed.", "35934170"),
+  ("Staging and follow-up imaging are the same as in older women.", "35934170"),
+  ("TP53 carriers: offer yearly whole-body and brain MRI, and avoid ionizing radiation where possible.", "35934170"),
+ ]),
+ ("Surgery and radiotherapy", [
+  ("Breast conservation is the first option when suitable. Bilateral mastectomy does not improve survival in women without a high-risk variant.", "35934170"),
+  ("Offer immediate reconstruction after mastectomy, except in inflammatory cancer.", "35934170"),
+  ("After breast conservation: whole-breast RT plus boost. Do not use partial-breast irradiation in this age group.", "35934170"),
+  ("Moderate hypofractionation is standard. BCY5 did not accept 5-fraction schedules for young women, whereas ESMO 2026 lists 26 Gy in 5 fractions as standard without an age limit.", "35934170 | 35934170 43085660"),
+  ("RT indications do not depend on BRCA status. TP53: RT is relatively contraindicated, so mastectomy is preferred; ATM and CHEK2 need individual discussion.", "35934170"),
+ ]),
+ ("Endocrine therapy", [
+  T(["Risk", "Adjuvant endocrine therapy (BCY5)"], [["Low", "Tamoxifen alone for 5 years"], ["Higher", "Ovarian suppression + aromatase inhibitor preferred; ovarian suppression + tamoxifen if not tolerated"], ["High, after 5 years", "Consider tamoxifen up to 10 years; switch to an aromatase inhibitor only if definitely postmenopausal"]], "35934170", "Never give an aromatase inhibitor without ovarian suppression before menopause"),
+  ("Give the GnRH agonist monthly, especially under 35 years or with an aromatase inhibitor. Longer-acting forms need close monitoring of ovarian function.", "35934170"),
+  ("Check estradiol if suppression is in doubt, such as with breakthrough bleeding. In SOFT-EST, up to 17% were not optimally suppressed.", "35934170"),
+  ("Chemotherapy-induced amenorrhea is not menopause: ovarian function can return.", "35934170"),
+  ("Do not use neoadjuvant endocrine therapy outside trials.", "35934170"),
+ ]),
+ ("Chemotherapy and targeted therapy", [
+  ("Gene assays: women under 40 are few in the trials. In RxPONDER (1–3 nodes, score 0–25), premenopausal women gained 5.2% in invasive disease–free survival from chemotherapy, possibly partly through ovarian suppression.", "35934170"),
+  ("Omitting chemotherapy at age ≤35 is appropriate only in highly selected low-risk ER+ disease.", "35934170"),
+  ("Immunotherapy can cause irreversible endocrine disorders, and its effect on fertility is unknown. Discuss this before pembrolizumab.", "35934170"),
+  ("For CDK4/6 inhibitors, HER2 residual disease and pembrolizumab, use the 2026 ESMO recommendations in the subtype chapters; BCY5 predates them.", "43085660"),
+ ]),
+ ("Fertility, pregnancy and contraception", [
+  ("Refer for fertility preservation before any therapy; current methods generally do not delay chemotherapy.", "35934170"),
+  ("Offer a GnRH agonist during chemotherapy to protect ovarian function. It does not replace oocyte or embryo storage.", "35934170"),
+  ("Pregnancy after breast cancer should not be discouraged, even with HR+ disease or a BRCA variant. In HR+ disease, complete at least 18–24 months of endocrine therapy first and resume it afterwards.", "35934170"),
+  ("Amenorrhea on treatment does not exclude pregnancy: use non-hormonal contraception.", "35934170"),
+ ]),
+ ("Advanced disease and survivorship", [
+  ("ER+ advanced disease: ovarian suppression or ablation, then treat as postmenopausal.", "35934170"),
+  ("Premature menopause thins bone, so monitor and treat. Zoledronic acid every 6 months may be discussed during ovarian suppression, but take care if pregnancy is planned.", "35934170"),
+  ("Psychosocial distress is more frequent than in older patients: assess it regularly and involve partner and family early.", "35934170"),
  ]),
 ])

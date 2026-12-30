@@ -50,6 +50,7 @@ chap("scr", "乳房放射｜篩檢與乳房密度 Screening", "", [
   ("Cancer before age 50, or a personal history with dense breasts: annual supplemental MRI (ACR).", "37150275"),
   ("Risk assessment for all women by age 25 (ACR).", "37150275"),
   ("Men: annual mammography is usually appropriate at higher-than-average risk; imaging is not usually appropriate at average risk.", "41193045"),
+  ("BRCA1, BRCA2 or PALB2 carriers (ESMO 2022): MRI from age 30, or 5 years before the youngest affected relative. Intervals and other genes are in the Hereditary chapter.", "36307055"),
  ]),
  ("Dense breasts: trial evidence", [
   ("About 40–50% of women have dense breasts. Program sensitivity falls from 86–89% in largely fatty breasts to 62–68% in dense breasts.", "38656711"),
