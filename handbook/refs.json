@@ -419,6 +419,13 @@
   "pmc": "PMC12398477",
   "lv": "摘要"
  },
+ "40855616": {
+  "t": "Pregnancy and Breast Cancer: Green-top Guideline No. 12",
+  "s": "Armstrong et al. BJOG 2025;132:e194-e228",
+  "doi": "10.1111/1471-0528.18270",
+  "pmc": "",
+  "lv": "全文"
+ },
  "40856739": {
   "t": "ESR Essentials: artificial intelligence in breast imaging-practice recommendations by the European Society of Breast Imaging",
   "s": "Schiaffino et al. Eur Radiol 2026;36:1909-1918",
@@ -1027,6 +1034,13 @@
   "doi": "10.1200/JCO-26-00969",
   "pmc": "",
   "lv": "摘要"
+ },
+ "43085660": {
+  "t": "Early breast cancer: ESMO Clinical Practice Guideline for diagnosis, treatment and follow-up",
+  "s": "Trapani et al. Ann Oncol 2027;38:9-26",
+  "doi": "10.1016/j.annonc.2026.11.003",
+  "pmc": "",
+  "lv": "全文"
  },
  "43102378": {
   "t": "AI-integrated versus Standard Mammography Screening Pathways: A Systematic Review and Network Meta-Analysis of Diagnostic Accuracy",

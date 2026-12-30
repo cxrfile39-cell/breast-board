@@ -21,8 +21,10 @@ chap("upd", "先看這裡 What changed 2025–2026", "Updates most likely to cha
    ["Atypia and LCIS", "ASBrS/SBI/CAP 2026: observe concordant ALH and classic LCIS; excise most ADH, pleomorphic and florid LCIS"],
    ["HER2+ residual disease, high risk", "T-DXd instead of T-DM1 (DESTINY-Breast05)"],
    ["TNBC, first line, no immunotherapy", "TROP2-directed ADC; Dato-DXd improved overall survival (TROPION-Breast02)"],
-   ["Oligometastatic disease", "NRG-BR002: adding ablation did not improve PFS or OS"]],
-   "40209128 42259722 42173036 42616513 42041719 42893682 41937088 42842849", "Surgery and medical oncology"),
+   ["Oligometastatic disease", "NRG-BR002: adding ablation did not improve PFS or OS"],
+   ["Early breast cancer", "New ESMO guideline (November 2026) replaces the 2024 version: no routine SLNB in selected low-risk patients; adjuvant giredestrant added as an option"],
+   ["Breast cancer in pregnancy", "RCOG third edition (2025): surgery in any trimester, chemotherapy from the second trimester, HER2 and endocrine drugs after birth"]],
+   "43085660 40855616 40209128 42259722 42173036 42616513 42041719 42893682 41937088 42842849", "Surgery and medical oncology"),
  ]),
 ])
 
@@ -33,8 +35,9 @@ chap("scr", "乳房放射｜篩檢與乳房密度 Screening", "", [
    ["ACP 2026", "Biennial, 50–74 y; 40–49 y shared decision; ≥75 y discuss stopping", "Consider DBT for C/D; do not use supplemental MRI or US"],
    ["ACR", "Annual from age 40", "MRI recommended if supplemental screening is desired"],
    ["EUSOBI 2024", "Regular mammography is the mainstay; DBT is an alternative", "MRI for extremely dense breasts; US if MRI is unavailable"],
-   ["CSBI 2026", "—", "Supplemental screening for C/D: MRI, then CEM, then US"]],
-   "38687503 41996183 37150275 38656711 41665986", "Recommendations differ, so state which guideline you follow"),
+   ["CSBI 2026", "—", "Supplemental screening for C/D: MRI, then CEM, then US"],
+   ["ESMO 2026", "Every 2–3 years, 50–69 y; can also be offered at 40–49 y and 70–74 y (limited evidence)", "—"]],
+   "43085660 38687503 41996183 37150275 38656711 41665986", "Recommendations differ, so state which guideline you follow"),
   ("Taiwan: screening since 2004, currently biennial mammography for women aged 40–74.", "40736408"),
   ("USPSTF modeling: biennial DBT from 40 to 74 years averts a median of 8.2 breast cancer deaths per 1000 women screened, at the cost of 1376 false-positive recalls and 14 overdiagnosed cases.", "38687505"),
   ("Clinical breast examination (CNGOF, France 2026): not advised in the general population under 30; advised as part of screening visits, and annually from age 20 in high- and very-high-risk women.", "42988166"),
@@ -192,6 +195,10 @@ chap("us", "乳房放射｜超音波與特殊情境 Ultrasound & special situati
   ("Core biopsy and aspiration are safe during lactation; discuss the rare lactation-specific risks at consent.", "41885663"),
   ("Breastfeed or pump just before MRI to reduce background enhancement.", "42301480"),
   ("Pregnancy: ultrasound first, and mammography when cancer is clinically suspected. Gadolinium crosses the placenta, so contrast MRI is not routine.", "33062467"),
+  ("RCOG 2025: refer any suspicious lump lasting more than 7 days, including a presumed blocked duct. Start with ultrasound and image-guided core biopsy; use mammography to map a proven cancer or when ultrasound is suspicious or may be falsely negative.", "40855616"),
+  T(["Examination", "Approximate fetal dose"], [["Two-view mammography", "0.001–0.01 mGy"], ["Chest CT", "0.001–0.66 mGy"], ["Abdominal and pelvic CT", "8–25 mGy"], ["FDG PET-CT (250 MBq)", "10–20 mGy"], ["Sentinel node radiocolloid", "About 4.3 mGy"]], "40855616", "RCOG 2025; it takes 50 mGy as the limit of acceptable fetal exposure for mammography and sentinel node mapping"),
+  ("MRI in pregnancy (RCOG): non-contrast and diffusion-weighted MRI are safe. Avoid gadolinium unless benefit clearly outweighs risk.", "40855616"),
+  ("PET-CT in pregnancy (RCOG): only if it may change management and non-ionizing tests cannot answer the question. Hydrate and void early to lower fetal dose.", "40855616"),
  ]),
  ("Nipple discharge", [
   ("Suspicious: spontaneous, unilateral, uniductal, persistent, bloody or serous, or with a mass.", "29307929"),
@@ -233,6 +240,12 @@ chap("pre", "乳房放射｜術前分期與化療反應 Staging & response", "Eu
  ("Response to neoadjuvant therapy", [
   ("MRI is the most widely used accurate method for residual tumor. It is reliable for concentric shrinkage and less so for nested or dendritic shrinkage.", "35669440"),
   ("A decrease in calcifications predicts invasive tumor response, not complete eradication of DCIS.", "40562631"),
+ ]),
+ ("Systemic staging (ESMO 2026)", [
+  ("Chest and abdominal CT or MRI for clinically positive nodes, tumor ≥5 cm, aggressive biology, or signs of metastasis.", "43085660"),
+  ("Bone scan mainly for high-risk patients or inconclusive imaging. FDG PET-CT can replace CT plus bone scan.", "43085660"),
+  ("Breast MRI for inconclusive findings or specific indications: BRCA1/2 variant, lobular cancer, suspected multifocality, implants, dense breasts. CEM only in selected cases.", "43085660"),
+  ("Occult primary with nodal disease only: breast MRI plus systemic staging, preferably PET-CT.", "43085660"),
  ]),
 ])
 
@@ -295,6 +308,9 @@ chap("rt", "乳房放射｜放射治療 Radiotherapy", "", [
   ("Omitting RT, age ≥65, low-risk HR+ on endocrine therapy (PRIME II): 10-year local recurrence was 9.5% vs 0.9% with RT. Overall survival was the same (80.8% vs 80.7%).", "36791159"),
   ("RT alone vs endocrine therapy alone, age ≥70 (EUROPA interim): RT preserved quality of life better at 24 months. Disease control data are pending.", "39675376"),
   ("DCIS: a boost raised grade ≥2 fibrosis (7.0% vs 2.8%) and breast symptoms. Local control results are pending (BONBIS).", "40752655"),
+  ("Partial-breast criteria (ESMO, citing ESTRO-ACROP): age ≥50, unifocal, nonlobular, luminal, ≤3 cm, grade 1–2, node negative, no LVI, margins >2 mm, no primary systemic therapy. Low- or intermediate-grade DCIS up to 2.5 cm also fits.", "43085660"),
+  ("Fractionation (ESMO): 26 Gy in 5 fractions is standard for the breast and for the chest wall without reconstruction. Use moderate hypofractionation (such as 40 Gy in 15) for nodes and after reconstruction.", "43085660"),
+  ("Boost (ESMO): at 20 years it cut ipsilateral recurrence from 16.4% to 12.0% without a survival gain, and severe fibrosis rose from 1.8% to 5.2%. Reserve it mainly for younger patients, high grade or extensive intraductal component.", "43085660"),
  ]),
  ("After mastectomy", [
   ("SUPREMO (pT1–2N1, pT3N0, or high-risk pT2N0): chest-wall irradiation did not improve 10-year overall survival (81.4% vs 81.9%). Chest-wall recurrence was 1.1% vs 2.5%.", "41191939"),
@@ -305,5 +321,6 @@ chap("rt", "乳房放射｜放射治療 Radiotherapy", "", [
   ("EORTC 22922 at 20 years: internal mammary and medial supraclavicular irradiation lowered breast cancer mortality (18.6% vs 22.4%) but not overall survival, because other deaths increased.", "42141924"),
   ("Late effects in the same trial: lung fibrosis 6.3% vs 3.2% and cardiac disease 15.2% vs 11.7%.", "42141924"),
   ("DEGRO 2026 separates indications for upfront surgery from those after neoadjuvant therapy, including de-escalation when nodes become negative.", "42289007"),
+  ("ESMO 2026: do not routinely irradiate regional nodes when cT1–3 cN1 disease becomes ypN0 after neoadjuvant chemotherapy.", "43085660"),
  ]),
 ])

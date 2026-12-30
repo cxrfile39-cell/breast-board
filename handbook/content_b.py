@@ -4,6 +4,7 @@ chap("bcs", "乳房外科｜乳房保留手術 Breast conservation", "", [
   ("DCIS after lumpectomy, whole-breast RT and endocrine therapy (postmenopausal, HR+): 10-year local recurrence was 5.3% with margins below 2 mm vs 3.8% with wider margins. Margin width was not significant after adjustment, so re-excision for close margins can be reconsidered.", "42384406"),
   ("After neoadjuvant chemotherapy: positive margins (tumor on ink) 9.7% and re-excision 14.0%, the latter varying widely between studies. Residual DCIS and lobular cancer raise the risk.", "42790237"),
   ("Lesion type matters: pleomorphic and florid LCIS need negative margins; ADH does not.", "42616513"),
+  ("ESMO 2026 margins: no ink on tumor for invasive cancer, at least 2 mm for DCIS. Clip the tumor bed to guide radiotherapy.", "43085660"),
  ]),
  ("Second conservation after ipsilateral recurrence", [
   ("An international Delphi panel accepts repeat breast conservation in selected patients.", "42526471"),
@@ -24,6 +25,8 @@ chap("mast", "乳房外科｜全切除與重建 Mastectomy & reconstruction", ""
   ("Two-stage prepectoral reconstruction: major 90-day complications were 13.2% with ADM and 13.1% without, so ADM was noninferior.", "41811168"),
   ("Antibiotics with tissue expanders (ASSERT): infection 17% after one preoperative dose vs 11% with 7 postoperative days. Noninferiority was not shown, nor was the longer course proven better.", "41085801"),
   ("BIA-ALCL (EURAPS): prevalence with textured implants is higher than previously believed. Total capsulectomy may be considered for risk reduction, case by case.", "40975702"),
+  ("Omit or delay immediate reconstruction when locoregional recurrence risk is high or RT is urgent; generally avoid it in T4d disease (ESMO).", "43085660"),
+  ("Treating BIA-ALCL (ESMO): remove the implant with complete capsulectomy in early-stage disease. Advanced disease needs multimodal lymphoma therapy.", "43085660"),
  ]),
 ])
 
@@ -35,11 +38,15 @@ chap("ax", "乳房外科｜腋下手術 Axilla", "", [
   ("SENOMAC (cN0, one or two sentinel macrometastases): omitting ALND was noninferior for 5-year recurrence-free survival (89.7% vs 88.7%). About 89% received nodal RT.", "38598571"),
   ("HR+/HER2−: do not perform ALND only to decide on systemic therapy when one or two sentinel nodes are positive (Canada).", "41744876"),
   ("Palpable cN1 HR+/HER2− disease: SLNB alone was used in 76% of a single-arm trial. Resect the palpable nodes, because they were blue or radioactive in only 66.5%.", "42090164"),
+  ("ESMO 2026 also advises against routine SLNB in low-risk patients having breast conservation with whole-breast RT. Its example is slightly stricter than ASCO: tumor <2 cm and no lymphovascular invasion.", "43085660 | 43085660 40209128"),
+  ("ESMO: axillary RT can replace ALND in T1–2 cN0 with one or two positive sentinel nodes. More than two positive nodes: completion ALND.", "43085660"),
  ]),
  ("After neoadjuvant therapy", [
   ("cN+ converting to ycN0: targeted axillary dissection (TAD) is preferred over marked-node or sentinel biopsy alone.", "42259722 42173036"),
   T(["TAD step", "Agreement"], [["Mark a single proven node", "≥78%"], ["Mark it before chemotherapy", "93.8%"], ["Remove all sentinel nodes", "91.9%"], ["Remove all abnormal palpable nodes", "91.9%"], ["No ALND for isolated tumor cells", "76.0%"]], "42259722", "International surgeon consensus; eligibility agreed for up to three involved nodes, not for four or more"),
   ("AGO 2026: ALND only when macrometastasis remains in the sentinel or target node.", "42173036"),
+  ("ESMO 2026: either SLNB or TAD is acceptable for cN+ converting to ycN0. False-negative rates of 8.4–14.2% fall below 5% by removing the marked node, using dual tracers and retrieving at least three sentinel nodes.", "43085660"),
+  ("ESMO: residual macrometastasis needs ALND. It is not routine for isolated tumor cells, nor for micrometastases in HR+/HER2− or HER2+ disease.", "43085660"),
  ]),
 ])
 
@@ -62,6 +69,7 @@ chap("ben", "乳房外科｜良性與發炎 Benign & inflammatory", "ASBrS/SBI/C
   ("Benign, borderline and malignant types need different strategies. Evidence is thinnest for borderline tumors.", "39835453 | 37556009"),
   ("Margin: one meta-analysis favors at least 1 cm. Adjuvant RT lowered recurrence only in malignant tumors.", "36328344"),
   ("Borderline or malignant: breast conservation has more local recurrence than mastectomy (RR 2.25), but no worse survival. Offer it where feasible.", "41808300"),
+  ("Benign and borderline tumors: wide local excision, without routine node dissection or systemic therapy (ESMO).", "43085660"),
  ]),
  ("Intraductal papilloma without atypia", [
   ("Concordant on imaging: carcinoma was found at excision in only 1.4%, so surveillance is reasonable.", "38305061"),
@@ -124,10 +132,14 @@ chap("path", "乳房腫瘤｜病理與生物標記 Biomarkers", "", [
   ("Ki-67: fixed cut-offs have limits, and value depends on standardized staining and scoring (UK).", "42470171"),
   ("PD-L1: 22C3 CPS ≥10 is for pembrolizumab in metastatic TNBC. It is not interchangeable with SP142, and early TNBC needs no PD-L1 test for pembrolizumab.", "42497646"),
   ("Gene expression assays: use in HR+/HER2− N0–1 on untreated tissue, together with clinical and pathologic factors.", "42497646"),
+  ("ESMO 2026 on gene assays before chemotherapy in HR+/HER2−: recommended after menopause up to pN2. Before menopause they can be used in pN0, with individual discussion in pN1.", "43085660"),
+  ("OPTIMA (age >40, 0–9 positive nodes): omitting chemotherapy by assay result was noninferior. ESMO wants longer follow-up before broad use in premenopausal and pN2 patients.", "43085660"),
+  ("Early TNBC: tumor-infiltrating lymphocytes give prognostic information; PD-L1 should not guide treatment (ESMO).", "43085660"),
  ]),
  ("ctDNA, ESR1 and PIK3CA", [
   ("Advanced ER+/HER2−: test plasma ctDNA for ESR1 at progression if a targeted drug is available. If plasma is negative, consider tissue.", "42893682"),
   ("Do not use ctDNA to declare progression (ABC8).", "42893682"),
+  ("Early disease: no routine ctDNA testing for residual disease or recurrence outside trials (ESMO).", "43085660"),
  ]),
 ])
 
@@ -138,10 +150,13 @@ chap("dcis", "乳房腫瘤｜乳管原位癌 DCIS", "", [
   ("COMET quality of life, anxiety and depression were similar in both groups over 2 years.", "39665588"),
   ("Vacuum excision alone is not enough: residual disease remained in 67.4% even when imaging showed complete removal.", "42413279"),
   ("Small (≤10 mm), low- or intermediate-grade lesions are the best candidates for active surveillance trials.", "42413279"),
+  ("ESMO 2026: active monitoring, with or without endocrine therapy, may be offered to selected patients with low-risk DCIS by shared decision.", "43085660"),
+  ("RT after breast conservation halves local recurrence without improving survival. Omitting it adds about 1% recurrence per year (ESMO).", "43085660"),
  ]),
  ("Endocrine therapy", [
   ("Tamoxifen reduced in-breast recurrence in trials (HR 0.69). Neither trials nor cohorts showed a breast cancer–specific survival benefit.", "40540939"),
   ("Low-dose tamoxifen (5 mg/day for 3 years) halved recurrence in the DCIS subgroup (HR 0.50).", "36917758"),
+  ("ESMO 2026: tamoxifen or an aromatase inhibitor after breast conservation for HR+ DCIS. Low-dose tamoxifen is an alternative when full dose is not tolerated, mainly after menopause.", "43085660"),
  ]),
 ])
 
@@ -155,6 +170,11 @@ chap("hr", "乳房腫瘤｜HR+/HER2− 荷爾蒙陽性", "Canadian = REAL Allian
   T(["Drug", "Who (AGO 2026)", "Duration"], [["Abemaciclib", "≥4 nodes, or 1–3 nodes with grade 3 or tumor ≥5 cm", "2 years"], ["Ribociclib", "Any positive node; T3; or T2N0 with Ki-67 >20%, grade 3 or high genomic risk", "3 years"], ["Olaparib", "Germline BRCA1/2 with high risk", "1 year"]], "42497646", "With endocrine therapy"),
   ("Bisphosphonates for postmenopausal women, natural or induced, at higher risk (Canada).", "41744876"),
   ("Base CDK4/6 eligibility on the stage at presentation, not on the stage after neoadjuvant therapy.", "41744876"),
+  T(["Drug (ESMO 2026)", "Who", "Duration"], [["Abemaciclib", "Stage III or high-risk stage II", "2 years"], ["Ribociclib + aromatase inhibitor", "High-risk stage II–III", "3 years"], ["Giredestrant", "ER+ stage I–III at intermediate to high risk; FDA approved, not EMA approved", "5 years"], ["Olaparib", "High risk with germline BRCA1/2 variant, after chemotherapy", "1 year"]], "43085660", "Premenopausal patients also need ovarian suppression with ribociclib or giredestrant; do not combine olaparib with a CDK4/6 inhibitor"),
+  ("lidERA: adjuvant giredestrant gave 3-year invasive disease–free survival of 92.4% vs 89.6% with standard endocrine therapy (HR 0.70). Adjuvant CDK4/6 inhibitors were not allowed, so the combination is untested.", "43085660"),
+  ("Extended endocrine therapy beyond 5 years is recommended for high-risk postmenopausal patients, and can be offered before menopause (ESMO).", "43085660"),
+  ("ER-low (1–10%): omitting endocrine therapy may worsen survival, especially with ER 6–10% or residual disease. ESMO supports giving it until prospective data arrive.", "43085660"),
+  ("Timing (ESMO): start neoadjuvant therapy ideally 2–4 weeks after staging and adjuvant therapy within 4–6 weeks.", "43085660"),
  ]),
  ("Neoadjuvant choices", [
   ("cN2–3 or inflammatory disease: neoadjuvant chemotherapy. Postmenopausal T1–2N1: surgery first (Canada).", "41744876"),
@@ -182,6 +202,9 @@ chap("her2", "乳房腫瘤｜HER2 陽性 HER2-positive", "Canadian = REAL Allian
   ("DESTINY-Breast05: 3-year invasive disease–free survival 92.4% with T-DXd vs 83.7% with T-DM1. Interstitial lung disease was more frequent (9.6% vs 1.6%).", "42893682"),
   ("Dropping carboplatin: THP was noninferior to TCbHP for pCR (64.1% vs 65.9%), with fewer grade 3–4 events (20.7% vs 34.6%).", "41576297"),
   ("PHERGain: PET responders who reached pCR without chemotherapy had 92.4% invasive disease–free survival at 5 years. This is descriptive, not proof that chemotherapy can be omitted.", "42957778"),
+  T(["Situation (ESMO 2026)", "Treatment"], [["pT1b–c pN0", "Paclitaxel + trastuzumab; only selected pT1a"], ["≥pT2 pN0 after surgery", "Chemotherapy, then trastuzumab for 1 year"], ["pN+ after surgery", "Chemotherapy + trastuzumab + pertuzumab"], ["≥cT2 or cN+", "Neoadjuvant chemotherapy + trastuzumab + pertuzumab; T-DXd then THP may be considered for ≥cT3 or cN+"], ["pCR", "Trastuzumab if initially cN0; add pertuzumab if initially node positive"], ["Residual, node negative", "T-DM1"], ["Residual, high risk", "T-DXd if not already given"]], "43085660", "High-risk residual: inoperable at diagnosis (cT4 or cN2–3), or operable at diagnosis but ypN+. Paclitaxel–trastuzumab for T1 is not an EMA- or FDA-approved indication"),
+  ("ESMO prefers a non-anthracycline backbone such as taxane–carboplatin. HER2 therapy totals 12 months.", "43085660"),
+  ("T-DXd then THP reached pCR in 67.3% vs 56.3% with AC then THP; long-term outcomes are immature.", "43085660"),
  ]),
  ("Metastatic, first line", [
   ("THP then maintenance remains a standard; T-DXd + pertuzumab is an alternative by shared decision.", "42041719"),
@@ -202,6 +225,9 @@ chap("tnbc", "乳房腫瘤｜三陰性 TNBC", "Canadian = REAL Alliance 2025; dr
   ("Stage II–III: neoadjuvant taxane + carboplatin then anthracycline + cyclophosphamide, with pembrolizumab continued after surgery for up to 9 cycles.", "42187560"),
   T(["Residual disease", "Adjuvant treatment"], [["Germline BRCA1/2 variant", "Olaparib"], ["BRCA wild type", "Capecitabine"], ["Prior neoadjuvant pembrolizumab", "Consider continuing pembrolizumab with either drug (expert opinion)"]], "42187560"),
   ("Atezolizumab did not significantly improve event-free survival in NSABP B-59/GeparDouze (HR 0.80, P = 0.083).", "42680950"),
+  T(["Situation (ESMO 2026)", "Treatment"], [["pT1a pN0", "No adjuvant systemic therapy as a rule"], ["pT1b pN0", "Individual decision"], ["cT1c cN0", "Neoadjuvant chemotherapy preferred"], ["cT2–4 or cN+", "Neoadjuvant carboplatin–taxane then anthracycline–cyclophosphamide, with pembrolizumab before and after surgery"], ["Residual disease", "Capecitabine; olaparib if germline BRCA1/2 variant"]], "43085660", "Low-grade adenoid cystic, stage I low-grade metaplastic and low-risk apocrine carcinoma usually need no adjuvant chemotherapy"),
+  ("KEYNOTE-522 at 7 years: event-free survival 78.3% vs 69.8% and overall survival 85.1% vs 77.2% in favor of pembrolizumab.", "43085660"),
+  ("Operate within 4–6 weeks after neoadjuvant chemotherapy; delay beyond 9 weeks worsens outcome (ESMO).", "43085660"),
  ]),
  ("Metastatic, first line", [
   T(["PD-L1 (CPS)", "Options"], [["≥10", "Pembrolizumab + chemotherapy, or pembrolizumab + sacituzumab govitecan"], ["<10 or no immunotherapy", "TROP2-directed ADC, or chemotherapy"]], "42187560 42893682", "Canadian consensus and ABC8"),
@@ -232,6 +258,7 @@ chap("surv", "乳房腫瘤｜追蹤與支持照護 Survivorship", "", [
  ("Follow-up", [
   ("ASCO 2026: history, physical examination and mammography form the core; visits may be virtual or in person.", "42462191"),
   ("Closer follow-up for locally advanced disease or residual disease after neoadjuvant chemotherapy.", "42462191"),
+  ("ESMO 2026: clinical review every 6 months for 5 years, then yearly, with annual mammography. Add ultrasound or MRI only when indicated, and investigate by symptoms.", "43085660"),
  ]),
  ("Fertility and menopause", [
   ("Discuss fertility preservation before treatment in every patient of childbearing potential.", "41744876"),
@@ -239,6 +266,7 @@ chap("surv", "乳房腫瘤｜追蹤與支持照護 Survivorship", "", [
   ("Menopausal hormone therapy after breast cancer: decide together on symptoms, possible added relapse risk and preference, ideally within a study.", "41025376"),
   ("POSITIVE at 5 years: pausing endocrine therapy to try for pregnancy did not raise breast cancer events (12.3% vs 13.2% in matched controls). 69% had at least one live birth.", "42214557"),
   ("Hot flashes on endocrine therapy: elinzanetant cut about 3.5 more episodes a day than placebo. Headache, fatigue and somnolence were common.", "40454634"),
+  ("ESMO 2026: with lower-risk HR+/HER2− disease, endocrine therapy may be interrupted after 18–30 months, for up to 2 years, to attempt pregnancy.", "43085660"),
  ]),
  ("Bone and heart", [
   ("Adjuvant bone agents (ASCO-OH): clodronate, ibandronate or zoledronic acid, started early. Do not use denosumab to prevent recurrence.", "35041467"),
@@ -249,5 +277,56 @@ chap("surv", "乳房腫瘤｜追蹤與支持照護 Survivorship", "", [
   ("Hormone receptor–positive: tamoxifen for 5 years. If contraindicated, a GnRH analog plus an aromatase inhibitor.", "32058842"),
   ("Offer germline testing to every man with breast cancer.", "32058842"),
   ("After lumpectomy: yearly ipsilateral mammography. Routine breast MRI is not recommended.", "32058842"),
+  ("ESMO 2026: tamoxifen first; tamoxifen or an aromatase inhibitor with gonadal suppression is an alternative. Chemotherapy and targeted therapy follow the same rules as in women.", "43085660"),
+ ]),
+ ("Older patients (ESMO 2026)", [
+  ("Decide by geriatric assessment, life expectancy and wishes, not by age alone.", "43085660"),
+  ("HR+/HER2−: do not routinely give adjuvant chemotherapy, even with a high genomic risk. RT can usually be omitted in selected low-risk patients on endocrine therapy.", "43085660"),
+  ("Medically inoperable or limited life expectancy: primary endocrine therapy for HR+/HER2−, or watch and wait.", "43085660"),
+ ]),
+])
+
+chap("preg", "乳房腫瘤｜懷孕與乳癌 Pregnancy", "RCOG Green-top Guideline No. 12 (2025, UK). Imaging in pregnancy is under Ultrasound & special situations", [
+ ("Principles", [
+  ("Plan as for a non-pregnant patient, then adapt to gestational age with obstetric and neonatal colleagues.", "40855616"),
+  ("Cancer diagnosed during pregnancy has a similar outcome to stage-matched non-pregnant patients. Postpartum cancer does worse, with more than double the risk of metastasis.", "40855616"),
+  ("Termination does not appear to improve outcome. The decision is the woman's own.", "40855616"),
+ ]),
+ ("Treatment by trimester", [
+  T(["Treatment", "First trimester", "Second and third trimesters"], [["Surgery", "Yes", "Yes; left lateral tilt in the third"], ["Chemotherapy", "Contraindicated", "Yes; stop by 35 weeks"], ["HER2-directed therapy", "Delay until after birth", "Delay until after birth"], ["Endocrine therapy", "Delay until after birth", "Delay until after birth"], ["Radiotherapy", "Postpone where safe", "Postpone until after birth where safe"]], "40855616", "CDK4/6, PARP and mTOR inhibitors and immunotherapy are not recommended during pregnancy"),
+ ]),
+ ("Surgery", [
+  ("Choose the operation as in non-pregnant women, but perform reconstruction after birth.", "40855616"),
+  ("Sentinel node: technetium-99m radiocolloid injected on the day of surgery. Do not use patent blue, isosulfan blue or methylene blue.", "40855616"),
+  ("Give thromboprophylaxis: cancer, surgery and pregnancy each raise thrombosis risk.", "40855616"),
+ ]),
+ ("Chemotherapy", [
+  ("Major malformations: 21.7% with exposure before 12 weeks vs 3.0% after 12 weeks, the latter similar to the general population.", "40855616"),
+  ("Preferred drugs: anthracycline, cyclophosphamide, taxane and carboplatin. Avoid CMF because methotrexate accumulates in amniotic fluid.", "40855616"),
+  ("Dose on actual weight and recalculate every cycle.", "40855616"),
+  ("Leave 2–3 weeks between the last dose and birth. Less myelosuppressive weekly regimens may go slightly beyond 35 weeks.", "40855616"),
+  ("Supportive drugs: ondansetron and G-CSF can be used. Replace dexamethasone with methylprednisolone or hydrocortisone.", "40855616"),
+ ]),
+ ("HER2, endocrine and radiotherapy", [
+  ("Trastuzumab can cause oligohydramnios: 70.8% with second- or third-trimester exposure vs 16.7% in the first in one small series. Accidental first-trimester exposure is not a reason for termination.", "40855616"),
+  ("If HER2 therapy is unavoidable for life-threatening metastasis, scan twice weekly for amniotic fluid and fetal wellbeing.", "40855616"),
+  ("Tamoxifen: abnormal fetal development in 12.6% of 167 reported pregnancies.", "40855616"),
+  ("If RT cannot wait, refer to a specialist center and keep fetal dose below the deterministic threshold. Delaying adjuvant RT up to 12 weeks after breast conservation appears safe.", "40855616"),
+ ]),
+ ("Monitoring and birth", [
+  ("Growth scans from 28 weeks. Aim for birth after 37 weeks, because prematurity, not treatment, is what impairs cognitive development.", "40855616"),
+  ("After platinum exposure, test newborn hearing with auditory brainstem response as well as otoacoustic emissions.", "40855616"),
+ ]),
+ ("Breastfeeding", [
+  ("Not during chemotherapy or tamoxifen. For trastuzumab or pertuzumab, manufacturers advise waiting 7 months after the last dose.", "40855616"),
+  ("Feeding is possible after surgery and RT; the untreated breast alone can be enough.", "40855616"),
+ ]),
+ ("Fertility and later pregnancy", [
+  ("Offer oocyte or embryo cryopreservation at diagnosis. Add a GnRH agonist at least 1 week before chemotherapy; it does not replace cryopreservation.", "40855616"),
+  ("GnRH agonist during chemotherapy: ovarian insufficiency 14.1% vs 30.9%.", "40855616"),
+  T(["Drug", "Stop before conception"], [["Tamoxifen", "2 months"], ["Trastuzumab or pertuzumab", "7 months"], ["Pembrolizumab", "At least 4 months"], ["Olaparib", "6 months"], ["Abemaciclib", "3 weeks"], ["Chemotherapy", "6–12 months, by manufacturer"]], "40855616", "Largely manufacturer advice; check the current local label"),
+  ("Pregnancy after early breast cancer does not raise recurrence risk.", "40855616"),
+  ("Contraception: non-hormonal, such as a copper IUD. Emergency hormonal contraception is allowed.", "40855616"),
+  ("Previous anthracycline or HER2 therapy: offer echocardiography in pregnancy. Refer to cardiology if there was treatment-related ventricular dysfunction.", "40855616"),
  ]),
 ])

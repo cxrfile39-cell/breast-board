@@ -381,7 +381,7 @@
      "o": "ESMO · Ann Oncol",
      "t": "Early breast cancer: ESMO Clinical Practice Guideline for diagnosis, treatment and follow-up",
      "u": "https://pubmed.ncbi.nlm.nih.gov/43085660/",
-     "p": "ESMO 早期乳癌診斷、治療與追蹤的新版臨床指引（PubMed 未提供摘要，內容請看原文）。"
+     "p": "ESMO 早期乳癌新版（取代 2024 年版）：低風險且接受保乳加全乳放療者不常規做前哨淋巴結；giredestrant 列為輔助治療選項；HER2+ 高風險殘留用 T-DXd。"
     },
     {
      "w": "2026-12-30",
@@ -718,6 +718,15 @@
     "Menopause"
    ],
    "g": [
+    {
+     "w": "2026-12-30",
+     "d": "2025-11",
+     "k": "Guideline",
+     "o": "RCOG · BJOG",
+     "t": "Pregnancy and Breast Cancer: Green-top Guideline No. 12",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40855616/",
+     "p": "RCOG 懷孕與乳癌指引第三版：任何孕期都可手術；化療限第二、三孕期；HER2 標靶與荷爾蒙治療延到產後，放療在不影響預後時延到產後。"
+    },
     {
      "w": "2026-12-30",
      "d": "2026-12",
