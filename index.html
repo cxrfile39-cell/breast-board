@@ -8,7 +8,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
-<meta name="theme-color" content="#4a2138">
+<meta name="theme-color" content="#ffdfea">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Breast Board">
@@ -19,9 +19,8 @@
   --bg:#0f1316; --panel:#161b1f; --line:#262d33; --ink:#e6e9eb; --mut:#8a959e; --dim:#5d6870;
   --acc:#e59ab5; --acc2:#e3b26b; --new:#e3b26b;
 }
-@media (prefers-color-scheme: light){
-  :root{--bg:#f3f4f2;--panel:#ffffff;--line:#e1e4e2;--ink:#1b2125;--mut:#5c676e;--dim:#8c969c;--acc:#a03e66;--acc2:#a86b12;--new:#a86b12;}
-}
+html:not(.dk){--bg:#fff9fb;--panel:#ffffff;--line:#f1dfe7;--ink:#2b2430;--mut:#6a5f6c;--dim:#8d8290;--acc:#cf3f77;--acc2:#b8660a;--new:#c26a00;}
+
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 "IBM Plex Sans","Noto Sans TC",system-ui,sans-serif}
 header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:14px 18px 10px}
@@ -141,7 +140,7 @@ footer{color:var(--dim);font-size:11.5px;padding:0 18px 30px;max-width:900px}
 #toast.show{opacity:.95}
 
 :root{--c-surg:#ee93b0;--c-onc:#b9a2ea;--c-rad:#7fb8dd}
-@media (prefers-color-scheme: light){:root{--c-surg:#ad3560;--c-onc:#6a4bb0;--c-rad:#22699b}}
+html:not(.dk){--c-surg:#d6447c;--c-onc:#8257d6;--c-rad:#1f86c4}
 .g-surg{--gc:var(--c-surg)}.g-onc{--gc:var(--c-onc)}.g-rad{--gc:var(--c-rad)}
 .grp.g-surg .gl,.grp.g-onc .gl,.grp.g-rad .gl{color:var(--gc);font-weight:500}
 .grp[class*="g-"] .chip.on{border-color:var(--gc);background:color-mix(in srgb,var(--gc) 14%,transparent)}
@@ -152,7 +151,7 @@ footer{color:var(--dim);font-size:11.5px;padding:0 18px 30px;max-width:900px}
 .panel[class*="g-"] .meta .d{color:var(--gc)}
 
 .topband{margin:-14px -18px 12px;padding:14px 18px 11px;background:#4a2138;position:relative}
-@media (prefers-color-scheme: dark){.topband{background:#331626}}
+html.dk .topband{background:#331626}
 .topband::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:4px;background:linear-gradient(90deg,var(--c-surg) 0 33.3%,var(--c-onc) 33.3% 66.6%,var(--c-rad) 66.6% 100%)}
 .topband h1{color:#fff}
 .topband h1 .t2{color:#f0b3c8;font-weight:500}
@@ -168,7 +167,7 @@ footer{color:var(--dim);font-size:11.5px;padding:0 18px 30px;max-width:900px}
 
 .kb{font:10.5px "IBM Plex Mono",monospace;padding:0 6px;border-radius:4px;line-height:16px;border:1px solid color-mix(in srgb,var(--kc) 45%,transparent);color:var(--kc);background:color-mix(in srgb,var(--kc) 10%,transparent)}
 .kg{--kc:#5eead4}.kr{--kc:#a3e635}.kc{--kc:#7dd3fc}.km{--kc:#f0abfc}.kt{--kc:#86efac}.kv{--kc:#cbd5e1}.ko{--kc:#d6d3d1}.kx{--kc:#fdba74}
-@media (prefers-color-scheme: light){.kg{--kc:#0f766e}.kr{--kc:#4d7c0f}.kc{--kc:#0369a1}.km{--kc:#a21caf}.kt{--kc:#15803d}.kv{--kc:#475569}.ko{--kc:#78716c}.kx{--kc:#c2410c}}
+html:not(.dk) .kg{--kc:#0f766e}html:not(.dk) .kr{--kc:#4d7c0f}html:not(.dk) .kc{--kc:#0369a1}html:not(.dk) .km{--kc:#a21caf}html:not(.dk) .kt{--kc:#15803d}html:not(.dk) .kv{--kc:#475569}html:not(.dk) .ko{--kc:#78716c}html:not(.dk) .kx{--kc:#c2410c}
 
 .topband{display:flex;gap:12px;align-items:flex-start}
 .topband .tb-main{flex:1;min-width:0}
@@ -187,7 +186,7 @@ main{counter-reset:se}
 
 .blk{margin:6px 0 2px;border-left:3px solid var(--bk);padding-left:9px}
 .b-orig{--bk:#78716c}.b-rev{--bk:#64748b}.b-meta{--bk:#a21caf}.b-cg{--bk:#0f766e}
-@media (prefers-color-scheme: dark){.b-orig{--bk:#a8a29e}.b-rev{--bk:#94a3b8}.b-meta{--bk:#e879f9}.b-cg{--bk:#2dd4bf}}
+html.dk .b-orig{--bk:#a8a29e}html.dk .b-rev{--bk:#94a3b8}html.dk .b-meta{--bk:#e879f9}html.dk .b-cg{--bk:#2dd4bf}
 .bh{display:flex;align-items:center;gap:8px;width:100%;background:none;border:0;padding:4px 0;cursor:pointer;color:var(--ink);font:600 12px "IBM Plex Mono",monospace;letter-spacing:.03em;text-align:left}
 .bh[disabled]{cursor:default}
 .bh .bc{min-width:22px;text-align:center;padding:0 6px;border-radius:9px;font-weight:500;background:color-mix(in srgb,var(--bk) 16%,transparent);color:var(--bk)}
@@ -196,7 +195,7 @@ main{counter-reset:se}
 .blk.b0 .bh .bc{background:transparent;border:1px solid var(--line);color:var(--dim)}
 .more{background:none;border:0;color:var(--acc);font:11.5px "IBM Plex Mono",monospace;cursor:pointer;padding:2px 0 6px}
 .b-orig{--bk:#4a73a8}.b-rev{--bk:#a07a3c}.b-meta{--bk:#86609e}.b-cg{--bk:#3f8a80}
-@media (prefers-color-scheme: dark){.b-orig{--bk:#7d9fcc}.b-rev{--bk:#c9a46a}.b-meta{--bk:#b394c6}.b-cg{--bk:#74b5ab}}
+html.dk .b-orig{--bk:#7d9fcc}html.dk .b-rev{--bk:#c9a46a}html.dk .b-meta{--bk:#b394c6}html.dk .b-cg{--bk:#74b5ab}
 .blk{margin:14px 0 6px;border:0;border-left:3px solid var(--bk);border-radius:0;padding:0 0 0 10px;background:none}
 .blk:first-child{margin-top:4px}
 .bh{margin:0;width:100%;padding:3px 0;background:none;color:var(--ink);font-size:11.5px;text-transform:uppercase;letter-spacing:.07em}
@@ -255,7 +254,20 @@ header:not(.open) #chips{display:none}
  .custom{width:100%}.custom input{flex:1;width:auto}
 }
 
+/* 明亮配色：頁首改淺色漸層 */
+html:not(.dk){color-scheme:light}html.dk{color-scheme:dark}
+html:not(.dk) .topband{background:linear-gradient(100deg,#ffdfea 0%,#efe3ff 55%,#dcefff 100%)}
+html:not(.dk) .topband h1{color:#6b2145}
+html:not(.dk) .topband h1 .t2{color:#cf3f77}
+html:not(.dk) .topband h1 small,html:not(.dk) .topband .credit{color:#6a5270}
+html:not(.dk) .gantry{stroke:#cf3f77}
+html:not(.dk) .gantry .tk{stroke:#b79ac0}
+html:not(.dk) .dcm{color:#8b7396}
+html:not(.dk) .dcm .lut{border-color:#b79ac0}
+html:not(.dk) .dcm .ticks{border-color:#b79ac0;background-image:linear-gradient(to right,#b79ac0 1px,transparent 1px),linear-gradient(to right,#b79ac0 1px,transparent 1px)}
+html:not(.dk) .panel{box-shadow:0 2px 10px -6px rgba(150,60,110,.25)}
 </style>
+<script>try{if(localStorage.getItem("bb_theme")==="dark")document.documentElement.classList.add("dk")}catch(e){}</script>
 <script data-goatcounter="https://cxrfile2.goatcounter.com/count" data-goatcounter-settings='{"allow_frame":true}' async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
@@ -270,7 +282,7 @@ header:not(.open) #chips{display:none}
     <span>範圍 <select id="wk"></select></span>
     <span class="colsw">欄數 <span class="seg" id="cols"></span></span>
     <span>標示 IF≥ <span class="seg" id="hiif"></span> <label class="onlyhi"><input type="checkbox" id="onlyHi">只看標示</label></span>
-    <span class="tools"><button id="favBtn" class="tbtn" type="button">⭐ 收藏 <b id="favN">0</b></button><button id="shareBtn" class="tbtn" type="button">🔗 分享此畫面</button><button id="installBtn" class="tbtn" type="button">📱 加到主畫面</button><button id="appReload" class="tbtn" type="button" hidden>↻ 重新整理</button></span>
+    <span class="tools"><button id="favBtn" class="tbtn" type="button">⭐ 收藏 <b id="favN">0</b></button><button id="themeBtn" class="tbtn" type="button">🌙 深色</button><button id="shareBtn" class="tbtn" type="button">🔗 分享此畫面</button><button id="installBtn" class="tbtn" type="button">📱 加到主畫面</button><button id="appReload" class="tbtn" type="button" hidden>↻ 重新整理</button></span>
     <span class="custom"><input id="kw" placeholder="自訂主題，如 cryoablation"><button id="add">+ 面板</button></span>
   </div>
 </header>
@@ -677,6 +689,9 @@ try{if(localStorage.getItem("bb_hdr")==="1")document.querySelector("header").cla
   window.addEventListener("appinstalled",()=>{btn.hidden=true;});
   tip.addEventListener("click",e=>{ if(e.target===tip||e.target.id==="iosTipClose") tip.hidden=true; });
 })();
+{const h=document.documentElement,b=document.getElementById("themeBtn"),m=document.querySelector('meta[name="theme-color"]'),
+  f=()=>{const d=h.classList.contains("dk"); b.textContent=d?"☀️ 淺色":"🌙 深色"; m.content=d?"#331626":"#ffdfea";};
+  b.onclick=()=>{h.classList.toggle("dk"); try{localStorage.setItem("bb_theme",h.classList.contains("dk")?"dark":"light")}catch(e){} f();}; f();}
 readHash();
 Promise.all([fetch("data.json?v="+Date.now()).then(r=>r.json()), fetch("feed.json?v="+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null)]).then(([d,f])=>{D=d; FEED=f; if(!state.sel) state.sel=D.panels.map(s=>s.id); render();
   fetch("abstracts.json?v="+Date.now()).then(r=>r.ok?r.json():null).then(a=>{ if(a){ AB=a; render(); } }).catch(()=>{});}).catch(()=>{document.getElementById("grid").innerHTML='<div class="empty">資料載入失敗，請重新整理。</div>';});
@@ -690,8 +705,8 @@ Promise.all([fetch("data.json?v="+Date.now()).then(r=>r.json()), fetch("feed.jso
 .pwa-reload:focus-visible{outline:3px solid #2242c9;outline-offset:3px}
 .pwa-reload.spin svg{animation:pwaspin .8s linear infinite}
 @keyframes pwaspin{to{transform:rotate(360deg)}}
-.pwa-share{bottom:calc(76px + env(safe-area-inset-bottom));background:#a03e66}
-.pwa-share:focus-visible{outline-color:#a03e66}
+.pwa-share{bottom:calc(76px + env(safe-area-inset-bottom));background:#cf3f77}
+.pwa-share:focus-visible{outline-color:#cf3f77}
 @media print{.pwa-reload{display:none!important}}
 </style>
 <button class="pwa-reload pwa-share" id="pwaShare" type="button" title="分享" aria-label="分享此畫面"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 8l5-5 5 5"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg></button>
