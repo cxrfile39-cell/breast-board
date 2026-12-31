@@ -17,6 +17,6 @@
 
 `nhi.html`：乳癌用藥健保給付規定。開啟時讀取同網域 `/-nhi-drug-rules/data/`（repo cxrfile39-cell/-nhi-drug-rules）的 meta、changes 與各章 JSON，篩出提到乳癌的條文；本 repo 不另存條文。該站改網址或資料格式時要同步調整。
 
-`meetings.html`、`meetings.json`：乳房國際會議日期、地點與截止日。欄位說明在 meetings.json 的 note。
+`meetings.html`、`meetings.json`：乳房國際會議日期、地點與截止日，由 Claude 排程每月 3 日查核。欄位說明在 meetings.json 的 note。
 
 `teach/`：乳房超音波（us.html）與乳房 MRI（mri.html）教學，對象為放射科 resident、fellow、年輕 VS。內容在 us.js、mri.js；引用寫 `[[PMID]]`，編者整理寫 `[[x]]`，書目在 refs.js；示意影像由 sim.js 計算，不是病人影像；teach.js 為共用畫面程式。
