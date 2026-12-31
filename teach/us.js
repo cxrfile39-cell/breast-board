@@ -53,9 +53,9 @@ const PAGE={mod:"us",ch:[
 {g:"判讀",id:"lex",t:"腫塊描述詞（BI-RADS）",b:[
 `<p>腫塊（mass）要在兩個切面都看得到。依序描述形狀（shape）、方向（orientation）、邊緣（margin）、回音（echo pattern）與後方特徵（posterior features）。回音一律和皮下脂肪比。 [[38238012]]</p>`,
 {lab:"mass"},
-{th:["項目","偏良性","可疑"],tr:[["形狀（Shape）","oval","irregular"],["方向（Orientation）","parallel：長軸和皮膚平行","nonparallel：高大於寬"],["邊緣（Margin）","circumscribed：整圈都清楚","indistinct、angular、spiculated"],["Posterior features","無變化或 enhancement","shadowing"]]},
-`<p class="sm">上表依 2005 年研究中良性與惡性腫塊的差異整理。 [[15788607]]</p>
-<h3>規則：看最差的那一項</h3><p>只要有一項可疑，就不能放進 BI-RADS 3。1995 年 Stavros 的經典研究要求實質結節「完全沒有惡性特徵」才算良性，陰性預測值達 99.5%。 [[7784555]]</p>`,
+{th:["項目","偏良性","可疑"],tr:[["形狀（Shape）","卵圓形（oval）","不規則（irregular）"],["方向（Orientation）","平行（parallel）：長軸和皮膚平行","不平行（nonparallel）：高大於寬"],["邊緣（Margin）","清楚（circumscribed）：整圈都清楚","模糊（indistinct）、有稜角（angular）、毛刺（spiculated）"],["後方特徵（Posterior features）","無變化或增強（enhancement）","陰影（shadowing）"]]},
+`<p class="sm">上表依 2005 年研究中良性與惡性腫塊的差異整理；angular margin 另依囊性與實質腫塊的綜述。 [[15788607 20868895]]</p>
+<h3>規則：看最差的那一項</h3><p>只要有一項可疑，就不能放進 BI-RADS 3。 [[29399419]] 1995 年 Stavros 的經典研究要求實質結節「完全沒有惡性特徵」才算良性，陰性預測值達 99.5%。 [[7784555]]</p>`,
 {f:`<h3>BI-RADS v2025 改了什麼</h3><ul><li>新增 non-mass lesion。</li><li>Complex cystic and solid 改稱 mixed solid and cystic。</li><li>Posterior features 不再有 combined pattern，只要有陰影就算 shadowing。</li><li>新增 echogenic pseudocapsule 與 echogenic rind。</li><li>淋巴結成為獨立的 finding。</li></ul><p>[[W_birads]]</p>`},
 {v:`<p>Triple-negative 乳癌約三分之二是 parallel，約三分之一有 posterior enhancement，看起來像良性。年輕病人、快速變大或新出現的「fibroadenoma」，要特別檢查邊緣有沒有 angular 或 microlobulated 的地方。 [[32033821]]</p>`}]},
 {id:"cyst",t:"囊性病灶：四種要分清楚",b:[
@@ -70,7 +70,7 @@ const PAGE={mod:"us",ch:[
 <li>囊腫裡面不會有血流。有血流就切片。 [[20868895]]</li></ul>`,
 {f:`<p>懷疑囊內有東西時，讓病人從仰臥轉成斜躺，再看一次。碎屑（debris）會移動，腫塊不會；碎屑很稠時可能要等 5 分鐘。 [[20868895]]</p><p>小於 8 mm 的囊腫常被誤認為實質：4 mm 以下有 21%，4.1–6 mm 有 13%，6.1–8 mm 有 8%。先用 harmonic imaging 消除假回音。 [[20868895]]</p>`},
 {v:`<p>文獻中被判為 complicated cyst 的病灶，有 12% 其實是實質。抽吸（aspiration）抽不出東西，就要改做切片。 [[20868895]]</p><p>停經後、沒有用荷爾蒙，新出現的 clustered microcysts，即使外觀典型，也可以用 BI-RADS 3 追蹤。 [[20868895]]</p>`}]},
-{id:"nonmass",t:"Non-mass lesion：不成形的低回音",b:[
+{id:"nonmass",t:"非腫塊病灶（non-mass lesion）",b:[
 `<p>和正常組織明顯不同，但沒有腫塊的邊緣，也說不出形狀，常常只在一個切面比較明顯。注意這裡的「低回音」是和周圍腺體比，不是和脂肪比。 [[38238012]]</p>`,
 {lab:"nm"},
 `<p>日本乳腺甲狀腺超音波學會（JABTS）把 non-mass abnormality 分成五型： [[38238012]]</p>
@@ -78,7 +78,7 @@ const PAGE={mod:"us",ch:[
 <p><b>分布最重要。</b>雙側、多處、相似，偏良性；focal 或 segmental，要懷疑惡性。再看有沒有鈣化與血流增加。 [[38238012]]</p>`,
 {f:`<p>多中心的 705 個乳管原位癌（ductal carcinoma in situ，DCIS），有 61% 是 non-mass 表現。 [[38238012]]</p><p>乳管內的實質：和管壁夾角陡、回音高而均勻，偏 papilloma；夾角平緩、多發或連續、管徑不規則、有鈣化，偏惡性。 [[38238012]]</p>`},
 {v:`<p>Architectural distortion 先問手術、外傷與切片史。沒有這些原因就要切片，鑑別包括 radial scar、sclerosing adenosis、DCIS 與侵襲癌。 [[38238012]]</p><p>Non-mass lesion 用 14-gauge 粗針切片，和手術病理的一致性比腫塊差，可以考慮真空輔助切片（vacuum-assisted biopsy）。 [[29169231]]</p>`}]},
-{id:"dop",t:"Doppler 與彈性超音波",b:[
+{id:"dop",t:"都卜勒（Doppler）與彈性超音波（elastography）",b:[
 `<p>先用 B-mode 決定，Doppler 和彈性超音波（elastography）只是加分或扣分。[[x]]</p>
 <ul><li>Doppler 可以分辨稠的囊腫與實質；囊內腫塊的血管蒂（vascular stalk），良性與惡性乳突病灶（papillary lesion）都可能有。 [[20868895]]</li>
 <li>沒有血流不能排除癌症：傳統 Doppler 對直徑小於 0.1 mm 的微血管不敏感。 [[33569931]]</li>
@@ -86,7 +86,7 @@ const PAGE={mod:"us",ch:[
 {th:["結果","Strain：5 分法","Shear-wave：最大彈性"],tr:[["偏軟（陰性）","1 分","深藍、淺藍"],["中間","2–3 分","綠到橘"],["偏硬（陽性）","4–5 分","紅"]]},
 `<p class="sm">依韓國乳房彈性超音波研究群的建議。中間值時，以 B-mode 為準。 [[24936489]]</p>`,
 {f:`<ul><li>4A 且很軟，可以考慮降為 3。保守的標準是 strain 1 分，加上 shear-wave 深藍或 ≤30 kPa。 [[24936489]]</li><li>Shear-wave 沒有顏色有兩種可能：囊腫，或非常硬的腫塊。不要直接當成囊腫。 [[24936489]]</li><li>壓太緊會讓結果不準。 [[24936489]]</li></ul>`},
-{v:`<p>有明確可疑徵象（例如 spiculated margin）時，不要因為彈性偏軟就降級。DCIS 可以和周圍組織一樣軟。 [[38238012]]</p>`}]},
+{v:`<p>有明確可疑徵象（例如 spiculated margin）時，不要因為彈性偏軟就降級。[[x]] DCIS 可以和周圍組織一樣軟。 [[38238012]]</p>`}]},
 {id:"mimic",t:"像癌的良性，像良性的癌",b:[
 `<p>Irregular、hypoechoic 的腫塊不一定是癌。病史常常就是答案。 [[26576116]]</p>`,
 {th:["診斷","線索"],tr:[
@@ -97,7 +97,7 @@ const PAGE={mod:"us",ch:[
 ["糖尿病乳腺病變（Diabetic mastopathy）","長期糖尿病；硬、不痛、可多發；很深的後方陰影 [[26576116]]"],
 ["硬化性腺病（Sclerosing adenosis）","可以有 distortion 與鈣化，病理也可能和癌混淆 [[26576116]]"]]},
 {f:`<h3>邊緣清楚的癌</h3><p>Triple-negative 或高惡性度的侵襲癌、mucinous、medullary、papillary、metaplastic carcinoma，以及轉移與 lymphoma，都可以長得很圓滑。 [[29169231]]</p>`},
-{v:`<p>侵襲性小葉癌（invasive lobular carcinoma，ILC）在超音波的敏感度為 68–92%，18–53% 的病人腫瘤大小被低估。切片證實 ILC 後，不要只用超音波決定範圍。 [[36900751]]</p>`}]},
+{v:`<p>侵襲性小葉癌（invasive lobular carcinoma，ILC）在超音波的敏感度為 68–92%，18–53% 的病例腫瘤大小被低估。切片證實 ILC 後，不要只用超音波決定範圍。 [[36900751]]</p>`}]},
 {g:"處置",id:"node",t:"腋下淋巴結",b:[
 `<p>看形態，不要只量大小。正常淋巴結像腎臟，皮質（cortex）最厚不超過 3 mm、沒有局部突出，中間有脂肪門（fatty hilum）。 [[32043792]]</p>`,
 {lab:"node"},
@@ -107,11 +107,11 @@ const PAGE={mod:"us",ch:[
 {v:`<p>T1–T2 乳癌要做腋下超音波，最可疑的那顆做細針抽吸（fine-needle aspiration，FNA）或粗針切片。術前化療前若證實轉移，且可疑淋巴結少於三顆，先放標記夾，手術時取出。 [[42301480]]</p>
 <p>COVID-19 疫苗接種 12 週內、同側淋巴結變大，沒有乳癌病史也沒有可疑乳房病灶：BI-RADS 2，不需進一步檢查。 [[37466753]]</p>`}]},
 {id:"cat",t:"分類與下一步",b:[
-{th:["BI-RADS","惡性機率","下一步"],tr:[["2","0%","回到例行檢查"],["3",">0% 到 ≤2%","短期追蹤，通常從 6 個月開始"],["4A",">2% 到 ≤10%","切片；良性結果通常算 concordant"],["4B",">10% 到 ≤50%","切片；要仔細對照影像與病理"],["4C",">50% 到 <95%","切片；良性結果多半算 discordant"],["5","≥95%","切片；良性結果一律算 discordant"]]},
+{th:["BI-RADS","惡性機率","下一步"],tr:[["2","0%","回到例行檢查 [[x]]"],["3",">0% 到 ≤2%","短期追蹤，通常從 6 個月開始 [[36801992]]"],["4A",">2% 到 ≤10%","切片；良性結果通常算 concordant"],["4B",">10% 到 ≤50%","切片；要仔細對照影像與病理"],["4C",">50% 到 <95%","切片；良性結果多半算 discordant"],["5","≥95%","切片；良性結果一律算 discordant"]]},
 `<p class="sm">惡性機率與切片後的判斷。 [[29169231]]</p>
 <p><b>BI-RADS 3 的條件很窄。</b>適用於 circumscribed、oval、parallel 的實質腫塊，單一 complicated cyst，以及部分 clustered microcysts。 [[29169231]] 要做完診斷性檢查才能給，不能直接由篩檢給 3。 [[29399419]]</p>`,
 {v:`<p>可以不追蹤而直接切片的情況：病人很焦慮或無法回診、即將懷孕或接受治療、已知同側有癌症。這是臨床判斷，要在報告寫明理由。[[x]]</p><p>已證實的癌症旁邊 2 cm 內，另有可疑病灶，總範圍增加不超過 2 cm，而且不改變處置，v2025 允許一起放在 category 6。 [[W_birads]]</p>`}]},
-{id:"second",t:"Second-look US：找 MRI 上的病灶",b:[
+{id:"second",t:"回頭超音波（second-look US）：找 MRI 上的病灶",b:[
 `<p>MRI 先發現、其他影像沒看到的病灶，先回頭做超音波。整合 17 篇研究，找得到的比例約 57.5%，各研究從 22.6% 到 82.1% 不等。腫塊比 non-mass 容易找到，惡性比良性容易找到。 [[25119022]]</p>
 <p>MRI 是趴著做，超音波是躺著做，病灶位置會移動。用鐘點方向、和乳頭的距離、周圍構造（囊腫、脂肪與腺體交界）三個線索一起找。[[x]]</p>`,
 {v:`<p><b>找不到不等於良性。</b>可疑病灶找不到對應，就要做 MRI-guided biopsy。 [[25119022 42301480]]</p><p>另一篇研究中，大於 10 mm 的惡性腫塊有 88.5% 找得到；惡性 non-mass 只有 22%，乳房攝影回看反而有 38%。 [[39510956]]</p>`}]},
@@ -150,7 +150,7 @@ Recommendation: US-guided core needle biopsy of the mass, and FNA or core biopsy
 labs:{
 knob:{t:"調機練習",d:"淺處是一顆小囊腫，右側較深處是一顆低回音腫塊。試著讓兩顆都看得清楚。",view:`<canvas></canvas><div class="cap">電腦模擬影像。黃色三角形是聚焦深度。</div>`,
  pre:[["建議設定",{freq:12,focus:12,gain:0,dr:62,harm:true,comp:true}],["Gain 太低",{freq:12,focus:12,gain:-20,dr:62,harm:true,comp:true}],["頻率太高",{freq:18,focus:12,gain:0,dr:62,harm:true,comp:true}],["囊內假回音",{freq:12,focus:12,gain:8,dr:75,harm:false,comp:false}]],
- ct:u=>u.rng("freq","頻率",5,18,1,12)+u.rng("focus","聚焦深度",4,32,1,12)+u.rng("gain","Gain",-24,20,2,0)+u.rng("dr","Dynamic range",34,90,2,62)+u.chk("harm","Harmonic imaging",true)+u.chk("comp","Spatial compounding",true),
+ ct:u=>u.rng("freq","頻率",5,18,1,12)+u.rng("focus","聚焦深度",4,32,1,12)+u.rng("gain","增益（Gain）",-24,20,2,0)+u.rng("dr","動態範圍（Dynamic range）",34,90,2,62)+u.chk("harm","諧波（Harmonic imaging）",true)+u.chk("comp","空間複合（Spatial compounding）",true),
  fmt:{freq:v=>v+" MHz",focus:v=>v+" mm",gain:v=>(v>0?"+":"")+v+" dB",dr:v=>v+" dB"},refs:["39534581","26675358","20868895"],
  run(el,s){SIM.us(el.querySelector("canvas"),{...s,foc:1,deep:1,scene:"mass",echo:"anechoic",post:"enh",cx:17,cy:13.5,a:5,b:3.7,seed:3});const m=[];
   if(s.gain<=-14)m.push("Gain 太低：連脂肪都變黑，實質腫塊會像囊腫。");if(s.gain>=12)m.push("Gain 太高：囊腫裡出現假回音。");
@@ -162,12 +162,12 @@ anat:{t:"正常乳房的層次",d:"打開標示，對照每一層的回音。",v
  run(el,s){SIM.us(el.querySelector("canvas"),{scene:s.sc,cy:15,seed:7,lab:s.lab?[["皮膚",1.1],["皮下脂肪",4.6],["腺體",17],["腺體後脂肪",26.7],["胸大肌",31],["胸膜與肋骨",34.2]]:null});return{out:s.sc==="fatlob"?"腺體中央的低回音區，回音和皮下脂肪一樣，外圍有細的亮線。轉探頭找它和脂肪相連的地方。 [[26675358]]":"脂肪是低回音，腺體比脂肪亮；胸大肌有平行的條紋；胸膜是一條很亮的線。[[x]]"}},refs:["26675358"]},
 mass:{t:"描述詞組合",d:"改變描述詞，看影像和分類怎麼變。",view:`<canvas></canvas><div class="cap">電腦模擬影像。</div>`,
  pre:[["像 Fibroadenoma",{shape:"oval",ori:"par",margin:"circumscribed",echo:"hypo",post:"none"}],["典型侵襲癌",{shape:"irregular",ori:"non",margin:"spiculated",echo:"hypo",post:"shadow"}],["像良性的 TNBC",{shape:"irregular",ori:"par",margin:"angular",echo:"hypo",post:"enh"}],["Simple cyst",{shape:"oval",ori:"par",margin:"circumscribed",echo:"anechoic",post:"enh"}]],
- ct:u=>u.sel("shape","形狀（Shape）",[["oval","oval"],["round","round"],["irregular","irregular"]],"oval")+u.sel("ori","方向（Orientation）",[["par","parallel"],["non","nonparallel"]],"par")+u.sel("margin","邊緣（Margin）",[["circumscribed","circumscribed"],["indistinct","indistinct"],["angular","angular"],["spiculated","spiculated"]],"circumscribed")+u.sel("echo","回音（Echo pattern）",[["anechoic","anechoic"],["hypo","hypoechoic"],["iso","isoechoic"],["hyper","hyperechoic"],["mixed","mixed solid and cystic"]],"hypo")+u.sel("post","Posterior features",[["none","無變化"],["enh","enhancement"],["shadow","shadowing"]],"none"),refs:["15788607"],
+ ct:u=>u.sel("shape","形狀（Shape）",[["oval","卵圓形（oval）"],["round","圓形（round）"],["irregular","不規則（irregular）"]],"oval")+u.sel("ori","方向（Orientation）",[["par","平行（parallel）"],["non","不平行（nonparallel）"]],"par")+u.sel("margin","邊緣（Margin）",[["circumscribed","清楚（circumscribed）"],["indistinct","模糊（indistinct）"],["angular","有稜角（angular）"],["spiculated","毛刺（spiculated）"]],"circumscribed")+u.sel("echo","回音（Echo pattern）",[["anechoic","無回音（anechoic）"],["hypo","低回音（hypoechoic）"],["iso","等回音（isoechoic）"],["hyper","高回音（hyperechoic）"],["mixed","囊實混合（mixed solid and cystic）"]],"hypo")+u.sel("post","後方特徵（Posterior features）",[["none","無變化"],["enh","後方增強（enhancement）"],["shadow","後方陰影（shadowing）"]],"none"),refs:["15788607"],
  run(el,s){let a=7.4,b=4.4;if(s.shape==="round"){a=b=5.3}if(s.ori==="non"){a=4.4;b=6.4}SIM.us(el.querySelector("canvas"),{...s,scene:s.echo==="mixed"?"mixed":"mass",echo:s.echo==="mixed"?"hypo":s.echo,a,b,cy:16,seed:9});return{out:usOut(s)}}},
-cyst:{t:"四種囊性病灶",d:"切換類型，注意壁、隔膜與內部回音。",view:`<canvas></canvas><div class="cap">電腦模擬影像。</div>`,ct:u=>u.sel("k","類型",[["simple","Simple cyst"],["debris","Complicated cyst：有液面"],["low","Complicated cyst：均勻低回音"],["cluster","Clustered microcysts"],["mixed","Mixed solid and cystic"]],"simple")+u.chk("harm","Harmonic imaging",true),refs:["20868895"],
+cyst:{t:"四種囊性病灶",d:"切換類型，注意壁、隔膜與內部回音。",view:`<canvas></canvas><div class="cap">電腦模擬影像。</div>`,ct:u=>u.sel("k","類型",[["simple","單純囊腫（Simple cyst）"],["debris","複雜性囊腫（complicated cyst）：有液面"],["low","複雜性囊腫（complicated cyst）：均勻低回音"],["cluster","群聚微囊（Clustered microcysts）"],["mixed","囊實混合（Mixed solid and cystic）"]],"simple")+u.chk("harm","諧波（Harmonic imaging）",true),refs:["20868895"],
  run(el,s){const o={simple:{scene:"mass",echo:"anechoic",post:"enh"},debris:{scene:"debris",post:"enh"},low:{scene:"mass",echo:"comp",post:"enh"},cluster:{scene:"cluster"},mixed:{scene:"mixed",post:"enh"}}[s.k];SIM.us(el.querySelector("canvas"),{...o,harm:s.harm,a:7,b:5,cy:15.5,seed:4});
  return{out:({simple:"<b class='big ok'>BI-RADS 2</b>全部條件都符合才算 simple cyst。",debris:"<b class='big ok'>BI-RADS 2</b>液面在換姿勢後會移動。",low:"<b class='big'>單一時 BI-RADS 3</b>最難和實質腫塊分開。確認沒有血流，再關掉 compounding 看後方增強。",cluster:"<b class='big ok'>典型者 BI-RADS 2</b>隔膜要薄，不能有明顯的實質成分。",mixed:"<b class='big bad'>BI-RADS 4，切片</b>對準實質部分取樣。"})[s.k]+" [[20868895]]"}}},
-nm:{t:"Non-mass 的樣子",d:"和上一張正常乳房比較，哪裡不一樣？",view:`<canvas></canvas><div class="cap">電腦模擬影像。</div>`,ct:u=>u.sel("k","類型",[["nonmass","Segmental hypoechoic area"],["calc","加上鈣化"],["duct","乳管內實質"],["distort","Architectural distortion"],["none","正常腺體"]],"nonmass"),refs:["38238012"],
+nm:{t:"Non-mass 的樣子",d:"和上一張正常乳房比較，哪裡不一樣？",view:`<canvas></canvas><div class="cap">電腦模擬影像。</div>`,ct:u=>u.sel("k","類型",[["nonmass","節段性低回音區（Segmental hypoechoic area）"],["calc","加上鈣化"],["duct","乳管內實質"],["distort","結構扭曲（Architectural distortion）"],["none","正常腺體"]],"nonmass"),refs:["38238012"],
  run(el,s){SIM.us(el.querySelector("canvas"),{scene:s.k==="calc"?"nonmass":s.k,calc:s.k==="calc",seed:6,cy:16});return{out:({nonmass:"低回音區沿著一個節段分布，沒有邊緣。掃對側同一位置比較。",calc:"低回音區內有高回音點。懷疑惡性的程度上升，切片後要做檢體攝影。",duct:"擴張乳管內有實質。看它和管壁的夾角、是否多發，再用 Doppler 找血流。",distort:"組織往一點集中，沒有明顯腫塊。先問手術與外傷史。",none:"正常腺體亮度不完全均勻，但沒有集中在一個節段。"})[s.k]+" [[38238012]]"}}},
 node:{t:"淋巴結皮質厚度",d:"調整皮質厚度與脂肪門。",view:`<canvas></canvas><div class="cap">電腦模擬影像。</div>`,ct:u=>u.rng("cortex","皮質厚度",1,5,.5,2)+u.chk("hilum","看得到脂肪門",true)+u.chk("bulge","局部突出",false),fmt:{cortex:v=>v.toFixed(1)+" mm"},refs:["32043792","37950089"],
  run(el,s){SIM.us(el.querySelector("canvas"),{scene:"node",...s,cy:16,seed:8});const p=s.cortex>=4.25?"74%":s.cortex>=4?"67%":s.cortex>=3.5?"63%":s.cortex>=3?"62%":"";const bad=p||!s.hilum||s.bulge;

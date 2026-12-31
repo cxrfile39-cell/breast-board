@@ -18,10 +18,10 @@ const PAGE={mod:"mr",ch:[
 {v:`<p>懷孕：gadolinium 會通過胎盤，不做常規顯影。 [[33062467]] 英國皇家婦產科學院（RCOG）認為，不顯影與擴散加權 MRI 是安全的；顯影劑只在利益明顯大於風險時使用。 [[40855616]]</p>`}]},
 {id:"prot",t:"協定：最少要有什麼",b:[
 {th:["序列","最低要求","回答什麼問題"],tr:[
-["T2-weighted","有無 fat suppression 都可以 [[42301480]]","囊腫、水腫、黏液、淋巴結"],
-["T1 顯影前","平面解析度與切厚都 ≤1 mm [[42301480]]","出血、脂肪、相減（subtraction）的基準"],
-["T1 顯影後多期","至少兩個早期相與一個延遲相 [[42301480]]","有沒有病灶、形態、動態曲線"],
-["DWI","b 值 0（不超過 50）與 800 s/mm²；一定要 fat suppression 與 ADC map [[31786616]]","細胞密度，輔助鑑別"]]},
+["T2-weighted","有無 fat suppression 都可以 [[42301480]]","囊腫、水腫、黏液、淋巴結 [[x]]"],
+["T1 顯影前","平面解析度與切厚都 ≤1 mm [[42301480]]","出血、脂肪、相減（subtraction）的基準 [[x]]"],
+["T1 顯影後多期","至少兩個早期相與一個延遲相 [[42301480]]","有沒有病灶、形態、動態曲線 [[x]]"],
+["DWI","b 值 0（不超過 50）與 800 s/mm²；一定要 fat suppression 與 ADC map [[31786616]]","細胞密度，輔助鑑別 [[31786616]]"]]},
 `<ul><li>顯影劑標準劑量 0.1 mmol/kg。 [[29616496]]</li><li>每一期少於 2 分鐘。注射後 4–5 分鐘以後的影像，增加的資訊很少。 [[29616496]]</li></ul>`,
 {f:`<p>各文件的解析度標準不同。Kaiser score 的作者認為平面解析度比切厚重要，切厚約 2 mm、不超過 3 mm；2026 年歐洲術前共識要求三個方向都 ≤1 mm。 [[29616496 42301480]]</p><p>Ultrafast MRI 在注射後第一分鐘內連續取像，抓 wash-in。癌症常比 BPE 更早亮，可減少把 BPE 當成病灶。 [[40278321 31004391]]</p>`},
 {v:`<p><b>縮短協定（abbreviated MRI）</b>：DENSE 的讀片研究中，和完整協定相比，敏感度 84.3% 對 85.9%，特異度 73.9% 對 75.8%，讀片時間幾乎減半。 [[40392091]] 這是篩檢的證據，不要直接套到診斷性檢查。[[x]]</p>`}]},
@@ -42,23 +42,23 @@ const PAGE={mod:"mr",ch:[
 `<p>BPE 是正常腺體的顯影。在早期相判斷，分成 minimal、mild、moderate、marked。 [[31004391]] 它和乳房密度是兩回事，很緻密的乳房也可以幾乎不顯影。 [[31004391]]</p>`,
 {lab:"bpe"},
 `<ul><li>典型的樣子是由腺體外圍往內亮，像相框（picture framing），兩側對稱。 [[31004391]]</li><li>隨時間越來越亮，所以病灶要在早期相找。 [[31004391]]</li></ul>`,
-{f:`<p>不對稱的 BPE 容易和 NME 混淆。常見原因是一側做過放療或手術，那一側的 BPE 變低。 [[31004391 36801992]]</p>`},
+{f:`<p>不對稱的 BPE 容易和 NME 混淆。多半是兩側腺體量本來就不同，例如有副乳腺；一側做過保乳手術與放療，那一側的 BPE 也會變低。 [[31004391 36801992]]</p>`},
 {v:`<p>Moderate 或 marked BPE 會提高召回與切片比例，但多數研究中，敏感度與癌症偵測率沒有明顯下降。報告寫出 BPE 程度，並說明它是否影響這次判讀。 [[31004391]]</p>`}]},
-{id:"mass",t:"Mass：形態與動態曲線",b:[
+{id:"mass",t:"腫塊（mass）：形態與動態曲線",b:[
 `<p>先看形態，再看曲線。取最可疑的那一項：有一根毛刺就算 spiculated，有一小區 washout 就算 washout。 [[29616496]]</p>`,
 {lab:"mass"},
-{th:["項目","偏良性","可疑"],tr:[["邊緣（Margin）","circumscribed","irregular／indistinct、spiculated"],["內部（Internal enhancement）","homogeneous、dark internal septations、由中心往外（centrifugal）","heterogeneous、thick rim、由外往內（centripetal）"],["延遲相（Delayed phase）","persistent","washout；plateau 介於中間"],["周圍 T2","沒有水腫","peritumoral edema"]]},
+{th:["項目","偏良性","可疑"],tr:[["邊緣（Margin）","清楚（circumscribed）","不規則或模糊（irregular／indistinct）、毛刺（spiculated）"],["內部（Internal enhancement）","均勻（homogeneous）、內部暗隔（dark internal septations）、由中心往外（centrifugal）","不均勻（heterogeneous）、厚環（thick rim）、由外往內（centripetal）"],["延遲相（Delayed phase）","持續上升（persistent）","流失（washout）；平台（plateau）介於中間"],["周圍 T2","沒有水腫","病灶周圍水腫（peritumoral edema）"]]},
 `<p class="sm">[[29616496 19197974]]</p>
 <h3>曲線的實際分布</h3>`,
-{th:["曲線","癌症 101 個","良性 165 個"],tr:[["Type I persistent","8.9%","83.0%"],["Type II plateau","33.6%","11.5%"],["Type III washout","57.4%","5.5%"]]},
+{th:["曲線","癌症 101 個","良性 165 個"],tr:[["第一型（persistent）","8.9%","83.0%"],["第二型（plateau）","33.6%","11.5%"],["第三型（washout）","57.4%","5.5%"]]},
 `<p>約一成的癌是 persistent。<b>曲線良性，不能推翻可疑的形態。</b> [[10189459]]</p>`,
 {f:`<ul><li>早期相（early phase）是注射後 2 分鐘內，或曲線轉折之前；之後是延遲相。 [[19197974]]</li><li>薄而均勻的 rim、中間不顯影，多是發炎的囊腫、脂肪壞死或膿瘍；厚而不規則的 rim 才像癌。 [[29616496]]</li><li>Non-enhancing internal septations 支持 fibroadenoma，但 phyllodes tumor 也可以有。 [[19197974]]</li><li>目測曲線就夠用，ROI 反而容易受移動與體積平均影響。 [[29616496]]</li></ul>`},
 {v:`<p>v2025 取消了 focus 這個 finding，irregular margin 改用 non-circumscribed／indistinct，rim 改稱 thick rim，initial phase 改稱 early phase。讀舊報告與舊文獻時要會換算。 [[W_birads]]</p>`}]},
-{id:"nme",t:"Non-mass enhancement（NME）",b:[
+{id:"nme",t:"非腫塊強化（non-mass enhancement，NME）",b:[
 `<p>沒有占位效應，也不成腫塊。先看<b>分布（distribution）</b>，再看<b>內部型態（internal enhancement）</b>。DCIS、ILC 與良性增生、發炎都會這樣表現。 [[19197974]]</p>`,
 {lab:"nme"},
 `<h3>五篇研究的 PPV</h3>`,
-{th:["描述詞","PPV 範圍"],tr:[["Segmental","62.5–90.8%"],["Clustered ring","41.9–86.4%"],["Clumped","20–100%"],["Focal","17.5–69.4%"],["Linear","5.4–43.8%"],["Homogeneous","0–22.2%"]]},
+{th:["描述詞","PPV 範圍"],tr:[["節段（segmental）","62.5–90.8%"],["群聚小環（clustered ring）","41.9–86.4%"],["團塊（clumped）","20–100%"],["局部（focal）","17.5–69.4%"],["線狀（linear）","5.4–43.8%"],["均勻（homogeneous）","0–22.2%"]]},
 `<p>同一個描述詞，各研究差很多，因為收案條件不同。最穩定的是 segmental。 [[36801992]]</p>`,
 {f:`<p>NME 的曲線幫助有限：非侵襲癌常是 persistent，小範圍也難放 ROI。 [[36801992]] 一篇 129 個病灶的多變項分析中，只有 segmental 分布與擴散受限和惡性有關。 [[30673299]]</p>`},
 {v:`<p>Segmental 分布，或 clustered ring，直接安排切片。單純 linear、homogeneous 的 PPV 低，但仍要對照乳房攝影有沒有鈣化。 [[36801992 x]]</p>`}]},
@@ -133,15 +133,15 @@ Recommendation: If breast conservation is planned, sample the anterior end of th
 {h:"MRI-guided biopsy 當天",s:"已確認顯影劑有打進去，也放鬆了壓迫，病灶仍然不亮。怎麼做？",im:[{c:"當天的早期相減",kind:"sub",t:1.5,type:"none",bpe:"minimal",seed:40}],o:["依舊片位置盲目切片","取消，安排追蹤 MRI","取消，不必追蹤","改手術切除"],a:1,x:"多半是 BPE 的變動，但後續仍約 3.5% 是癌症，所以要追蹤。 [[36010334]]"}]}]}
 ],
 labs:{
-bpe:{t:"BPE 會不會蓋住病灶",d:"畫面裡有一顆會 washout 的小癌。拉動時間，看哪一期最清楚。",view:`<canvas></canvas><div class="cap">相減影像，電腦模擬。前方朝上。</div>`,ct:u=>u.sel("bpe","BPE",[["minimal","minimal"],["mild","mild"],["moderate","moderate"],["marked","marked"]],"marked")+u.rng("t","注射後時間",0,6,.25,1.5),fmt:{t:v=>v+" 分鐘"},refs:["31004391"],
+bpe:{t:"BPE 會不會蓋住病灶",d:"畫面裡有一顆會 washout 的小癌。拉動時間，看哪一期最清楚。",view:`<canvas></canvas><div class="cap">相減影像，電腦模擬。前方朝上。</div>`,ct:u=>u.sel("bpe","BPE",[["minimal","極少（minimal）"],["mild","輕度（mild）"],["moderate","中度（moderate）"],["marked","明顯（marked）"]],"marked")+u.rng("t","注射後時間",0,6,.25,1.5),fmt:{t:v=>v+" 分鐘"},refs:["31004391"],
  run(el,s){SIM.mr(el.querySelector("canvas"),{kind:"sub",...s,shape:"irregular",margin:"indistinct",curve:"washout",a:11,b:10,seed:17});return{out:(s.t<.5?"還沒有顯影。":s.t<=2?"<b class='big ok'>早期相：對比最好</b>癌已經亮，腺體還沒跟上。":s.t<=3.5?"腺體逐漸變亮，和病灶的差距縮小。":"<b class='big bad'>延遲相：病灶被蓋住</b>癌在 washout，腺體還在變亮。")+" [[31004391]]"}}},
 mass:{t:"腫塊模擬器",d:"改變徵象，同時看早期、延遲、T2 與曲線。",view:`<div class="im"><figure><canvas data-c="e"></canvas><figcaption>早期相減，1.5 分鐘</figcaption></figure><figure><canvas data-c="l"></canvas><figcaption>延遲相減，5.5 分鐘</figcaption></figure><figure><canvas data-c="t2"></canvas><figcaption>T2，fat-suppressed</figcaption></figure><figure><div data-c="g"></div><figcaption>實線病灶，虛線 BPE</figcaption></figure></div>`,
  pre:[["Fibroadenoma",{shape:"lobulated",margin:"circumscribed",internal:"septa",curve:"persistent",t2:"high",edema:false}],["侵襲癌",{shape:"irregular",margin:"spiculated",internal:"rim",curve:"washout",t2:"iso",edema:true}],["Mucinous carcinoma",{shape:"irregular",margin:"indistinct",internal:"rim",curve:"persistent",t2:"high",edema:false}]],
- ct:u=>u.sel("shape","形狀（Shape）",[["oval","oval"],["lobulated","lobulated"],["round","round"],["irregular","irregular"]],"oval")+u.sel("margin","邊緣（Margin）",[["circumscribed","circumscribed"],["indistinct","non-circumscribed／indistinct"],["spiculated","spiculated"]],"circumscribed")+u.sel("internal","內部（Internal enhancement）",[["homogeneous","homogeneous"],["septa","dark internal septations"],["centrifugal","centrifugal：中心先亮"],["heterogeneous","heterogeneous"],["rim","thick rim"]],"homogeneous")+u.sel("curve","延遲相（Delayed phase）",[["persistent","persistent"],["plateau","plateau"],["washout","washout"]],"persistent")+u.sel("t2","T2 訊號",[["high","hyperintense"],["iso","和腺體相近"],["low","低"]],"high")+u.chk("edema","周圍水腫",false),refs:["29616496","40536116"],
+ ct:u=>u.sel("shape","形狀（Shape）",[["oval","卵圓形（oval）"],["lobulated","分葉（lobulated）"],["round","圓形（round）"],["irregular","不規則（irregular）"]],"oval")+u.sel("margin","邊緣（Margin）",[["circumscribed","清楚（circumscribed）"],["indistinct","不清楚（non-circumscribed）"],["spiculated","毛刺（spiculated）"]],"circumscribed")+u.sel("internal","內部（Internal enhancement）",[["homogeneous","均勻（homogeneous）"],["septa","內部暗隔（dark internal septations）"],["centrifugal","中心先亮（centrifugal）"],["heterogeneous","不均勻（heterogeneous）"],["rim","厚環（thick rim）"]],"homogeneous")+u.sel("curve","延遲相（Delayed phase）",[["persistent","持續上升（persistent）"],["plateau","平台（plateau）"],["washout","流失（washout）"]],"persistent")+u.sel("t2","T2 訊號",[["high","高訊號（hyperintense）"],["iso","和腺體相近"],["low","低"]],"high")+u.chk("edema","周圍水腫",false),refs:["29616496","40536116"],
  run(el,s){const c=k=>el.querySelector(`[data-c=${k}]`),b={...s,seed:8,a:23,b:s.shape==="round"?23:18};SIM.mr(c("e"),{...b,kind:"sub",t:1.5});SIM.mr(c("l"),{...b,kind:"sub",t:5.5});SIM.mr(c("t2"),{...b,kind:"t2"});c("g").innerHTML=SIM.curveSVG(s.curve,"mild",1.5);
  const k=KS(s),bad=[];if(s.margin!=="circumscribed")bad.push(s.margin==="spiculated"?"spiculated margin":"non-circumscribed margin");if(["heterogeneous","rim"].includes(s.internal))bad.push(s.internal==="rim"?"thick rim":"heterogeneous");if(s.curve==="washout")bad.push("washout");if(s.edema)bad.push("edema");
  return{out:(k?`<b class="big ${k>=5?"bad":s.t2==="high"&&bad.length?"":"ok"}">Kaiser score ${k}：${k>=8?"相當於 BI-RADS 5，切片":k>=5?"相當於 BI-RADS 4，切片":"相當於 BI-RADS 2／3"}</b>`:`<b class="big bad">有毛刺或水腫，傾向惡性</b>這個組合的分數請查原文流程圖。`)+(bad.length?`可疑徵象：${bad.join("、")}。`:"沒有可疑徵象。")+(s.t2==="high"&&bad.length?" 不要因為 T2 亮就放心，也不要只看分數：停經後新出現的腫塊要想到 mucinous carcinoma，用切片證實。 [[29616496 40536116]]":" [[29616496]]")}}},
-nme:{t:"NME 的分布與內部型態",d:"乳頭在上方。注意三角形的尖端指向哪裡。",view:`<div class="im"><figure><canvas data-c="e"></canvas><figcaption>早期相減</figcaption></figure><figure><canvas data-c="l"></canvas><figcaption>延遲相減</figcaption></figure></div>`,ct:u=>u.sel("dist","分布（Distribution）",[["segmental","segmental"],["linear","linear"],["focal","focal"],["regional","regional"]],"segmental")+u.sel("internal","內部（Internal enhancement）",[["clumped","clumped"],["clustered","clustered ring"],["heterogeneous","heterogeneous"],["homogeneous","homogeneous"]],"clumped")+u.sel("bpe","BPE",[["minimal","minimal"],["mild","mild"],["moderate","moderate"]],"minimal"),refs:["36801992"],
+nme:{t:"NME 的分布與內部型態",d:"乳頭在上方。注意三角形的尖端指向哪裡。",view:`<div class="im"><figure><canvas data-c="e"></canvas><figcaption>早期相減</figcaption></figure><figure><canvas data-c="l"></canvas><figcaption>延遲相減</figcaption></figure></div>`,ct:u=>u.sel("dist","分布（Distribution）",[["segmental","節段（segmental）"],["linear","線狀（linear）"],["focal","局部（focal）"],["regional","區域（regional）"]],"segmental")+u.sel("internal","內部（Internal enhancement）",[["clumped","團塊（clumped）"],["clustered","群聚小環（clustered ring）"],["heterogeneous","不均勻（heterogeneous）"],["homogeneous","均勻（homogeneous）"]],"clumped")+u.sel("bpe","BPE",[["minimal","極少（minimal）"],["mild","輕度（mild）"],["moderate","中度（moderate）"]],"minimal"),refs:["36801992"],
  run(el,s){for(const[k,t]of[["e",1.7],["l",5]])SIM.mr(el.querySelector(`[data-c=${k}]`),{...s,type:"nme",kind:"sub",t,curve:"plateau",seed:14});
  const d={segmental:"三角形，尖端朝乳頭，代表一整個乳管系統。五篇研究的 PPV 都在六成以上。",linear:"細線狀。PPV 5.4–43.8%，多數是良性。",focal:"小於一個象限的四分之一。",regional:"範圍大，但不沿著乳管分布。PPV 18.2–50%，個案數少。"}[s.dist],i={clumped:"像鵝卵石，大小不一。",clustered:"小環聚在一起，環中間暗。",heterogeneous:"亮暗不均。",homogeneous:"均勻，偏良性。"}[s.internal];
  return{out:`<b class="big ${s.dist==="segmental"||s.internal==="clustered"?"bad":""}">${s.dist==="segmental"||s.internal==="clustered"?"建議切片":"對照乳房攝影與舊片再決定"}</b>${d}${i} [[36801992 19197974]]`}}},

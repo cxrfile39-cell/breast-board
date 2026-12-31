@@ -49,7 +49,7 @@ th{font-size:14px;color:var(--mut);font-weight:600}td:first-child{font-weight:60
 .ct input[type=range]{width:100%;accent-color:var(--acc);height:26px;margin:0}
 .ct .ck{display:flex;gap:8px;align-items:center;color:var(--ink);min-height:30px}.ck input{width:18px;height:18px;accent-color:var(--acc)}
 .ct output{color:var(--ink);font-variant-numeric:tabular-nums}
-.out{margin-top:12px;padding-top:10px;border-top:1px solid var(--line);font-size:15.5px;line-height:1.7}
+.out{min-height:5em;margin-top:12px;padding-top:10px;border-top:1px solid var(--line);font-size:15.5px;line-height:1.7}
 .out b.big{display:block;font-size:17.5px}.bad{color:var(--bad)}.ok{color:var(--ok)}
 .pre{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}.pre button{border:1px solid var(--line);background:var(--bg);border-radius:8px;padding:5px 10px;font-size:14.5px;cursor:pointer}
 .q{border:1px solid var(--line);background:var(--panel);border-radius:12px;padding:14px;margin:14px 0}

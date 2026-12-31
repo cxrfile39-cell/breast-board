@@ -642,7 +642,7 @@ function render(){
   {const si=document.getElementById("seim"); if(si) si.textContent=`Se ${D.groups.length} · Im ${D.panels.length}`;}
   document.getElementById("sub").textContent = `${D.groups.length} groups · ${D.panels.length} panels · 上次更新 ${D.updated||D.latest} · 下次更新 ${nextRun()}（台北時間）`;
   const part=state.part=curPart();
-  {const t=document.getElementById("tch"); t.hidden=part!=="rad"; t.innerHTML=TEACH;}
+  {const t=document.getElementById("tch"); t.hidden=part!=="rad"; t.innerHTML=TEACH; if(part==="rad"&&!window.__tp){ window.__tp=1; ["us.html","mri.html","teach.css","teach.js","sim.js","refs.js","us.js","mri.js"].forEach(f=>{const l=document.createElement("link"); l.rel="prefetch"; l.href="teach/"+f; document.head.append(l);}); }}
   document.getElementById("parts").innerHTML=[...D.groups.map(([k,l])=>[k,l.split(" ")[0],D.panels.filter(s=>s.grp===k).length]),["all","全部",D.panels.length]].map(([k,l,n])=>`<button class="${k==="all"?"":"g-"+k}${part===k?" on":""}" data-part="${k}" aria-pressed="${part===k}">${esc(l)}<small>${n} 個主題</small></button>`).join("");
   document.getElementById("chips").innerHTML = (part==="all"?`<div class="mt"><span>已開 ${state.sel.length+state.custom.length} 個面板</span><button class="ma" id="selNone">全部清除</button></div>`:"") + D.groups.filter(([k])=>part==="all"||k===part).map(([k,l])=>menuFor(k,l)).join("")
     + (state.custom.length?`<section class="mg"><div class="mh"><b>自訂主題</b></div><div class="pg">${state.custom.map(k=>`<button class="pk on" data-c="${esc(k)}" title="點一下移除"><i aria-hidden="true"></i><span>${esc(k)}</span></button>`).join("")}</div></section>`:"");

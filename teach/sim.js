@@ -2,6 +2,8 @@
 const SIM=(()=>{
 const rng=s=>()=>{s|=0;s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
 const gauss=r=>Math.sqrt(-2*Math.log(r()+1e-9))*Math.cos(6.2832*r());
+/* 常態亂數表：只算一次，每列從隨機位置取用，比逐點計算快很多 */
+let GT=null;const gtab=()=>{if(!GT){GT=new Float32Array(131072);const r=rng(4711);for(let i=0;i<131072;i++)GT[i]=gauss(r)}return GT};
 const cl=(v,a,b)=>v<a?a:v>b?b:v, ss=(a,b,x)=>{x=cl((x-a)/(b-a),0,1);return x*x*(3-2*x)};
 /* 平滑亂數場 */
 function field(seed,n=24){const r=rng(seed),g=[];for(let i=0;i<n*n;i++)g.push(r());return(x,y)=>{x=((x%n)+n)%n;y=((y%n)+n)%n;const i=x|0,j=y|0,fx=ss(0,1,x-i),fy=ss(0,1,y-j),i2=(i+1)%n,j2=(j+1)%n;return(g[j*n+i]*(1-fx)+g[j*n+i2]*fx)*(1-fy)+(g[j2*n+i]*(1-fx)+g[j2*n+i2]*fx)*fy}}
@@ -14,7 +16,7 @@ function shapeFn(o){const a=o.a,b=o.b,s=o.shape,m=o.margin;
   if(s==="lobulated")R=1+.08*Math.cos(3*t+.4);
   if(m==="angular")R*=1+.16*(2*Math.abs(((t/6.2832*7+9)%1)-.5)*2-1);
   if(m==="spiculated"){let k=((t/6.2832*13+19)%1)-.5;R*=1+.85*Math.exp(-k*k*90)*(0.7+.3*Math.sin(t*4+1))}
-  return Math.hypot(u,v)/R}}
+  return Math.sqrt(u*u+v*v)/R}}
 /* ---------- 超音波 ---------- */
 function us(cv,o){
  o=Object.assign({W:400,H:320,mm:40,dep:36,freq:12,focus:14,gain:0,dr:62,harm:true,comp:true,seed:7,scene:"mass",cx:20,cy:15,a:6.5,b:4.2,shape:"oval",margin:"circumscribed",echo:"hypo",post:"none"},o);
@@ -51,14 +53,14 @@ function us(cv,o){
    E[j*W+i]=Math.max(e,.0008)}}
  /* 斑點、解析度、衰減、壓縮 */
  const reps=o.comp?4:1,mag=new Float32Array(N),R=rng(o.seed*31+3),re=new Float32Array(N),tmp=new Float32Array(N),acc=new Float32Array(N);
- const ax=cl(16/o.freq,.8,4);
+ const ax=cl(16/o.freq,.8,4),G=gtab();
  for(let k=0;k<reps;k++){acc.fill(0);
-  for(let c=0;c<2;c++){for(let q=0;q<N;q++)re[q]=gauss(R)*E[q];
+  for(let c=0;c<2;c++){for(let j=0;j<H;j++){const of=R()*131071|0,p=j*W;for(let i=0;i<W;i++)re[p+i]=G[(of+i)&131071]*E[p+i]}
    for(let j=0;j<H;j++){const y=j*sy,w=cl(1.1*(12/o.freq)*(1+.17*Math.abs(y-o.focus)),.8,14),h=Math.max(1,Math.round(w));let s=0,p=j*W;for(let i=-h;i<W;i++){if(i+h<W)s+=re[p+i+h];if(i-h-1>=0)s-=re[p+i-h-1];if(i>=0)tmp[p+i]=s/Math.sqrt(2*h+1)}}
    const h=Math.max(1,Math.round(ax));for(let i=0;i<W;i++){let s=0;for(let j=-h;j<H;j++){if(j+h<H)s+=tmp[(j+h)*W+i];if(j-h-1>=0)s-=tmp[(j-h-1)*W+i];if(j>=0){const v=s/Math.sqrt(2*h+1);acc[j*W+i]+=v*v}}}}
   for(let q=0;q<N;q++)mag[q]+=Math.sqrt(acc[q])/reps}
  cv.width=W;cv.height=H;const g=cv.getContext("2d"),im=g.createImageData(W,H),noise=o.harm?.0016:.009;
- for(let j=0;j<H;j++){const y=j*sy,at=-.105*Math.max(0,o.freq-9)*Math.max(0,y-13)*.75;for(let i=0;i<W;i++){const q=j*W+i;let m=mag[q]*Math.pow(10,at/20);m=Math.hypot(m,noise*(1+y*.03));let v=(20*Math.log10(m+1e-5)+o.gain+3+o.dr*.63)/o.dr;v=cl(v,0,1);const p=q*4;im.data[p]=im.data[p+1]=im.data[p+2]=v*245;im.data[p+3]=255}}
+ for(let j=0;j<H;j++){const y=j*sy,at=-.105*Math.max(0,o.freq-9)*Math.max(0,y-13)*.75,att=Math.pow(10,at/20),ns=noise*(1+y*.03);for(let i=0;i<W;i++){const q=j*W+i;let m=mag[q]*att;m=Math.sqrt(m*m+ns*ns);let v=(20*Math.log10(m+1e-5)+o.gain+3+o.dr*.63)/o.dr;v=cl(v,0,1);const p=q*4;im.data[p]=im.data[p+1]=im.data[p+2]=v*245;im.data[p+3]=255}}
  g.putImageData(im,0,0);
  if(o.foc){g.fillStyle="#ffd34d";const y=o.focus/sy;g.beginPath();g.moveTo(W-3,y-6);g.lineTo(W-13,y);g.lineTo(W-3,y+6);g.fill()}
  if(o.lab){g.font="600 13px sans-serif";g.textAlign="right";for(const[t,y]of o.lab){g.fillStyle="rgba(0,0,0,.6)";const w=g.measureText(t).width;g.fillRect(W-w-14,y/sy-10,w+10,19);g.fillStyle="#ffe08a";g.fillText(t,W-9,y/sy+4)}}
