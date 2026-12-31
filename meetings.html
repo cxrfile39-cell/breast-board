@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>乳房國際會議</title>
+<meta name="description" content="乳房外科、乳房腫瘤、乳房放射國際會議的日期、地點與投稿截止日。">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="theme-color" content="#ffdfea">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<script>try{if(localStorage.getItem("bb_theme")==="dark")document.documentElement.classList.add("dk")}catch(e){}</script>
+<script data-goatcounter="https://cxrfile2.goatcounter.com/count" data-goatcounter-settings='{"allow_frame":true}' async src="//gc.zgo.at/count.js"></script>
+<style>
+:root{color-scheme:light;--bg:#fff9fb;--panel:#fff;--line:#f1dfe7;--ink:#2b2430;--mut:#665b69;--acc:#c0346b;--soft:#fdeaf1;--warn:#a15c00}
+html.dk{color-scheme:dark;--bg:#0f1316;--panel:#161b1f;--line:#2a3238;--ink:#e6e9eb;--mut:#9aa6ae;--acc:#e59ab5;--soft:#2c1c25;--warn:#e3b26b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans","Noto Sans TC",system-ui,sans-serif;-webkit-text-size-adjust:100%}
+a{color:var(--acc)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.top{background:linear-gradient(100deg,#ffdfea 0%,#efe3ff 55%,#dcefff 100%);color:#6b2145;padding:20px}
+.top h1{margin:0;font-size:22px;font-weight:600;line-height:1.35}
+.top p{margin:6px 0 0;color:#5f4a66;font-size:14.5px;max-width:62ch}
+html.dk .top{background:#331626;color:#fff}html.dk .top p{color:rgba(255,255,255,.82)}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:9px 20px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;max-width:1060px;margin:0 auto}
+.home{padding:7px 11px;border:1px solid var(--line);border-radius:8px;background:var(--panel);text-decoration:none;font-size:14.5px;font-weight:600;white-space:nowrap}
+.seg{display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--panel)}
+.seg button{font:inherit;font-size:14.5px;border:0;background:none;color:var(--mut);padding:7px 12px;cursor:pointer;white-space:nowrap}
+.seg button[aria-pressed=true]{background:var(--acc);color:var(--panel);font-weight:600}
+.seg button:focus-visible{outline-offset:-3px}
+main{max-width:1100px;margin:0 auto;padding:16px 20px 40px}
+h2{font-size:18px;font-weight:600;margin:28px 0 8px}
+table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+th{font-size:13.5px;font-weight:600;color:var(--mut);white-space:nowrap}
+.d{white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:600}
+.d small,.sub{display:block;font-weight:400;font-size:13.5px;color:var(--mut)}
+.nm{font-weight:600}
+.dl{font-size:14px;font-variant-numeric:tabular-nums}
+.dl div{white-space:nowrap}
+.dl .x{color:var(--mut)}.dl .s{color:var(--warn);font-weight:600}
+.msg{color:var(--mut)}
+.past{opacity:.75}
+@media (max-width:760px){
+.top{padding:16px}.bar{padding:8px 12px}main{padding:12px 12px 32px}
+.seg{flex:1}.seg button{flex:1;padding:7px 4px}
+table,tbody,tr,td{display:block}thead{display:none}
+table{border:0;background:none}
+tr{background:var(--panel);border:1px solid var(--line);border-radius:10px;margin:0 0 8px;padding:10px 14px}
+td{border:0;padding:2px 0}
+.d small{display:inline;margin-left:8px}
+.dl:empty{display:none}.dl div{white-space:normal}
+}
+</style>
+</head>
+<body>
+<div class="top"><h1>乳房國際會議</h1>
+<p>乳房外科、乳房腫瘤、乳房放射相關會議的日期、地點與截止日。每月自動查核一次，報名或投稿前請以官網為準。</p>
+<p id="chk"></p></div>
+<div class="bar"><div class="row"><a class="home" href="./">‹ Breast Board</a><div class="seg" id="seg" role="group" aria-label="篩選領域"></div></div></div>
+<main id="m"><p class="msg">讀取會議中…</p></main>
+<script>
+const $=s=>document.querySelector(s), E=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const F=[["all","全部"],["surg","外科"],["onc","腫瘤"],["rad","放射"],["asia","亞洲"]], GN={surg:"外科",onc:"腫瘤",rad:"放射"};
+const TODAY=new Date(Date.now()+8*36e5).toISOString().slice(0,10);   /* 台北日期 */
+const days=d=>Math.round((Date.parse(d)-Date.parse(TODAY))/864e5), md=d=>+d.slice(5,7)+"/"+ +d.slice(8);
+let D, f="all"; try{f=localStorage.getItem("bb_meet")||"all"}catch(e){} if(!F.some(x=>x[0]===f))f="all";
+function dl(l,d){ if(!d) return ""; const n=days(d);
+  return n<0?`<div class="x">${l} ${md(d)} 已截止</div>`:`<div class="${n<=30?"s":""}">${l} ${md(d)}${n<=30?`（${n?`剩 ${n} 天`:"今天"}）`:""}</div>`; }
+function when(x){ const n=days(x.s); return days(x.e)<0?"已結束":n<=0?"進行中":n+" 天後"; }
+const range=x=>`${x.s.slice(0,4)}/${md(x.s)}–${x.s.slice(0,7)===x.e.slice(0,7)?+x.e.slice(8):md(x.e)}`;
+const row=x=>`<tr><td class="d">${range(x)}<small>${when(x)}</small></td>
+<td><a class="nm" href="${E(x.u)}" target="_blank" rel="noopener">${E(x.n)}</a><span class="sub">${E(x.f)}</span>${x.note?`<span class="sub">${E(x.note)}</span>`:""}</td>
+<td>${E(x.c)}${x.v?`<span class="sub">${E(x.v)}</span>`:""}</td>
+<td class="dl">${days(x.e)<0?"":dl("投稿",x.ab)+dl("早鳥",x.early)}</td></tr>`;
+const tb=(a,c)=>`<table class="${c||""}"><thead><tr><th>日期</th><th>會議</th><th>地點</th><th>截止日</th></tr></thead><tbody>${a.map(row).join("")}</tbody></table>`;
+function draw(){
+  $("#seg").innerHTML=F.map(([k,l])=>`<button type="button" data-f="${k}" aria-pressed="${k===f}">${l}</button>`).join("");
+  const a=D.items.filter(x=>f==="all"||(f==="asia"?x.asia:x.g.includes(f))).sort((p,q)=>p.s<q.s?-1:p.s>q.s?1:0);
+  const up=a.filter(x=>days(x.e)>=0), core=up.filter(x=>x.core), oth=up.filter(x=>!x.core), old=a.filter(x=>days(x.e)<0).reverse();
+  $("#m").innerHTML=(core.length?`<h2 style="margin-top:4px">乳房專門會議</h2>${tb(core)}`:"")+(oth.length?`<h2>綜合會議（含乳房場次）</h2>${tb(oth)}`:"")+(old.length?`<h2>已結束</h2>${tb(old,"past")}`:"")||`<p class="msg">目前沒有符合的會議。</p>`;
+}
+$("#seg").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;f=b.dataset.f;try{localStorage.setItem("bb_meet",f)}catch(_){}draw();$(`#seg [data-f=${f}]`).focus()});
+fetch("meetings.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(j=>{D=j;$("#chk").textContent="最後查核："+j.checked+"，共 "+j.items.length+" 場。";draw()}).catch(()=>{$("#m").innerHTML='<p class="msg">會議資料讀取失敗，請重新整理。</p>'});
+</script>
+</body>
+</html>
