@@ -117,6 +117,8 @@ html.dk .big a{background:#b03468}html.dk .big a.nh{background:#0b7a5b}
 @media (max-width:480px){.big{gap:6px}.big a{font-size:14.5px;padding:6px 3px;gap:4px}}
 @media (min-width:1100px){.big{grid-template-columns:1fr 1fr}.big a:first-child{grid-column:1/-1}}
 .big a:hover{filter:brightness(1.1)}
+.tch{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}.tch[hidden]{display:none}main .tch,#grid>.tch{grid-column:1/-1;margin:4px 0 2px}
+.tch a{--c:#1b7fbd;display:block;padding:9px 12px;border:1px solid var(--c);border-radius:10px;background:var(--panel);color:var(--ink);text-decoration:none;line-height:1.4}html.dk .tch a{--c:#7cc4ea}.tch a:hover{background:color-mix(in srgb,var(--c) 10%,var(--panel))}.tch b{display:block;font-size:15px;color:var(--c)}.tch span{font-size:13px;color:var(--mut)}.tch a:focus-visible{outline:2px solid var(--c);outline-offset:2px}
 .big a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 .tbtn.on{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 14%,transparent)}
 .onlyhi{display:inline-flex;align-items:center;gap:3px;margin-left:6px;cursor:pointer}
@@ -300,6 +302,7 @@ html:not(.dk) .panel{box-shadow:0 2px 10px -6px rgba(150,60,110,.25)}
   <div class="credit">製作者：JHC · Claude Opus 5.6</div><div class="credit views" id="views" data-gc-today-text data-gc-today-box hidden></div></div><div class="dcm" aria-hidden="true"><div>R MLO · L MLO</div><div>28 kVp · W/Rh</div><div class="lutrow"><span class="lut"></span><span id="seim">Se 3 · Im 24</span></div><div class="scale"><span class="ticks"></span>5 cm</div></div></div>
   <nav class="big" aria-label="重點筆記、健保給付、國際會議"><a href="handbook/">📖 重點筆記</a><a class="nh" href="nhi.html">💊 健保給付</a><a class="mt2" href="meetings.html">📅 國際會議</a></nav>
   <nav class="parts" id="parts" aria-label="三大部分"></nav>
+  <nav class="tch" id="tch" aria-label="乳房放射教學" hidden></nav>
   <button id="chipToggle" type="button"></button>
   <div class="bar" id="chips"></div>
   <div class="ctrl">
@@ -562,6 +565,7 @@ function readHash(){
 }
 
 /* 科別選單：每部分一張卡片，兩欄勾選清單；選單用短名，完整名稱在提示與面板標題。同一部分有兩個以上 par 時加小標 */
+const TEACH=`<a href="teach/us.html"><b>超音波教學</b><span>調機到切片</span></a><a href="teach/mri.html"><b>MRI 教學</b><span>協定到處置</span></a>`;
 const SHORT={bcs:"保留手術",mast:"全切與微創",recon:"整形重建",axilla:"腋下手術",benign:"良性與高風險",risk:"遺傳與預防",periop:"圍術期與水腫",early:"早期總論",dcis:"原位癌 DCIS",hr:"HR+／HER2−",her2:"HER2 陽性",tnbc:"三陰性 TNBC",mbc:"轉移性",path:"病理標記",surv:"追蹤與支持",screen:"篩檢攝影",cem:"對比攝影 CEM",mri:"磁振造影 MRI",us:"超音波",nm:"核醫 PET",ai:"人工智慧 AI",intv:"切片與消融",rtbreast:"乳房放療",rtnodal:"胸壁與淋巴區"};
 const pickBtn = s => {const on=state.sel.includes(s.id); return `<button class="pk${on?' on':''}" data-id="${s.id}" aria-pressed="${on}" title="${esc(s.name)}"><i aria-hidden="true"></i><span>${esc(SHORT[s.id]||s.name)}</span></button>`;};
 /* 目前所在部分：按過大按鈕就記住；否則看已開面板是否都屬於同一部分 */
@@ -606,6 +610,7 @@ function linksHTML(s){
   const w = state.win ? `近 ${state.win} 天` : "不限期間";
   return `<div class="live">
     ${NHI[s.id]?`<a class="btn" href="nhi.html${NHI[s.id][0]?"#"+NHI[s.id][0]:""}"><b>健保給付規定 →</b><span>${NHI[s.id][1]} · 條文與近一年異動</span></a>`:""}
+    ${s.id==="us"||s.id==="mri"?`<a class="btn" href="teach/${s.id}.html"><b>${s.id==="us"?"乳房超音波教學":"乳房 MRI 教學"} →</b><span>resident、fellow、年輕 VS</span></a>`:""}
     <a class="btn" href="${latest}" target="_blank" rel="noopener"><b>PubMed：最新期刊文章 →</b><span>${w} · 專科期刊 + 乳房與腫瘤綜合期刊</span></a>
     <a class="btn" href="${guide}" target="_blank" rel="noopener"><b>PubMed：新指引 / 共識 / RADS →</b><span>${w} · 不限期刊</span></a>
     <a class="btn" href="${rev}" target="_blank" rel="noopener"><b>PubMed：最新 review →</b><span>${w}</span></a>
@@ -637,6 +642,7 @@ function render(){
   {const si=document.getElementById("seim"); if(si) si.textContent=`Se ${D.groups.length} · Im ${D.panels.length}`;}
   document.getElementById("sub").textContent = `${D.groups.length} groups · ${D.panels.length} panels · 上次更新 ${D.updated||D.latest} · 下次更新 ${nextRun()}（台北時間）`;
   const part=state.part=curPart();
+  {const t=document.getElementById("tch"); t.hidden=part!=="rad"; t.innerHTML=TEACH;}
   document.getElementById("parts").innerHTML=[...D.groups.map(([k,l])=>[k,l.split(" ")[0],D.panels.filter(s=>s.grp===k).length]),["all","全部",D.panels.length]].map(([k,l,n])=>`<button class="${k==="all"?"":"g-"+k}${part===k?" on":""}" data-part="${k}" aria-pressed="${part===k}">${esc(l)}<small>${n} 個主題</small></button>`).join("");
   document.getElementById("chips").innerHTML = (part==="all"?`<div class="mt"><span>已開 ${state.sel.length+state.custom.length} 個面板</span><button class="ma" id="selNone">全部清除</button></div>`:"") + D.groups.filter(([k])=>part==="all"||k===part).map(([k,l])=>menuFor(k,l)).join("")
     + (state.custom.length?`<section class="mg"><div class="mh"><b>自訂主題</b></div><div class="pg">${state.custom.map(k=>`<button class="pk on" data-c="${esc(k)}" title="點一下移除"><i aria-hidden="true"></i><span>${esc(k)}</span></button>`).join("")}</div></section>`:"");
@@ -650,7 +656,7 @@ function render(){
   document.getElementById("cols").innerHTML = [1,2,3,4].map(c=>`<button class="${state.cols===c?'on':''}" data-c="${c}">${c}</button>`).join("");
   const g=document.getElementById("grid"); g.style.setProperty("--cols",state.cols);
   const out=state.fav?[favHTML()]:[]; let last=null;
-  D.panels.filter(s=>state.sel.includes(s.id)).forEach(s=>{ if(s.grp!==last){ out.push(`<div class="gsec g-${s.grp}">${esc((D.groups.find(x=>x[0]===s.grp)||[,""])[1])}</div>`); last=s.grp; } out.push(panelHTML(s,false)); });
+  D.panels.filter(s=>state.sel.includes(s.id)).forEach(s=>{ if(s.grp!==last){ out.push(`<div class="gsec g-${s.grp}">${esc((D.groups.find(x=>x[0]===s.grp)||[,""])[1])}</div>`); if(s.grp==="rad"&&part!=="rad") out.push(`<nav class="tch" aria-label="乳房放射教學">${TEACH}</nav>`); last=s.grp; } out.push(panelHTML(s,false)); });
   if(state.custom.length) out.push(`<div class="gsec">Custom</div>`);
   state.custom.forEach(k=>out.push(panelHTML({id:"c_"+keyOf(k),kw:k,name:"★ "+k,q:`(${k})`,j:[],g:[]},true)));
   g.innerHTML = out.join("") || `<div class="empty">選擇上方科別以開啟面板。</div>`;
