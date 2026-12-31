@@ -1,6 +1,6 @@
 {
  "checked": "2027-01-01",
- "note": "由 Claude 每月查核一次。s/e 為開始與結束日；g 為 surg 外科、onc 腫瘤、rad 放射；ab、early 為投稿與早鳥截止日，查不到就不寫；u 為官網；src 為 official（主辦單位網頁）或 other（其他來源，note 說明）。",
+ "note": "s/e 為開始與結束日；g 為 surg 外科、onc 腫瘤、rad 放射；ab、early 為投稿與早鳥截止日，查不到就不寫；u 為官網；src 為 official（主辦單位網頁）或 other（其他來源，note 說明）。",
  "items": [
   {"id":"ecr","n":"ECR 2027","f":"European Congress of Radiology","s":"2027-03-03","e":"2027-03-07","c":"奧地利 維也納","v":"Austria Center Vienna","g":["rad"],"u":"https://myesr.org/congress/about-ecr/","src":"official","note":"Late-breaking abstract 投稿至 2027-01-11"},
   {"id":"mbcc","n":"MBCC 2027","f":"Miami Breast Cancer Conference","s":"2027-03-04","e":"2027-03-07","c":"美國 邁阿密海灘","v":"Fontainebleau Miami Beach","g":["surg","onc","rad"],"core":1,"u":"https://www.gotoper.com/courses/miami-breast-cancer-conference","src":"official"},
