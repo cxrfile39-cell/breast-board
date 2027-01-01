@@ -34,7 +34,7 @@ main{max-width:1100px;margin:0 auto;padding:16px 20px 40px}
 h2{font-size:18px;font-weight:600;margin:28px 0 8px}
 table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);font-size:15px}
 th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
-th{font-size:13.5px;font-weight:600;color:var(--mut);white-space:nowrap}
+th{font-size:14.5px;font-weight:700;color:var(--ink);background:color-mix(in srgb,var(--acc,#c0346b) 12%,transparent);border-bottom:2px solid var(--acc,#c0346b)!important;white-space:nowrap}
 .d{white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:600}
 .d small,.sub{display:block;font-weight:400;font-size:13.5px;color:var(--mut)}
 .nm{font-weight:600}
@@ -53,6 +53,7 @@ td{border:0;padding:2px 0}
 .d small{display:inline;margin-left:8px}
 .dl:empty{display:none}.dl div{white-space:normal}
 }
+@media (max-width:760px){td[data-h="地點"]::before,td[data-h="截止日"]:not(:empty)::before{content:attr(data-h);display:block;margin-top:4px;font-size:13.5px;font-weight:700;color:var(--acc)}}
 </style>
 </head>
 <body>
@@ -71,10 +72,10 @@ function dl(l,d){ if(!d) return ""; const n=days(d);
   return n<0?`<div class="x">${l} ${md(d)} 已截止</div>`:`<div class="${n<=30?"s":""}">${l} ${md(d)}${n<=30?`（${n?`剩 ${n} 天`:"今天"}）`:""}</div>`; }
 function when(x){ const n=days(x.s); return days(x.e)<0?"已結束":n<=0?"進行中":n+" 天後"; }
 const range=x=>`${x.s.slice(0,4)}/${md(x.s)}–${x.s.slice(0,7)===x.e.slice(0,7)?+x.e.slice(8):md(x.e)}`;
-const row=x=>`<tr><td class="d">${range(x)}<small>${when(x)}</small></td>
-<td><a class="nm" href="${E(x.u)}" target="_blank" rel="noopener">${E(x.n)}</a><span class="sub">${E(x.f)}</span>${x.note?`<span class="sub">${E(x.note)}</span>`:""}</td>
-<td>${E(x.c)}${x.v?`<span class="sub">${E(x.v)}</span>`:""}</td>
-<td class="dl">${days(x.e)<0?"":dl("投稿",x.ab)+dl("早鳥",x.early)}</td></tr>`;
+const row=x=>`<tr><td data-h="日期" class="d">${range(x)}<small>${when(x)}</small></td>
+<td data-h="會議"><a class="nm" href="${E(x.u)}" target="_blank" rel="noopener">${E(x.n)}</a><span class="sub">${E(x.f)}</span>${x.note?`<span class="sub">${E(x.note)}</span>`:""}</td>
+<td data-h="地點">${E(x.c)}${x.v?`<span class="sub">${E(x.v)}</span>`:""}</td>
+<td data-h="截止日" class="dl">${days(x.e)<0?"":dl("投稿",x.ab)+dl("早鳥",x.early)}</td></tr>`;
 const tb=(a,c)=>`<table class="${c||""}"><thead><tr><th>日期</th><th>會議</th><th>地點</th><th>截止日</th></tr></thead><tbody>${a.map(row).join("")}</tbody></table>`;
 function draw(){
   $("#seg").innerHTML=F.map(([k,l])=>`<button type="button" data-f="${k}" aria-pressed="${k===f}">${l}</button>`).join("");
