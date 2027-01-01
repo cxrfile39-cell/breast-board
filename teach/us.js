@@ -53,10 +53,10 @@ const PAGE={mod:"us",ch:[
 {g:"判讀",id:"lex",t:"腫塊描述詞（BI-RADS）",b:[
 `<p>腫塊（mass）要在兩個切面都看得到。依序描述形狀（shape）、方向（orientation）、邊緣（margin）、回音（echo pattern）與後方特徵（posterior features）。回音一律和皮下脂肪比。 [[38238012]]</p>`,
 {lab:"mass"},
-{th:["項目","偏良性","可疑"],tr:[["形狀（Shape）","卵圓形（oval）","不規則（irregular）"],["方向（Orientation）","平行（parallel）：長軸和皮膚平行","不平行（nonparallel）：高大於寬"],["邊緣（Margin）","清楚（circumscribed）：整圈都清楚","模糊（indistinct）、有稜角（angular）、毛刺（spiculated）"],["後方特徵（Posterior features）","無變化或增強（enhancement）","陰影（shadowing）"]]},
+{c:"15788607 20868895",th:["項目","偏良性","可疑"],tr:[["形狀（Shape）","卵圓形（oval）","不規則（irregular）"],["方向（Orientation）","平行（parallel）：長軸和皮膚平行","不平行（nonparallel）：高大於寬"],["邊緣（Margin）","清楚（circumscribed）：整圈都清楚","模糊（indistinct）、有稜角（angular）、毛刺（spiculated）"],["後方特徵（Posterior features）","無變化或增強（enhancement）","陰影（shadowing）"]]},
 `<p class="sm">上表依 2005 年研究中良性與惡性腫塊的差異整理；angular margin 另依囊性與實質腫塊的綜述。 [[15788607 20868895]]</p>
 <h3>規則：看最差的那一項</h3><p>只要有一項可疑，就不能放進 BI-RADS 3。 [[29399419]] 1995 年 Stavros 的經典研究要求實質結節「完全沒有惡性特徵」才算良性，陰性預測值達 99.5%。 [[7784555]]</p>`,
-{f:`<h3>BI-RADS v2025 改了什麼</h3><ul><li>新增 non-mass lesion。</li><li>Complex cystic and solid 改稱 mixed solid and cystic。</li><li>Posterior features 不再有 combined pattern，只要有陰影就算 shadowing。</li><li>新增 echogenic pseudocapsule 與 echogenic rind。</li><li>淋巴結成為獨立的 finding。</li></ul><p>[[W_birads]]</p>`},
+{f:`<h3>BI-RADS v2025 改了什麼</h3><ul><li>新增 non-mass lesion。 [[W_birads]]</li><li>Complex cystic and solid 改稱 mixed solid and cystic。 [[W_birads]]</li><li>Posterior features 不再有 combined pattern，只要有陰影就算 shadowing。 [[W_birads]]</li><li>新增 echogenic pseudocapsule 與 echogenic rind。 [[W_birads]]</li><li>淋巴結成為獨立的 finding。 [[W_birads]]</li></ul>`},
 {v:`<p>Triple-negative 乳癌約三分之二是 parallel，約三分之一有 posterior enhancement，看起來像良性。年輕病人、快速變大或新出現的「fibroadenoma」，要特別檢查邊緣有沒有 angular 或 microlobulated 的地方。 [[32033821]]</p>`}]},
 {id:"cyst",t:"囊性病灶：四種要分清楚",b:[
 {th:["類型","影像","處置"],tr:[
@@ -74,7 +74,7 @@ const PAGE={mod:"us",ch:[
 `<p>和正常組織明顯不同，但沒有腫塊的邊緣，也說不出形狀，常常只在一個切面比較明顯。注意這裡的「低回音」是和周圍腺體比，不是和脂肪比。 [[38238012]]</p>`,
 {lab:"nm"},
 `<p>日本乳腺甲狀腺超音波學會（Japan Association of Breast and Thyroid Sonology，JABTS）把 non-mass abnormality 分成五型： [[38238012]]</p>
-<ol><li>乳管異常（abnormalities of the ducts）</li><li>腺體內低回音區（hypoechoic area）</li><li>結構扭曲（architectural distortion）</li><li>多發小囊（multiple small cysts）</li><li>沒有低回音區的高回音點（echogenic foci）</li></ol>
+<ol><li>乳管異常（abnormalities of the ducts） [[38238012]]</li><li>腺體內低回音區（hypoechoic area） [[38238012]]</li><li>結構扭曲（architectural distortion） [[38238012]]</li><li>多發小囊（multiple small cysts） [[38238012]]</li><li>沒有低回音區的高回音點（echogenic foci） [[38238012]]</li></ol>
 <p><b>分布最重要。</b>雙側、多處、相似，偏良性；focal 或 segmental，要懷疑惡性。再看有沒有鈣化與血流增加。 [[38238012]]</p>`,
 {f:`<p>多中心的 705 個乳管原位癌（ductal carcinoma in situ，DCIS），有 61% 是 non-mass 表現。 [[38238012]]</p><p>乳管內的實質：和管壁夾角陡、回音高而均勻，偏 papilloma；夾角平緩、多發或連續、管徑不規則、有鈣化，偏惡性。 [[38238012]]</p>`},
 {v:`<p>Architectural distortion 先問手術、外傷與切片史。沒有這些原因就要切片，鑑別包括 radial scar、sclerosing adenosis、DCIS 與侵襲癌。 [[38238012]]</p><p>Non-mass lesion 用 14-gauge 粗針切片，和手術病理的一致性比腫塊差，可以考慮真空輔助切片（vacuum-assisted biopsy）。 [[29169231]]</p>`}]},
@@ -83,7 +83,7 @@ const PAGE={mod:"us",ch:[
 <ul><li>Doppler 可以分辨稠的囊腫與實質；囊內腫塊的血管蒂（vascular stalk），良性與惡性乳突病灶（papillary lesion）都可能有。 [[20868895]]</li>
 <li>沒有血流不能排除癌症：傳統 Doppler 對直徑小於 0.1 mm 的微血管不敏感。 [[33569931]]</li>
 <li>探頭輕放。做彈性超音波時，探頭垂直皮膚、多用凝膠，框內不要包含皮膚與胸壁。 [[24936489]]</li></ul>`,
-{th:["結果","Strain：5 分法","Shear-wave：最大彈性"],tr:[["偏軟（陰性）","1 分","深藍、淺藍"],["中間","2–3 分","綠到橘"],["偏硬（陽性）","4–5 分","紅"]]},
+{c:"24936489",th:["結果","Strain：5 分法","Shear-wave：最大彈性"],tr:[["偏軟（陰性）","1 分","深藍、淺藍"],["中間","2–3 分","綠到橘"],["偏硬（陽性）","4–5 分","紅"]]},
 `<p class="sm">依韓國乳房彈性超音波研究群的建議。中間值時，以 B-mode 為準。 [[24936489]]</p>`,
 {f:`<ul><li>4A 且很軟，可以考慮降為 3。保守的標準是 strain 1 分，加上 shear-wave 深藍或 ≤30 kPa。 [[24936489]]</li><li>Shear-wave 沒有顏色有兩種可能：囊腫，或非常硬的腫塊。不要直接當成囊腫。 [[24936489]]</li><li>壓太緊會讓結果不準。 [[24936489]]</li></ul>`},
 {v:`<p>有明確可疑徵象（例如 spiculated margin）時，不要因為彈性偏軟就降級。[[x]] DCIS 可以和周圍組織一樣軟。 [[38238012]]</p>`}]},
@@ -107,7 +107,7 @@ const PAGE={mod:"us",ch:[
 {v:`<p>T1–T2 乳癌要做腋下超音波，最可疑的那顆做細針抽吸（fine-needle aspiration，FNA）或粗針切片。術前化療前若證實轉移，且可疑淋巴結少於三顆，先放標記夾，手術時取出。 [[42301480]]</p>
 <p>COVID-19 疫苗接種 12 週內、同側淋巴結變大，沒有乳癌病史也沒有可疑乳房病灶：BI-RADS 2，不需進一步檢查。 [[37466753]]</p>`}]},
 {id:"cat",t:"分類與下一步",b:[
-{th:["BI-RADS","惡性機率","下一步"],tr:[["2","0%","回到例行檢查 [[x]]"],["3",">0% 到 ≤2%","短期追蹤，通常從 6 個月開始 [[36801992]]"],["4A",">2% 到 ≤10%","切片；良性結果通常算 concordant"],["4B",">10% 到 ≤50%","切片；要仔細對照影像與病理"],["4C",">50% 到 <95%","切片；良性結果多半算 discordant"],["5","≥95%","切片；良性結果一律算 discordant"]]},
+{c:"29169231",th:["BI-RADS","惡性機率","下一步"],tr:[["2","0%","回到例行檢查 [[x]]"],["3",">0% 到 ≤2%","短期追蹤，通常從 6 個月開始 [[29169231 29399419]]"],["4A",">2% 到 ≤10%","切片；良性結果通常算 concordant"],["4B",">10% 到 ≤50%","切片；要仔細對照影像與病理"],["4C",">50% 到 <95%","切片；良性結果多半算 discordant"],["5","≥95%","切片；良性結果一律算 discordant"]]},
 `<p class="sm">惡性機率與切片後的判斷。 [[29169231]]</p>
 <p><b>BI-RADS 3 的條件很窄。</b>適用於 circumscribed、oval、parallel 的實質腫塊，單一 complicated cyst，以及部分 clustered microcysts。 [[29169231]] 要做完診斷性檢查才能給，不能直接由篩檢給 3。 [[29399419]]</p>`,
 {v:`<p>可以不追蹤而直接切片的情況：病人很焦慮或無法回診、即將懷孕或接受治療、已知同側有癌症。這是臨床判斷，要在報告寫明理由。[[x]]</p><p>已證實的癌症旁邊 2 cm 內，另有可疑病灶，總範圍增加不超過 2 cm，而且不改變處置，v2025 允許一起放在 category 6。 [[W_birads]]</p>`}]},
@@ -117,8 +117,7 @@ const PAGE={mod:"us",ch:[
 {v:`<p><b>找不到不等於良性。</b>可疑病灶找不到對應，就要做 MRI-guided biopsy。 [[25119022 42301480]]</p><p>另一篇研究中，大於 10 mm 的惡性腫塊有 88.5% 找得到；惡性 non-mass 只有 22%，乳房攝影回看反而有 38%。 [[39510956]]</p>`}]},
 {id:"bx",t:"超音波導引切片與結果對照",b:[
 `<ol><li>選最好走的路徑，針要和胸壁平行，避免氣胸。[[x]]</li><li>瞄準最可疑的部分，不是最好打的部分。 [[29169231]]</li><li>擊發後存一張看得到整支針穿過病灶的影像；小病灶再加一張垂直切面。 [[29169231]]</li><li>14-gauge 粗針至少取 4–5 條。樣本完整、長於 1 cm、放進生理食鹽水會沉，代表取樣較好。 [[29169231]]</li><li>有鈣化就要做檢體攝影（specimen radiograph）。 [[29169231]]</li><li>病灶可能被取光、會被血腫蓋住時，放標記夾，之後做兩方向乳房攝影確認位置。 [[42301480]]</li></ol>`,
-{th:["病理與影像","怎麼做"],tr:[["惡性，影像也可疑","儘快轉介治療"],["惡性，影像像良性","處置相同；回頭檢查影像，並請病理科確認"],["良性，影像也像良性","追蹤；間隔依各院規定"],["良性，影像可疑（discordant）","先和病理科討論，再做真空輔助切片或手術切片"],["高風險病灶（high-risk）","多專科討論"]]},
-`<p class="sm">[[29169231]]</p>`,
+{c:"29169231",th:["病理與影像","怎麼做"],tr:[["惡性，影像也可疑","儘快轉介治療"],["惡性，影像像良性","處置相同；回頭檢查影像，並請病理科確認"],["良性，影像也像良性","追蹤；間隔依各院規定"],["良性，影像可疑（discordant）","先和病理科討論，再做真空輔助切片或手術切片"],["高風險病灶（high-risk）","多專科討論"]]},
 {v:`<p>Discordant 的病灶重新取樣後，約 4–30.9% 是癌症。最後的責任在做切片的放射科醫師：收到病理報告時，自己看一次影像，把「concordant」或「discordant」寫進附加報告。 [[29169231]]</p>
 <p>實質腫塊的病理只寫 fibrocystic change，或說不出具體診斷，要考慮沒有打到。 [[29169231]]</p>
 <p>真空輔助切片低估 ADH 與 DCIS 的機會比粗針低，相對風險分別是 0.63 與 0.47。 [[41553473]]</p>`}]},

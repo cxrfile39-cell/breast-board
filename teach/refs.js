@@ -69,6 +69,11 @@ const REFS={
 "s": "Spick et al. Eur Radiol 2016;26:3908-3916",
 "lv": "摘要"
 },
+"27403012": {
+"t": "Predictive performance of BI-RADS magnetic resonance imaging descriptors in the context of suspicious (category 4) findings",
+"s": "de Almeida et al. Radiol Bras 2016;49:137-43",
+"lv": "摘要"
+},
 "27955878": {
 "t": "Prevalence and Predictive Value of BI-RADS 3, 4, and 5 Lesions Detected on Breast MRI: Correlation with Study Indication",
 "s": "Chikarmane et al. Acad Radiol 2017;24:435-441",
@@ -78,6 +83,11 @@ const REFS={
 "t": "Evaluating imaging-pathology concordance and discordance after ultrasound-guided breast biopsy",
 "s": "Park et al. Ultrasonography 2018;37:107-120",
 "lv": "全文"
+},
+"29285740": {
+"t": "Grading system to categorize breast MRI using BI-RADS 5th edition: a statistical study of non-mass enhancement descriptors in terms of probability of malignancy",
+"s": "Asada et al. Jpn J Radiol 2018;36:200-208",
+"lv": "摘要"
 },
 "29307929": {
 "t": "Breast imaging in patients with nipple discharge",
@@ -108,6 +118,11 @@ const REFS={
 "t": "Background parenchymal enhancement on breast MRI: A comprehensive review",
 "s": "Liao et al. J Magn Reson Imaging 2020;51:43-61",
 "lv": "全文"
+},
+"31392476": {
+"t": "Interobserver variability and likelihood of malignancy for fifth edition BI-RADS MRI descriptors in non-mass breast lesions",
+"s": "Lunkiewicz et al. Eur Radiol 2020;30:77-86",
+"lv": "摘要"
 },
 "31786616": {
 "t": "Diffusion-weighted imaging of the breast-a consensus and mission statement from the EUSOBI International Breast Diffusion-Weighted Imaging working group",
@@ -142,6 +157,11 @@ const REFS={
 "35119965": {
 "t": "MRI-guided Breast Biopsy Case-based Review: Essential Techniques and Approaches to Challenging Cases",
 "s": "Adrada et al. Radiographics 2022;42:E46-E47",
+"lv": "摘要"
+},
+"35433999": {
+"t": "Non-mass enhancement breast lesions: MRI findings and associations with malignancy",
+"s": "Liu et al. Ann Transl Med 2022;10:357",
 "lv": "摘要"
 },
 "35669440": {

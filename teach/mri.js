@@ -5,8 +5,7 @@ const CN={persistent:"persistent（type I）",plateau:"plateau（type II）",was
 const PAGE={mod:"mr",ch:[
 {g:"檢查前",id:"ind",t:"什麼時候做乳房 MRI",b:[
 `<p>核心問題只有兩個：高風險族群的篩檢，以及傳統影像無法回答「有沒有癌、範圍多大」的時候。 [[29616496]]</p>`,
-{th:["術前可考慮做的情況","歐洲術前影像共識同意度"],tr:[["懷疑多灶（multifocal）或多中心（multicentric）","100%"],["立體定位切片證實 high-grade DCIS","100%"],["侵襲性小葉癌（invasive lobular carcinoma，ILC）","90%"],["HER2-positive 或 triple-negative","90%"],["傳統影像不一致，或廣泛乳管內成分","90%"],["術前化療：開始前與結束時","90%"]]},
-`<p class="sm">[[42301480]]</p>`,
+{c:"42301480",th:["術前可考慮做的情況","歐洲術前影像共識同意度"],tr:[["懷疑多灶（multifocal）或多中心（multicentric）","100%"],["立體定位切片證實 high-grade DCIS","100%"],["侵襲性小葉癌（invasive lobular carcinoma，ILC）","90%"],["HER2-positive 或 triple-negative","90%"],["傳統影像不一致，或廣泛乳管內成分","90%"],["術前化療：開始前與結束時","90%"]]},
 {v:`<p>術前 MRI 有代價。沒有篩選就全部做，存活率與局部控制沒有一致的好處，手術範圍卻容易變大。 [[42192921]]</p><p>多出來的病灶要先切片證實，才能改手術計畫。沒有 MRI-guided biopsy 管道的醫院，不應提供術前 MRI。 [[42301480]]</p>`}]},
 {id:"prep",t:"排程與準備",b:[
 `<ul><li>停經前的篩檢，安排在月經週期第 5–12 天。 [[18389253]] 背景實質強化（background parenchymal enhancement，BPE）通常在第二週最低。 [[31004391]]</li>
@@ -37,7 +36,7 @@ const PAGE={mod:"mr",ch:[
 ["包裹（wraparound）","手臂或身體疊進來","檢查相位方向與 FOV [[18180224 x]]"]]},
 {v:`<p>移動假影會降低敏感度。品質不夠時，在報告寫明限制，或建議重做，不要勉強給 BI-RADS 1。 [[29667880 x]]</p>`}]},
 {g:"判讀",id:"flow",t:"判讀順序",b:[
-`<ol><li><b>臨床</b>：適應症、舊片、切片史、荷爾蒙。</li><li><b>品質</b>：有沒有顯影、移動、fat suppression。</li><li><b>整體</b>：看 MIP，比較兩側；記錄纖維腺體組織（fibroglandular tissue，FGT）與 BPE。</li><li><b>找病灶</b>：看第一與第二期相減影像。</li><li><b>描述</b>：mass 或 non-mass enhancement（NME），形態先，曲線後。</li><li><b>T2 與 DWI</b>：對照同一位置。</li><li><b>乳房以外</b>：腋下、內乳淋巴結、胸壁、皮膚乳頭、肝臟、骨頭。</li><li><b>結論</b>：每側一個 BI-RADS 與具體建議。</li></ol><p>[[x]]</p>
+`<ol><li><b>臨床</b>：適應症、舊片、切片史、荷爾蒙。[[x]]</li><li><b>品質</b>：有沒有顯影、移動、fat suppression。[[x]]</li><li><b>整體</b>：看 MIP，比較兩側；記錄纖維腺體組織（fibroglandular tissue，FGT）與 BPE。[[x]]</li><li><b>找病灶</b>：看第一與第二期相減影像。[[x]]</li><li><b>描述</b>：mass 或 non-mass enhancement（NME），形態先，曲線後。[[x]]</li><li><b>T2 與 DWI</b>：對照同一位置。[[x]]</li><li><b>乳房以外</b>：腋下、內乳淋巴結、胸壁、皮膚乳頭、肝臟、骨頭。[[x]]</li><li><b>結論</b>：每側一個 BI-RADS 與具體建議。[[x]]</li></ol>
 <p>超過 99% 有診斷意義的病灶會異常顯影，所以從早期相減影像開始找。最容易漏的位置是貼近胸壁處、腋尾部的腺體，以及腋下。 [[29616496]]</p>`,
 {f:`<p>固定的掛片方式（hanging protocol）很有用：ADC、DWI、T2、顯影前 T1、早期與延遲相，全部連動捲動，視窗設定固定。 [[29616496]]</p>`}]},
 {id:"bpe",t:"背景實質強化（BPE）",b:[
@@ -49,18 +48,18 @@ const PAGE={mod:"mr",ch:[
 {id:"mass",t:"腫塊（mass）：形態與動態曲線",b:[
 `<p>先看形態，再看曲線。取最可疑的那一項：有一根毛刺就算 spiculated，有一小區 washout 就算 washout。 [[29616496]]</p>`,
 {lab:"mass"},
-{th:["項目","偏良性","可疑"],tr:[["邊緣（Margin）","清楚（circumscribed）","不規則或模糊（irregular／indistinct）、毛刺（spiculated）"],["內部（Internal enhancement）","均勻（homogeneous）、內部暗隔（dark internal septations）、由中心往外（centrifugal）","不均勻（heterogeneous）、厚環（thick rim）、由外往內（centripetal）"],["延遲相（Delayed phase）","持續上升（persistent）","流失（washout）；平台（plateau）介於中間"],["周圍 T2","沒有水腫","病灶周圍水腫（peritumoral edema）"]]},
-`<p class="sm">[[29616496 19197974]]</p>
-<h3>曲線的實際分布</h3>`,
-{th:["曲線","癌症 101 個","良性 165 個"],tr:[["第一型（persistent）","8.9%","83.0%"],["第二型（plateau）","33.6%","11.5%"],["第三型（washout）","57.4%","5.5%"]]},
+{c:"29616496 19197974",th:["項目","偏良性","可疑"],tr:[["邊緣（Margin）","清楚（circumscribed）","不規則或模糊（irregular／indistinct）、毛刺（spiculated）"],["內部（Internal enhancement）","均勻（homogeneous）、內部暗隔（dark internal septations）、由中心往外（centrifugal）","不均勻（heterogeneous）、厚環（thick rim）、由外往內（centripetal）"],["延遲相（Delayed phase）","持續上升（persistent）","流失（washout）；平台（plateau）介於中間"],["周圍 T2","沒有水腫","病灶周圍水腫（peritumoral edema）"]]},
+`<h3>曲線的實際分布 [[10189459]]</h3>`,
+{c:"10189459",th:["曲線","癌症 101 個","良性 165 個"],tr:[["第一型（persistent）","8.9%","83.0%"],["第二型（plateau）","33.6%","11.5%"],["第三型（washout）","57.4%","5.5%"]]},
 `<p>約一成的癌是 persistent。<b>曲線良性，不能推翻可疑的形態。</b> [[10189459]]</p>`,
 {f:`<ul><li>早期相（early phase）是注射後 2 分鐘內，或曲線轉折之前；之後是延遲相。 [[19197974]]</li><li>薄而均勻的 rim、中間不顯影，多是發炎的囊腫、脂肪壞死或膿瘍；厚而不規則的 rim 才像癌。 [[29616496]]</li><li>Non-enhancing internal septations 支持 fibroadenoma，但 phyllodes tumor 也可以有。 [[19197974]]</li><li>目測曲線就夠用，ROI 反而容易受移動與體積平均影響。 [[29616496]]</li></ul>`},
 {v:`<p>v2025 取消了 focus 這個 finding，irregular margin 改用 non-circumscribed／indistinct，rim 改稱 thick rim，initial phase 改稱 early phase。讀舊報告與舊文獻時要會換算。 [[W_birads]]</p>`}]},
 {id:"nme",t:"非腫塊強化（non-mass enhancement，NME）",b:[
 `<p>沒有占位效應，也不成腫塊。先看<b>分布（distribution）</b>，再看<b>內部型態（internal enhancement）</b>。DCIS、ILC 與良性增生、發炎都會這樣表現。 [[19197974]]</p>`,
 {lab:"nme"},
-`<h3>五篇研究的 PPV</h3>`,
-{th:["描述詞","PPV 範圍"],tr:[["節段（segmental）","62.5–90.8%"],["群聚小環（clustered ring）","41.9–86.4%"],["團塊（clumped）","20–100%"],["局部（focal）","17.5–69.4%"],["線狀（linear）","5.4–43.8%"],["均勻（homogeneous）","0–22.2%"]]},
+`<h3>五篇研究的 PPV [[36801992]]</h3>
+<p class="sm">數字取自 Kubota 2023 回顧的表 2，整理以下五篇：Almeida 2016 [[27403012]]、Asada 2018 [[29285740]]、Aydin 2019 [[30673299]]、Lunkiewicz 2020 [[31392476]]、Liu 2022 [[35433999]]。</p>`,
+{c:"36801992",th:["描述詞","PPV 範圍"],tr:[["節段（segmental）","62.5–90.8%"],["群聚小環（clustered ring）","41.9–86.4%（四篇，Almeida 沒有這一項）"],["團塊（clumped）","20–100%"],["局部（focal）","17.5–69.4%"],["線狀（linear）","5.4–43.8%"],["均勻（homogeneous）","0–22.2%"]]},
 `<p>同一個描述詞，各研究差很多，因為收案條件不同。最穩定的是 segmental。 [[36801992]]</p>`,
 {f:`<p>NME 的曲線幫助有限：非侵襲癌常是 persistent，小範圍也難放 ROI。 [[36801992]] 一篇 129 個病灶的多變項分析中，只有 segmental 分布與擴散受限和惡性有關。 [[30673299]]</p>`},
 {v:`<p>Segmental 分布，或 clustered ring，直接安排切片。單純 linear、homogeneous 的 PPV 低，但仍要對照乳房攝影有沒有鈣化。 [[36801992 x]]</p>`}]},
@@ -68,17 +67,16 @@ const PAGE={mod:"mr",ch:[
 `<p class="mp"><b>MRI 原理：</b><a href="../../mri-board/?from=breastmri_t2#relax">T1 與 T2 弛緩（relaxation）</a><a href="../../mri-board/?from=breastmri_t2#diffusion">擴散（DWI 與 ADC）</a></p>`,
 {th:["T2 表現","想到什麼"],tr:[["很亮、不顯影或薄壁顯影","囊腫 [[20868895]]"],["很亮、會顯影","黏液樣（myxoid）fibroadenoma、淋巴結；也要想到 mucinous carcinoma [[29616496 x]]"],["病灶周圍或胸肌前水腫","支持惡性；先排除剛做過切片或手術 [[25336185]]"]]},
 {lab:"dwi"},
-{th:["擴散程度","ADC（×10⁻³ mm²/s）"],tr:[["Very low","≤0.9"],["Low","0.9–1.3"],["Intermediate","1.3–1.7"],["High：正常腺體","1.7–2.1"],["Very high","＞2.1"]]},
+{c:"31786616",th:["擴散程度","ADC（×10⁻³ mm²/s）"],tr:[["Very low","≤0.9"],["Low","0.9–1.3"],["Intermediate","1.3–1.7"],["High：正常腺體","1.7–2.1"],["Very high","＞2.1"]]},
 `<p class="sm">歐洲乳房影像學會（European Society of Breast Imaging，EUSOBI）DWI 共識。 [[31786616]]</p>
 <p>ADC 用小的 ROI，放在病灶最黑、而且有顯影的地方，避開壞死。b800 亮但 ADC 不低，是 T2 shine-through。 [[31786616]]</p>`,
 {f:`<p>DWI 會漏掉的病灶：疤痕、纖維化組織，以及部分 ILC，因為水分少，訊號低。 [[31786616]] DCIS 的 ADC 也比侵襲癌高。 [[29616496]]</p>`},
 {v:`<p><b>T2 亮不等於良性。</b>174 個 T2 高訊號而接受 MRI-guided biopsy 的病灶，有 20% 是惡性，以 DCIS 最多。年紀較大與 washout 是較強的預測因子。 [[40536116]]</p>`}]},
 {id:"ks",t:"Kaiser score：把徵象變成決定",b:[
 `<p>Kaiser score 用四個條件走流程圖，得到 1–11 分：毛刺（spiculation）、曲線、邊緣與內部顯影、水腫。Mass 與 NME 都適用。 [[29616496]]</p>`,
-{th:["分數","對應","處置"],tr:[["1–4","BI-RADS 2／3","通常不切片，仍要看臨床"],["5–7","BI-RADS 4","切片"],["8–11","BI-RADS 5","切片；良性結果要懷疑沒打到"]]},
-`<p class="sm">[[29616496]]</p>
-<h3>原文的示範案例</h3>`,
-{th:["徵象","分數","病理"],tr:[
+{c:"29616496",th:["分數","對應","處置"],tr:[["1–4","BI-RADS 2／3","通常不切片，仍要看臨床"],["5–7","BI-RADS 4","切片"],["8–11","BI-RADS 5","切片；良性結果要懷疑沒打到"]]},
+`<h3>原文的示範案例 [[29616496]]</h3>`,
+{c:"29616496",th:["徵象","分數","病理"],tr:[
 ["無毛刺、persistent、circumscribed","1","Fibroadenoma"],["無毛刺、plateau、circumscribed","2","Papilloma"],["無毛刺、persistent、irregular","3","慢性乳管周圍乳腺炎"],["無毛刺、washout、homogeneous","4","Adenosis"],["無毛刺、plateau、irregular","5","侵襲癌合併 DCIS"],["有毛刺、persistent","6","復發的侵襲癌"],["無毛刺、washout、heterogeneous","8","退化的 fibroadenoma（ADC 1.9，降為 4）"],["有毛刺、washout、有水腫","11","Grade 3 侵襲癌"]]},
 `<p class="sm">完整流程圖請看原文 Fig. 7，全文免費。 [[29616496]]</p>`,
 {f:`<p>兩個加減分，作者說明尚未用 Kaiser score 驗證：乳房攝影有可疑鈣化加 2 分；ADC 高於 1.4 減 4 分。Mucinous carcinoma 的 ADC 可以很高，是降級的陷阱。 [[29616496]]</p>`},
@@ -111,8 +109,8 @@ const PAGE={mod:"mr",ch:[
 ["乳頭顯影","多為正常","比較兩側 [[19197974]]"]]},
 {f:`<p>False-negative 最常見的原因：漏看很小的顯影、BPE 蓋住病灶、把可疑顯影解讀成良性。 [[22128131]]</p>`}]},
 {id:"imp",t:"植入物（implant）",b:[
-{th:["情況","首選"],tr:[["矽膠，沒有症狀","術後 5–6 年開始，每 2–3 年做超音波或不顯影 MRI（FDA）"],["矽膠，懷疑破裂","不顯影 MRI"],["生理食鹽水，懷疑破裂","超音波"],["懷疑植入物相關惡性腫瘤","超音波，或顯影前後 MRI"]]},
-`<p>[[41711626]]</p><p>要找癌症一定要打顯影劑；只看破裂則不用。申請單沒有寫清楚時，先打電話問。[[x]]</p>`]},
+{c:"41711626",th:["情況","首選"],tr:[["矽膠，沒有症狀","術後 5–6 年開始，每 2–3 年做超音波或不顯影 MRI（FDA）"],["矽膠，懷疑破裂","不顯影 MRI"],["生理食鹽水，懷疑破裂","超音波"],["懷疑植入物相關惡性腫瘤","超音波，或顯影前後 MRI"]]},
+`<p>要找癌症一定要打顯影劑；只看破裂則不用。申請單沒有寫清楚時，先打電話問。[[x]]</p>`]},
 {id:"rep",t:"報告範本",b:[
 `<div class="rep">Clinical: Biopsy-proven left breast cancer, preoperative staging.
 Technique: Bilateral axial T2, DWI (b = 0, 800), and dynamic contrast-enhanced T1, 0.1 mmol/kg. Adequate quality.

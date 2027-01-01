@@ -19,4 +19,4 @@
 
 `meetings.html`、`meetings.json`：乳房國際會議日期、地點與截止日，由 Claude 排程每月 3 日查核。欄位說明在 meetings.json 的 note。
 
-`teach/`：乳房超音波（us.html）與乳房 MRI（mri.html）教學，對象為放射科 resident、fellow、年輕 VS。內容在 us.js、mri.js；引用寫 `[[PMID]]`，編者整理寫 `[[x]]`，書目在 refs.js；示意影像由 sim.js 計算，不是病人影像；teach.js 為共用畫面程式；terms.js 為中英名詞與縮寫對照，會自動補「（英文）」，有新名詞要加在這裡。改檔後 us.html、mri.html、index.html 的 ?v= 版號與 sw.js 都要加一。
+`teach/`：乳房超音波（us.html）與乳房 MRI（mri.html）教學，對象為放射科 resident、fellow、年輕 VS。內容在 us.js、mri.js；引用寫 `[[PMID]]`，整張表同一來源時在表格加 `c:"PMID"`，會自動標在每一列，編者整理寫 `[[x]]`，書目在 refs.js；示意影像由 sim.js 計算，不是病人影像；teach.js 為共用畫面程式；terms.js 為中英名詞與縮寫對照，會自動補「（英文）」，有新名詞要加在這裡。改檔後 us.html、mri.html、index.html 的 ?v= 版號與 sw.js 都要加一。
