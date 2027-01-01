@@ -5,7 +5,7 @@ const CN={persistent:"persistent（type I）",plateau:"plateau（type II）",was
 const PAGE={mod:"mr",ch:[
 {g:"檢查前",id:"ind",t:"什麼時候做乳房 MRI",b:[
 `<p>核心問題只有兩個：高風險族群的篩檢，以及傳統影像無法回答「有沒有癌、範圍多大」的時候。 [[29616496]]</p>`,
-{th:["術前可考慮做的情況","歐洲術前影像共識同意度"],tr:[["懷疑多灶（multifocal）或多中心（multicentric）","100%"],["立體定位切片證實 high-grade DCIS","100%"],["侵襲性小葉癌（ILC）","90%"],["HER2-positive 或 triple-negative","90%"],["傳統影像不一致，或廣泛乳管內成分","90%"],["術前化療：開始前與結束時","90%"]]},
+{th:["術前可考慮做的情況","歐洲術前影像共識同意度"],tr:[["懷疑多灶（multifocal）或多中心（multicentric）","100%"],["立體定位切片證實 high-grade DCIS","100%"],["侵襲性小葉癌（invasive lobular carcinoma，ILC）","90%"],["HER2-positive 或 triple-negative","90%"],["傳統影像不一致，或廣泛乳管內成分","90%"],["術前化療：開始前與結束時","90%"]]},
 `<p class="sm">[[42301480]]</p>`,
 {v:`<p>術前 MRI 有代價。沒有篩選就全部做，存活率與局部控制沒有一致的好處，手術範圍卻容易變大。 [[42192921]]</p><p>多出來的病灶要先切片證實，才能改手術計畫。沒有 MRI-guided biopsy 管道的醫院，不應提供術前 MRI。 [[42301480]]</p>`}]},
 {id:"prep",t:"排程與準備",b:[
@@ -15,9 +15,9 @@ const PAGE={mod:"mr",ch:[
 <li>哺乳中：檢查前先餵奶或擠奶，可以降低 BPE。 [[42301480]]</li>
 <li>俯臥，使用乳房專用線圈（dedicated breast coil），兩側乳房自然垂下、不要有皺摺。 [[19197974 x]]</li></ul>`,
 {f:`<p>也有學者不建議限制檢查時間：排程會變難，而且診斷表現的好處不確定。各院要有一致做法。 [[31004391]]</p>`},
-{v:`<p>懷孕：gadolinium 會通過胎盤，不做常規顯影。 [[33062467]] 英國皇家婦產科學院（RCOG）認為，不顯影與擴散加權 MRI 是安全的；顯影劑只在利益明顯大於風險時使用。 [[40855616]]</p>`}]},
+{v:`<p>懷孕：gadolinium 會通過胎盤，不做常規顯影。 [[33062467]] 英國皇家婦產科學院（Royal College of Obstetricians and Gynaecologists，RCOG）認為，不顯影（non-contrast）與擴散加權（diffusion-weighted）MRI 是安全的；顯影劑只在利益明顯大於風險時使用。 [[40855616]]</p>`}]},
 {id:"prot",t:"協定：最少要有什麼",b:[
-`<p class="mp"><b>MRI 原理：</b><a href="../../mri-board/?from=breastmri_prot#contrast">TR、TE、TI 與影像對比</a><a href="../../mri-board/?from=breastmri_prot#fat">脂肪抑制與 Dixon</a><a href="../../mri-board/?from=breastmri_prot#tradeoff">訊雜比、解析度與時間</a></p>`,
+`<p class="mp"><b>MRI 原理：</b><a href="../../mri-board/?from=breastmri_prot#contrast">TR、TE、TI 與影像對比（image contrast）</a><a href="../../mri-board/?from=breastmri_prot#fat">脂肪抑制（fat suppression）與 Dixon</a><a href="../../mri-board/?from=breastmri_prot#tradeoff">訊雜比（SNR）、解析度（resolution）與時間</a></p>`,
 {th:["序列","最低要求","回答什麼問題"],tr:[
 ["T2-weighted","有無 fat suppression 都可以 [[42301480]]","囊腫、水腫、黏液、淋巴結 [[x]]"],
 ["T1 顯影前","平面解析度與切厚都 ≤1 mm [[42301480]]","出血、脂肪、相減（subtraction）的基準 [[x]]"],
@@ -27,7 +27,7 @@ const PAGE={mod:"mr",ch:[
 {f:`<p>各文件的解析度標準不同。Kaiser score 的作者認為平面解析度比切厚重要，切厚約 2 mm、不超過 3 mm；2026 年歐洲術前共識要求三個方向都 ≤1 mm。 [[29616496 42301480]]</p><p>Ultrafast MRI 在注射後第一分鐘內連續取像，抓 wash-in。癌症常比 BPE 更早亮，可減少把 BPE 當成病灶。 [[40278321 31004391]]</p>`},
 {v:`<p><b>縮短協定（abbreviated MRI）</b>：DENSE 的讀片研究中，和完整協定相比，敏感度 84.3% 對 85.9%，特異度 73.9% 對 75.8%，讀片時間幾乎減半。 [[40392091]] 這是篩檢的證據，不要直接套到診斷性檢查。[[x]]</p>`}]},
 {id:"art",t:"先檢查影像品質",b:[
-`<p class="mp"><b>MRI 原理：</b><a href="../../mri-board/?from=breastmri_art#artifact">假影與改善方法</a><a href="../../mri-board/?from=breastmri_art#fat">脂肪抑制與 Dixon</a></p>`,
+`<p class="mp"><b>MRI 原理：</b><a href="../../mri-board/?from=breastmri_art#artifact">假影（artifact）與改善方法</a><a href="../../mri-board/?from=breastmri_art#fat">脂肪抑制（fat suppression）與 Dixon</a></p>`,
 `<p>開始找病灶前，先花 30 秒確認這份影像能不能判讀。[[x]]</p>`,
 {th:["問題","怎麼發現","怎麼辦"],tr:[
 ["沒打到顯影劑，或時間不對","心臟與血管沒有亮","確認注射，必要時重做 [[18180224 x]]"],
@@ -37,7 +37,7 @@ const PAGE={mod:"mr",ch:[
 ["包裹（wraparound）","手臂或身體疊進來","檢查相位方向與 FOV [[18180224 x]]"]]},
 {v:`<p>移動假影會降低敏感度。品質不夠時，在報告寫明限制，或建議重做，不要勉強給 BI-RADS 1。 [[29667880 x]]</p>`}]},
 {g:"判讀",id:"flow",t:"判讀順序",b:[
-`<ol><li><b>臨床</b>：適應症、舊片、切片史、荷爾蒙。</li><li><b>品質</b>：有沒有顯影、移動、fat suppression。</li><li><b>整體</b>：看 MIP，比較兩側；記錄纖維腺體組織（FGT）與 BPE。</li><li><b>找病灶</b>：看第一與第二期相減影像。</li><li><b>描述</b>：mass 或 non-mass enhancement（NME），形態先，曲線後。</li><li><b>T2 與 DWI</b>：對照同一位置。</li><li><b>乳房以外</b>：腋下、內乳淋巴結、胸壁、皮膚乳頭、肝臟、骨頭。</li><li><b>結論</b>：每側一個 BI-RADS 與具體建議。</li></ol><p>[[x]]</p>
+`<ol><li><b>臨床</b>：適應症、舊片、切片史、荷爾蒙。</li><li><b>品質</b>：有沒有顯影、移動、fat suppression。</li><li><b>整體</b>：看 MIP，比較兩側；記錄纖維腺體組織（fibroglandular tissue，FGT）與 BPE。</li><li><b>找病灶</b>：看第一與第二期相減影像。</li><li><b>描述</b>：mass 或 non-mass enhancement（NME），形態先，曲線後。</li><li><b>T2 與 DWI</b>：對照同一位置。</li><li><b>乳房以外</b>：腋下、內乳淋巴結、胸壁、皮膚乳頭、肝臟、骨頭。</li><li><b>結論</b>：每側一個 BI-RADS 與具體建議。</li></ol><p>[[x]]</p>
 <p>超過 99% 有診斷意義的病灶會異常顯影，所以從早期相減影像開始找。最容易漏的位置是貼近胸壁處、腋尾部的腺體，以及腋下。 [[29616496]]</p>`,
 {f:`<p>固定的掛片方式（hanging protocol）很有用：ADC、DWI、T2、顯影前 T1、早期與延遲相，全部連動捲動，視窗設定固定。 [[29616496]]</p>`}]},
 {id:"bpe",t:"背景實質強化（BPE）",b:[
@@ -65,11 +65,11 @@ const PAGE={mod:"mr",ch:[
 {f:`<p>NME 的曲線幫助有限：非侵襲癌常是 persistent，小範圍也難放 ROI。 [[36801992]] 一篇 129 個病灶的多變項分析中，只有 segmental 分布與擴散受限和惡性有關。 [[30673299]]</p>`},
 {v:`<p>Segmental 分布，或 clustered ring，直接安排切片。單純 linear、homogeneous 的 PPV 低，但仍要對照乳房攝影有沒有鈣化。 [[36801992 x]]</p>`}]},
 {id:"t2",t:"T2 與 DWI：怎麼用，怎麼不被騙",b:[
-`<p class="mp"><b>MRI 原理：</b><a href="../../mri-board/?from=breastmri_t2#relax">T1 與 T2 弛緩</a><a href="../../mri-board/?from=breastmri_t2#diffusion">DWI 與 ADC</a></p>`,
+`<p class="mp"><b>MRI 原理：</b><a href="../../mri-board/?from=breastmri_t2#relax">T1 與 T2 弛緩（relaxation）</a><a href="../../mri-board/?from=breastmri_t2#diffusion">擴散（DWI 與 ADC）</a></p>`,
 {th:["T2 表現","想到什麼"],tr:[["很亮、不顯影或薄壁顯影","囊腫 [[20868895]]"],["很亮、會顯影","黏液樣（myxoid）fibroadenoma、淋巴結；也要想到 mucinous carcinoma [[29616496 x]]"],["病灶周圍或胸肌前水腫","支持惡性；先排除剛做過切片或手術 [[25336185]]"]]},
 {lab:"dwi"},
 {th:["擴散程度","ADC（×10⁻³ mm²/s）"],tr:[["Very low","≤0.9"],["Low","0.9–1.3"],["Intermediate","1.3–1.7"],["High：正常腺體","1.7–2.1"],["Very high","＞2.1"]]},
-`<p class="sm">歐洲乳房影像學會（EUSOBI）DWI 共識。 [[31786616]]</p>
+`<p class="sm">歐洲乳房影像學會（European Society of Breast Imaging，EUSOBI）DWI 共識。 [[31786616]]</p>
 <p>ADC 用小的 ROI，放在病灶最黑、而且有顯影的地方，避開壞死。b800 亮但 ADC 不低，是 T2 shine-through。 [[31786616]]</p>`,
 {f:`<p>DWI 會漏掉的病灶：疤痕、纖維化組織，以及部分 ILC，因為水分少，訊號低。 [[31786616]] DCIS 的 ADC 也比侵襲癌高。 [[29616496]]</p>`},
 {v:`<p><b>T2 亮不等於良性。</b>174 個 T2 高訊號而接受 MRI-guided biopsy 的病灶，有 20% 是惡性，以 DCIS 最多。年紀較大與 washout 是較強的預測因子。 [[40536116]]</p>`}]},

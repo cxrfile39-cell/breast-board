@@ -73,7 +73,7 @@ const PAGE={mod:"us",ch:[
 {id:"nonmass",t:"非腫塊病灶（non-mass lesion）",b:[
 `<p>和正常組織明顯不同，但沒有腫塊的邊緣，也說不出形狀，常常只在一個切面比較明顯。注意這裡的「低回音」是和周圍腺體比，不是和脂肪比。 [[38238012]]</p>`,
 {lab:"nm"},
-`<p>日本乳腺甲狀腺超音波學會（JABTS）把 non-mass abnormality 分成五型： [[38238012]]</p>
+`<p>日本乳腺甲狀腺超音波學會（Japan Association of Breast and Thyroid Sonology，JABTS）把 non-mass abnormality 分成五型： [[38238012]]</p>
 <ol><li>乳管異常（abnormalities of the ducts）</li><li>腺體內低回音區（hypoechoic area）</li><li>結構扭曲（architectural distortion）</li><li>多發小囊（multiple small cysts）</li><li>沒有低回音區的高回音點（echogenic foci）</li></ol>
 <p><b>分布最重要。</b>雙側、多處、相似，偏良性；focal 或 segmental，要懷疑惡性。再看有沒有鈣化與血流增加。 [[38238012]]</p>`,
 {f:`<p>多中心的 705 個乳管原位癌（ductal carcinoma in situ，DCIS），有 61% 是 non-mass 表現。 [[38238012]]</p><p>乳管內的實質：和管壁夾角陡、回音高而均勻，偏 papilloma；夾角平緩、多發或連續、管徑不規則、有鈣化，偏惡性。 [[38238012]]</p>`},
@@ -159,7 +159,7 @@ knob:{t:"調機練習",d:"淺處是一顆小囊腫，右側較深處是一顆低
   if(!s.harm)m.push("沒開 harmonic：囊腫近側壁附近出現 reverberation。");if(!s.comp)m.push("沒開 compounding：斑點較粗，但後方增強更明顯。");
   return{out:m.length?m.join("<br>")+" [[39534581 20868895]]":"<b class='big ok'>設定合適</b>囊腫無回音、邊緣清楚、後方增強看得到，胸壁也在畫面裡。"}}},
 anat:{t:"正常乳房的層次",d:"打開標示，對照每一層的回音。",view:`<canvas></canvas><div class="cap">電腦模擬影像。</div>`,ct:u=>u.chk("lab","顯示標示",true)+u.sel("sc","內容",[["none","正常乳房"],["fatlob","腺體內的脂肪小葉"]],"none"),
- run(el,s){SIM.us(el.querySelector("canvas"),{scene:s.sc,cy:15,seed:7,lab:s.lab?[["皮膚",1.1],["皮下脂肪",4.6],["腺體",17],["腺體後脂肪",26.7],["胸大肌",31],["胸膜與肋骨",34.2]]:null});return{out:s.sc==="fatlob"?"腺體中央的低回音區，回音和皮下脂肪一樣，外圍有細的亮線。轉探頭找它和脂肪相連的地方。 [[26675358]]":"脂肪是低回音，腺體比脂肪亮；胸大肌有平行的條紋；胸膜是一條很亮的線。[[x]]"}},refs:["26675358"]},
+ run(el,s){SIM.us(el.querySelector("canvas"),{scene:s.sc,cy:15,seed:7,lab:s.lab?[["皮膚（skin）",1.1],["皮下脂肪（subcutaneous fat）",4.6],["腺體（fibroglandular tissue）",17],["腺體後脂肪（retromammary fat）",26.7],["胸大肌（pectoralis major）",31],["胸膜與肋骨（pleura and ribs）",34.2]]:null});return{out:s.sc==="fatlob"?"腺體中央的低回音區，回音和皮下脂肪一樣，外圍有細的亮線。轉探頭找它和脂肪相連的地方。 [[26675358]]":"脂肪是低回音，腺體比脂肪亮；胸大肌有平行的條紋；胸膜是一條很亮的線。[[x]]"}},refs:["26675358"]},
 mass:{t:"描述詞組合",d:"改變描述詞，看影像和分類怎麼變。",view:`<canvas></canvas><div class="cap">電腦模擬影像。</div>`,
  pre:[["像 Fibroadenoma",{shape:"oval",ori:"par",margin:"circumscribed",echo:"hypo",post:"none"}],["典型侵襲癌",{shape:"irregular",ori:"non",margin:"spiculated",echo:"hypo",post:"shadow"}],["像良性的 TNBC",{shape:"irregular",ori:"par",margin:"angular",echo:"hypo",post:"enh"}],["Simple cyst",{shape:"oval",ori:"par",margin:"circumscribed",echo:"anechoic",post:"enh"}]],
  ct:u=>u.sel("shape","形狀（Shape）",[["oval","卵圓形（oval）"],["round","圓形（round）"],["irregular","不規則（irregular）"]],"oval")+u.sel("ori","方向（Orientation）",[["par","平行（parallel）"],["non","不平行（nonparallel）"]],"par")+u.sel("margin","邊緣（Margin）",[["circumscribed","清楚（circumscribed）"],["indistinct","模糊（indistinct）"],["angular","有稜角（angular）"],["spiculated","毛刺（spiculated）"]],"circumscribed")+u.sel("echo","回音（Echo pattern）",[["anechoic","無回音（anechoic）"],["hypo","低回音（hypoechoic）"],["iso","等回音（isoechoic）"],["hyper","高回音（hyperechoic）"],["mixed","囊實混合（mixed solid and cystic）"]],"hypo")+u.sel("post","後方特徵（Posterior features）",[["none","無變化"],["enh","後方增強（enhancement）"],["shadow","後方陰影（shadowing）"]],"none"),refs:["15788607"],
