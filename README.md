@@ -20,3 +20,11 @@
 `meetings.html`、`meetings.json`：乳房國際會議日期、地點與截止日，由 Claude 排程每月 3 日查核。欄位說明在 meetings.json 的 note。
 
 `teach/`：乳房攝影（mammo.html）、乳房超音波（us.html）與乳房 MRI（mri.html）教學，對象為放射科 resident、fellow、年輕 VS。內容在 mammo.js、us.js、mri.js；引用寫 `[[PMID]]`，整張表同一來源時在表格加 `c:"PMID"`，會自動標在每一列，編者整理寫 `[[x]]`，書目在 refs.js；示意影像由 sim.js 計算，不是病人影像；teach.js 為共用畫面程式；terms.js 為中英名詞與縮寫對照，會自動補「（英文）」，有新名詞要加在這裡。改檔後 mammo.html、us.html、mri.html、index.html 的 ?v= 版號與 sw.js 都要加一。
+
+## 顯示與速度規則（2027-01-02，與腹部泌尿婦科站一致）
+- 顯影劑寫「商品名（學名）」，例：Primovist（gadoxetate）。筆記內容檔只寫學名，`handbook/build.py` 的 `BRAND` 會自動加商品名；新藥在那裡補一筆。
+- MRI sequence 與 phase 名稱全用英文（T1WI、fat-suppressed T2WI、arterial phase、bi-phase CT）。首頁指引重點的中文句子也一樣。
+- 手機按鍵文字不可斷行；比較表一列一個選項，第一欄要有欄名。
+- `sw.js`：頁面先開手機裡的備份，背景更新後顯示「這一頁有新版，點此更新」。改版時把 `CACHE` 版號加一；改 js／css 時把各頁與 `PRE` 裡的 `?v=` 一起加一。
+- `abstracts.json` 很大，點「摘要」才下載，不要改回開頁就載入。
+- `reload.js`：App 內每一頁的重新整理鍵與新版提示；`nowrap.js`：數字與單位等不拆行。新頁面都要載入這兩支。

@@ -74,3 +74,4 @@ table.cd,table.cd tbody,table.cd tr,table.cd td{display:block}table.cd thead{dis
 @media (max-width:700px){#cp{left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));width:auto}}
 
 @media (max-width:600px){.bar>div{flex-wrap:wrap;padding:8px 14px}#jump{order:9;flex:1 0 100%}.bar .sp{flex:1}html{scroll-padding-top:112px}}
+#cp{z-index:50}#cp .btn{display:flex;width:max-content;margin-left:auto}body:has(#cp:not([hidden])) #appRl,body:has(#cp:not([hidden])) #upd{display:none!important}sup:not(.x){white-space:nowrap}

@@ -13,7 +13,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Breast Board">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <style>
 :root{
   --bg:#0f1316; --panel:#161b1f; --line:#262d33; --ink:#e6e9eb; --mut:#8a959e; --dim:#5d6870;
@@ -294,6 +294,7 @@ html:not(.dk) .panel{box-shadow:0 2px 10px -6px rgba(150,60,110,.25)}
 @media (min-width:1100px){.mg{padding:8px 6px 8px 8px}.pg{gap:3px 4px}.pk{font-size:13px;min-height:32px;padding:4px 5px;gap:6px}}
 #tch b{white-space:nowrap}@media(max-width:520px){#tch a{padding-left:8px;padding-right:8px}#tch b{font-size:14px}}
 </style>
+<style>#add,.custom button{white-space:nowrap;flex:none}.tch b{white-space:nowrap}@media (max-width:420px){.tch{gap:6px}.tch a{padding:9px 4px;text-align:center}.tch b{font-size:14px}}</style>
 <script>try{if(localStorage.getItem("bb_theme")==="dark")document.documentElement.classList.add("dk")}catch(e){}</script>
 <script data-goatcounter="https://cxrfile2.goatcounter.com/count" data-goatcounter-settings='{"allow_frame":true}' async src="//gc.zgo.at/count.js"></script>
 </head>
@@ -407,10 +408,12 @@ const PM = t => "https://pubmed.ncbi.nlm.nih.gov/?term=" + encodeURIComponent(t)
 const GUIDE = '(guideline[pt] OR practice guideline[pt] OR consensus[ti] OR "appropriateness criteria"[ti] OR recommendation*[ti] OR "reporting and data system"[ti] OR statement[ti])';
 const IMG = '(breast[tiab] OR mammary[tiab] OR mammogra*[tiab] OR "Breast Neoplasms"[mh])';   // 乳房限定詞
 const EU = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/";
-let AB = null;   // abstracts.json：PMID → 摘要（首頁顯示後才在背景載入）
-const absHTML = id => { const t = AB && AB[id]; if(!t) return "";
-  const ps = t.split("\n").map(l => { const m = l.match(/^([A-Z][A-Z &\/,-]{2,40}):\s+(.*)$/); return m ? `<p><b>${esc(m[1])}</b> ${esc(m[2])}</p>` : `<p>${esc(l)}</p>`; }).join("");
-  return `<details class="ab"><summary>摘要</summary><div class="abx">${ps}</div></details>`; };
+let AB = null;   // abstracts.json：PMID → 摘要（點「摘要」才載入）
+const absBody = id => { const t = AB && AB[id]; if(!t) return "<p>PubMed 未提供摘要，內容請看原文。</p>";
+  return t.split("\n").map(l => { const m = l.match(/^([A-Z][A-Z &\/,-]{2,40}):\s+(.*)$/); return m ? `<p><b>${esc(m[1])}</b> ${esc(m[2])}</p>` : `<p>${esc(l)}</p>`; }).join(""); };
+const absHTML = id => id ? `<details class="ab" data-ab="${esc(id)}"><summary>摘要</summary><div class="abx">${AB?absBody(id):""}</div></details>` : "";
+let abP = null; const loadAB = () => abP ??= fetch("abstracts.json").then(r=>{if(!r.ok)throw 0;return r.json()}).then(a=>AB=a).catch(e=>{abP=null;throw e});   /* 摘要檔很大，點「摘要」才下載 */
+document.addEventListener("toggle", e => { const d=e.target; if(!d.matches?.("details[data-ab]")||!d.open) return; const x=d.querySelector(".abx"); if(AB){x.innerHTML=absBody(d.dataset.ab);return} x.textContent="讀取摘要中…"; loadAB().then(()=>{x.innerHTML=absBody(d.dataset.ab)}).catch(()=>{x.textContent="讀取失敗，請收合後再點一次。"}); }, true);
 let FEED = null; // feed.json：GitHub Actions 每天用 NCBI API key 查好的結果（網頁本身不帶 key）
 let D = {latest:"",groups:[],gen:[],panels:[]};
 const LS = {get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}}, set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
@@ -566,7 +569,7 @@ function readHash(){
 }
 
 /* 科別選單：每部分一張卡片，兩欄勾選清單；選單用短名，完整名稱在提示與面板標題。同一部分有兩個以上 par 時加小標 */
-const TEACH=`<a href="teach/mammo.html?v=21"><b>Mammo 教學</b><span>擺位到切片</span></a><a href="teach/us.html?v=21"><b>超音波教學</b><span>調機到切片</span></a><a href="teach/mri.html?v=21"><b>MRI 教學</b><span>協定到處置</span></a>`;
+const TEACH=`<a href="teach/mammo.html?v=22"><b>Mammo 教學</b><span>擺位到切片</span></a><a href="teach/us.html?v=22"><b>超音波教學</b><span>調機到切片</span></a><a href="teach/mri.html?v=22"><b>MRI 教學</b><span>協定到處置</span></a>`;
 const SHORT={bcs:"保留手術",mast:"全切與微創",recon:"整形重建",axilla:"腋下手術",benign:"良性與高風險",risk:"遺傳與預防",periop:"圍術期與水腫",early:"早期總論",dcis:"原位癌 DCIS",hr:"HR+／HER2−",her2:"HER2 陽性",tnbc:"三陰性 TNBC",mbc:"轉移性",path:"病理標記",surv:"追蹤與支持",screen:"篩檢攝影",cem:"對比攝影 CEM",mri:"磁振造影 MRI",us:"超音波",nm:"核醫 PET",ai:"人工智慧 AI",intv:"切片與消融",rtbreast:"乳房放療",rtnodal:"胸壁與淋巴區"};
 const pickBtn = s => {const on=state.sel.includes(s.id); return `<button class="pk${on?' on':''}" data-id="${s.id}" aria-pressed="${on}" title="${esc(s.name)}"><i aria-hidden="true"></i><span>${esc(SHORT[s.id]||s.name)}</span></button>`;};
 /* 目前所在部分：按過大按鈕就記住；否則看已開面板是否都屬於同一部分 */
@@ -611,7 +614,7 @@ function linksHTML(s){
   const w = state.win ? `近 ${state.win} 天` : "不限期間";
   return `<div class="live">
     ${NHI[s.id]?`<a class="btn" href="nhi.html${NHI[s.id][0]?"#"+NHI[s.id][0]:""}"><b>健保給付規定 →</b><span>${NHI[s.id][1]} · 條文與近一年異動</span></a>`:""}
-    ${s.id==="cem"?`<a class="btn" href="teach/mammo.html?v=21#cem"><b>Mammo 教學：CEM →</b><span>resident、fellow、年輕 VS</span></a>`:""}${({screen:1,us:1,mri:1})[s.id]?`<a class="btn" href="teach/${s.id==="screen"?"mammo":s.id}.html?v=21"><b>${({screen:"Mammo 教學",us:"乳房超音波教學",mri:"乳房 MRI 教學"})[s.id]} →</b><span>resident、fellow、年輕 VS</span></a>`:""}
+    ${s.id==="cem"?`<a class="btn" href="teach/mammo.html?v=22#cem"><b>Mammo 教學：CEM →</b><span>resident、fellow、年輕 VS</span></a>`:""}${({screen:1,us:1,mri:1})[s.id]?`<a class="btn" href="teach/${s.id==="screen"?"mammo":s.id}.html?v=22"><b>${({screen:"Mammo 教學",us:"乳房超音波教學",mri:"乳房 MRI 教學"})[s.id]} →</b><span>resident、fellow、年輕 VS</span></a>`:""}
     <a class="btn" href="${latest}" target="_blank" rel="noopener"><b>PubMed：最新期刊文章 →</b><span>${w} · 專科期刊 + 乳房與腫瘤綜合期刊</span></a>
     <a class="btn" href="${guide}" target="_blank" rel="noopener"><b>PubMed：新指引 / 共識 / RADS →</b><span>${w} · 不限期刊</span></a>
     <a class="btn" href="${rev}" target="_blank" rel="noopener"><b>PubMed：最新 review →</b><span>${w}</span></a>
@@ -641,9 +644,9 @@ function render(){
   const hd=document.querySelector("header"), op=hd.classList.contains("open");
   document.getElementById("chipToggle").textContent=(op?"收起":"選擇")+(curPart()==="all"?"科別":esc(D.groups.find(g=>g[0]===curPart())[1].split(" ")[0])+"主題")+(op?" ▴":" ▾")+"（已開 "+(state.sel.length+state.custom.length)+"）";
   {const si=document.getElementById("seim"); if(si) si.textContent=`Se ${D.groups.length} · Im ${D.panels.length}`;}
-  document.getElementById("sub").textContent = `${D.groups.length} groups · ${D.panels.length} panels · 上次更新 ${D.updated||D.latest} · 下次更新 ${nextRun()}（台北時間）`;
+  document.getElementById("sub").innerHTML = [`${D.groups.length} groups · ${D.panels.length} panels`,`上次更新 ${esc(D.updated||D.latest)}`,`下次更新 ${esc(nextRun())}（台北時間）`].map(x=>`<span style="display:inline-block">${x}</span>`).join(" · ");
   const part=state.part=curPart();
-  {const t=document.getElementById("tch"); t.hidden=part!=="rad"; t.innerHTML=TEACH; if(part==="rad"&&!window.__tp){ window.__tp=1; ["mammo.html","us.html","mri.html","teach.css","teach.js","terms.js","sim.js","refs.js","us.js","mri.js","mammo.js"].forEach(f=>{const l=document.createElement("link"); l.rel="prefetch"; l.href="teach/"+f+"?v=21"; document.head.append(l);}); }}
+  {const t=document.getElementById("tch"); t.hidden=part!=="rad"; t.innerHTML=TEACH; if(part==="rad"&&!window.__tp){ window.__tp=1; ["mammo.html","us.html","mri.html","teach.css","teach.js","terms.js","sim.js","refs.js","us.js","mri.js","mammo.js"].forEach(f=>{const l=document.createElement("link"); l.rel="prefetch"; l.href="teach/"+f+"?v=22"; document.head.append(l);}); }}
   document.getElementById("parts").innerHTML=[...D.groups.map(([k,l])=>[k,l.split(" ")[0],D.panels.filter(s=>s.grp===k).length]),["all","全部",D.panels.length]].map(([k,l,n])=>`<button class="${k==="all"?"":"g-"+k}${part===k?" on":""}" data-part="${k}" aria-pressed="${part===k}">${esc(l)}<small>${n} 個主題</small></button>`).join("");
   document.getElementById("chips").innerHTML = (part==="all"?`<div class="mt"><span>已開 ${state.sel.length+state.custom.length} 個面板</span><button class="ma" id="selNone">全部清除</button></div>`:"") + D.groups.filter(([k])=>part==="all"||k===part).map(([k,l])=>menuFor(k,l)).join("")
     + (state.custom.length?`<section class="mg"><div class="mh"><b>自訂主題</b></div><div class="pg">${state.custom.map(k=>`<button class="pk on" data-c="${esc(k)}" title="點一下移除"><i aria-hidden="true"></i><span>${esc(k)}</span></button>`).join("")}</div></section>`:"");
@@ -735,8 +738,8 @@ try{if(localStorage.getItem("bb_hdr")==="1")document.querySelector("header").cla
   f=()=>{const d=h.classList.contains("dk"); b.textContent=d?"☀️ 淺色":"🌙 深色"; m.content=d?"#331626":"#ffdfea";};
   b.onclick=()=>{h.classList.toggle("dk"); try{localStorage.setItem("bb_theme",h.classList.contains("dk")?"dark":"light")}catch(e){} f();}; f();}
 readHash();
-Promise.all([fetch("data.json?v="+Date.now()).then(r=>r.json()), fetch("feed.json?v="+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null)]).then(([d,f])=>{D=d; FEED=f; if(!state.sel) state.sel=D.panels.map(s=>s.id); render();
-  fetch("abstracts.json?v="+Date.now()).then(r=>r.ok?r.json():null).then(a=>{ if(a){ AB=a; render(); } }).catch(()=>{});}).catch(()=>{document.getElementById("grid").innerHTML='<div class="empty">資料載入失敗，請重新整理。</div>';});
+Promise.all([fetch("data.json").then(r=>r.json()), fetch("feed.json").then(r=>r.ok?r.json():null).catch(()=>null)]).then(([d,f])=>{D=d; FEED=f; if(!state.sel) state.sel=D.panels.map(s=>s.id); render();
+  }).catch(()=>{document.getElementById("grid").innerHTML='<div class="empty">資料載入失敗，請重新整理。</div>';});
 </script>
 <!-- 重新整理按鈕：只在「加到主畫面」打開時出現（瀏覽器有自己的重新整理；在整合入口頁 iframe 中也不顯示） -->
 <style>
@@ -758,8 +761,8 @@ Promise.all([fetch("data.json?v="+Date.now()).then(r=>r.json()), fetch("feed.jso
   const b=document.getElementById("pwaReload");
   let framed=true; try{framed=window.self!==window.top}catch(e){}
   const standalone=window.navigator.standalone===true||(window.matchMedia&&matchMedia("(display-mode: standalone)").matches);
-  if(b&&standalone&&!framed){b.classList.add("show");const sh=document.getElementById("pwaShare"); if(sh) sh.classList.add("show");b.addEventListener("click",()=>{b.classList.add("spin");location.reload()})}
+  if(b&&standalone&&!framed){b.classList.add("show");const sh=document.getElementById("pwaShare"); if(sh) sh.classList.add("show");b.addEventListener("click",()=>{b.classList.add("spin");window.hardReload?hardReload():location.reload()})}
 }
 </script>
-</body>
+<script>document.addEventListener("click",e=>{const a=e.target.closest(".big a,.tch a");if(a)a.classList.add("go")});addEventListener("pageshow",()=>document.querySelectorAll("a.go").forEach(a=>a.classList.remove("go")))</script><script src="nowrap.js?v=1"></script><script src="reload.js?v=1"></script></body>
 </html>
