@@ -292,6 +292,7 @@ html:not(.dk) .panel{box-shadow:0 2px 10px -6px rgba(150,60,110,.25)}
 .pk:focus-visible,.ma:focus-visible{outline:2px solid var(--gc,var(--acc));outline-offset:1px}
 @media (min-width:701px) and (max-width:1099px){header.open #chips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:start}.mt{grid-column:1/-1}.mg{padding:8px 6px 8px 8px}.pk{font-size:12.5px;padding:4px 5px;gap:5px}.pg{gap:3px 4px}.mg:only-child{grid-column:1/-1}.mg:only-child .pg{grid-template-columns:repeat(4,minmax(0,1fr))}.mg:only-child .pk{font-size:13.5px}}
 @media (min-width:1100px){.mg{padding:8px 6px 8px 8px}.pg{gap:3px 4px}.pk{font-size:13px;min-height:32px;padding:4px 5px;gap:6px}}
+#tch b{white-space:nowrap}@media(max-width:520px){#tch a{padding-left:8px;padding-right:8px}#tch b{font-size:14px}}
 </style>
 <script>try{if(localStorage.getItem("bb_theme")==="dark")document.documentElement.classList.add("dk")}catch(e){}</script>
 <script data-goatcounter="https://cxrfile2.goatcounter.com/count" data-goatcounter-settings='{"allow_frame":true}' async src="//gc.zgo.at/count.js"></script>
@@ -610,7 +611,7 @@ function linksHTML(s){
   const w = state.win ? `近 ${state.win} 天` : "不限期間";
   return `<div class="live">
     ${NHI[s.id]?`<a class="btn" href="nhi.html${NHI[s.id][0]?"#"+NHI[s.id][0]:""}"><b>健保給付規定 →</b><span>${NHI[s.id][1]} · 條文與近一年異動</span></a>`:""}
-    ${({screen:1,us:1,mri:1})[s.id]?`<a class="btn" href="teach/${s.id==="screen"?"mammo":s.id}.html?v=18"><b>${({screen:"Mammo 教學",us:"乳房超音波教學",mri:"乳房 MRI 教學"})[s.id]} →</b><span>resident、fellow、年輕 VS</span></a>`:""}
+    ${s.id==="cem"?`<a class="btn" href="teach/mammo.html?v=18#cem"><b>Mammo 教學：CEM →</b><span>resident、fellow、年輕 VS</span></a>`:""}${({screen:1,us:1,mri:1})[s.id]?`<a class="btn" href="teach/${s.id==="screen"?"mammo":s.id}.html?v=18"><b>${({screen:"Mammo 教學",us:"乳房超音波教學",mri:"乳房 MRI 教學"})[s.id]} →</b><span>resident、fellow、年輕 VS</span></a>`:""}
     <a class="btn" href="${latest}" target="_blank" rel="noopener"><b>PubMed：最新期刊文章 →</b><span>${w} · 專科期刊 + 乳房與腫瘤綜合期刊</span></a>
     <a class="btn" href="${guide}" target="_blank" rel="noopener"><b>PubMed：新指引 / 共識 / RADS →</b><span>${w} · 不限期刊</span></a>
     <a class="btn" href="${rev}" target="_blank" rel="noopener"><b>PubMed：最新 review →</b><span>${w}</span></a>
