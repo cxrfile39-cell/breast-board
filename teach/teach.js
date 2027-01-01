@@ -3,7 +3,7 @@
 const $=s=>document.querySelector(s),E=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const LS={get(k,d){try{return localStorage.getItem(k)??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
 const order=[];const num=k=>{let i=order.indexOf(k);if(i<0){order.push(k);i=order.length-1}return i+1};
-const cite=h=>String(h).replace(/\s*\[\[([^\]]+)\]\]/g,(m,s)=>{const a=s.trim().split(/\s+/);return"<sup>"+a.filter(k=>k!=="x").map(k=>{if(!REFS[k]){console.error("missing ref",k)}return`<a href="#r-${k}" title="${E(REFS[k]?.t||k)}">${num(k)}</a>`}).join(",")+"</sup>"+(a.includes("x")?'<sup class="x" title="編者整理，無直接文獻">編</sup>':"")});
+const cite=h=>String(h).replace(/\s*\[\[([^\]]+)\]\]/g,(m,s)=>{const a=s.trim().split(/\s+/);return"<sup>"+a.filter(k=>k!=="x").map(k=>{if(!REFS[k]){console.error("missing ref",k)}return`<button type="button" class="rf" data-r="${k}" aria-label="文獻 ${num(k)}">${num(k)}</button>`}).join(",")+"</sup>"+(a.includes("x")?'<sup class="x" title="編者整理，無直接文獻">編</sup>':"")});
 const LV={f:"Fellow 進階",v:"年輕 VS 臨床決策"};
 const block=b=>{ if(typeof b==="string")return cite(b);
  if(b.f||b.v){const k=b.f?"f":"v";return`<div class="L ${k}"><em>${LV[k]}</em>${cite(b[k])}</div>`}
@@ -25,8 +25,8 @@ const shut=f=>{if(pop.hidden)return;pop.hidden=true;if(f)from?.focus({preventScr
 const open=(el,h)=>{from=el;pop.innerHTML=`<div>${h}</div><button type="button" class="btn">關閉</button>`;pop.hidden=false;pop.scrollTop=0;
  if(innerWidth>700){const r=el.getBoundingClientRect(),w=pop.offsetWidth,t=pop.offsetHeight;pop.style.left=Math.max(12,Math.min(r.left-20,innerWidth-w-12))+"px";pop.style.top=(r.bottom+t+14<innerHeight?r.bottom+8:Math.max(12,r.top-t-8))+"px"}else pop.style.left=pop.style.top="";
  pop.querySelector("button").focus({preventScroll:true})};
-addEventListener("click",e=>{const a=e.target.closest('sup a[href^="#r-"]'),x=e.target.closest("sup.x");
- if(a){e.preventDefault();if(from===a)return shut();const s=a.closest("sup");open(a,[...s.querySelectorAll("a")].map(l=>{const k=l.getAttribute("href").slice(3),r=REFS[k];return`<p><b>${l.textContent}</b> ${E(r.t)}<br><span>${E(r.s)}${r.lv?`（${r.lv}）`:""}</span><br><a href="${r.u||"https://pubmed.ncbi.nlm.nih.gov/"+k+"/"}" target="_blank" rel="noopener">${r.u?"開啟原文網站":"開啟 PubMed"} ↗</a></p>`}).join(""))}
+addEventListener("click",e=>{const a=e.target.closest("button.rf"),x=e.target.closest("sup.x");
+ if(a){e.preventDefault();if(from===a)return shut();const s=a.closest("sup");open(a,[...s.querySelectorAll(".rf")].map(l=>{const k=l.dataset.r,r=REFS[k];return`<p><b>${l.textContent}</b> ${E(r.t)}<br><span>${E(r.s)}${r.lv?`（${r.lv}）`:""}</span><br><a href="${r.u||"https://pubmed.ncbi.nlm.nih.gov/"+k+"/"}" target="_blank" rel="noopener">${r.u?"開啟原文網站":"開啟 PubMed"} ↗</a></p>`}).join(""))}
  else if(x)open(x,"<p><b>編</b> 編者整理的操作經驗或說明，沒有直接文獻。</p>");
  else if(!pop.hidden&&(e.target.closest("#cp button")||!e.target.closest("#cp")))shut(!!e.target.closest("#cp button"))});
 addEventListener("keydown",e=>{if(e.key==="Escape")shut(1)});if(innerWidth>700)addEventListener("scroll",()=>shut(),{passive:true});
