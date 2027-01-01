@@ -17,7 +17,7 @@ const PAGE={mod:"mr",ch:[
 {f:`<p>也有學者不建議限制檢查時間：排程會變難，而且診斷表現的好處不確定。各院要有一致做法。 [[31004391]]</p>`},
 {v:`<p>懷孕：gadolinium 會通過胎盤，不做常規顯影。 [[33062467]] 英國皇家婦產科學院（RCOG）認為，不顯影與擴散加權 MRI 是安全的；顯影劑只在利益明顯大於風險時使用。 [[40855616]]</p>`}]},
 {id:"prot",t:"協定：最少要有什麼",b:[
-`<p class="mp"><b>MRI 原理：</b><a href="https://cxrfile39-cell.github.io/mri-board/#contrast" target="_blank" rel="noopener">TR、TE、TI 與影像對比 ↗</a><a href="https://cxrfile39-cell.github.io/mri-board/#fat" target="_blank" rel="noopener">脂肪抑制與 Dixon ↗</a><a href="https://cxrfile39-cell.github.io/mri-board/#tradeoff" target="_blank" rel="noopener">訊雜比、解析度與時間 ↗</a></p>`,
+`<p class="mp"><b>MRI 原理：</b><a href="../../mri-board/?from=breastmri_prot#contrast">TR、TE、TI 與影像對比</a><a href="../../mri-board/?from=breastmri_prot#fat">脂肪抑制與 Dixon</a><a href="../../mri-board/?from=breastmri_prot#tradeoff">訊雜比、解析度與時間</a></p>`,
 {th:["序列","最低要求","回答什麼問題"],tr:[
 ["T2-weighted","有無 fat suppression 都可以 [[42301480]]","囊腫、水腫、黏液、淋巴結 [[x]]"],
 ["T1 顯影前","平面解析度與切厚都 ≤1 mm [[42301480]]","出血、脂肪、相減（subtraction）的基準 [[x]]"],
@@ -27,7 +27,7 @@ const PAGE={mod:"mr",ch:[
 {f:`<p>各文件的解析度標準不同。Kaiser score 的作者認為平面解析度比切厚重要，切厚約 2 mm、不超過 3 mm；2026 年歐洲術前共識要求三個方向都 ≤1 mm。 [[29616496 42301480]]</p><p>Ultrafast MRI 在注射後第一分鐘內連續取像，抓 wash-in。癌症常比 BPE 更早亮，可減少把 BPE 當成病灶。 [[40278321 31004391]]</p>`},
 {v:`<p><b>縮短協定（abbreviated MRI）</b>：DENSE 的讀片研究中，和完整協定相比，敏感度 84.3% 對 85.9%，特異度 73.9% 對 75.8%，讀片時間幾乎減半。 [[40392091]] 這是篩檢的證據，不要直接套到診斷性檢查。[[x]]</p>`}]},
 {id:"art",t:"先檢查影像品質",b:[
-`<p class="mp"><b>MRI 原理：</b><a href="https://cxrfile39-cell.github.io/mri-board/#artifact" target="_blank" rel="noopener">假影與改善方法 ↗</a><a href="https://cxrfile39-cell.github.io/mri-board/#fat" target="_blank" rel="noopener">脂肪抑制與 Dixon ↗</a></p>`,
+`<p class="mp"><b>MRI 原理：</b><a href="../../mri-board/?from=breastmri_art#artifact">假影與改善方法</a><a href="../../mri-board/?from=breastmri_art#fat">脂肪抑制與 Dixon</a></p>`,
 `<p>開始找病灶前，先花 30 秒確認這份影像能不能判讀。[[x]]</p>`,
 {th:["問題","怎麼發現","怎麼辦"],tr:[
 ["沒打到顯影劑，或時間不對","心臟與血管沒有亮","確認注射，必要時重做 [[18180224 x]]"],
@@ -65,7 +65,7 @@ const PAGE={mod:"mr",ch:[
 {f:`<p>NME 的曲線幫助有限：非侵襲癌常是 persistent，小範圍也難放 ROI。 [[36801992]] 一篇 129 個病灶的多變項分析中，只有 segmental 分布與擴散受限和惡性有關。 [[30673299]]</p>`},
 {v:`<p>Segmental 分布，或 clustered ring，直接安排切片。單純 linear、homogeneous 的 PPV 低，但仍要對照乳房攝影有沒有鈣化。 [[36801992 x]]</p>`}]},
 {id:"t2",t:"T2 與 DWI：怎麼用，怎麼不被騙",b:[
-`<p class="mp"><b>MRI 原理：</b><a href="https://cxrfile39-cell.github.io/mri-board/#relax" target="_blank" rel="noopener">T1 與 T2 弛緩 ↗</a><a href="https://cxrfile39-cell.github.io/mri-board/#diffusion" target="_blank" rel="noopener">DWI 與 ADC ↗</a></p>`,
+`<p class="mp"><b>MRI 原理：</b><a href="../../mri-board/?from=breastmri_t2#relax">T1 與 T2 弛緩</a><a href="../../mri-board/?from=breastmri_t2#diffusion">DWI 與 ADC</a></p>`,
 {th:["T2 表現","想到什麼"],tr:[["很亮、不顯影或薄壁顯影","囊腫 [[20868895]]"],["很亮、會顯影","黏液樣（myxoid）fibroadenoma、淋巴結；也要想到 mucinous carcinoma [[29616496 x]]"],["病灶周圍或胸肌前水腫","支持惡性；先排除剛做過切片或手術 [[25336185]]"]]},
 {lab:"dwi"},
 {th:["擴散程度","ADC（×10⁻³ mm²/s）"],tr:[["Very low","≤0.9"],["Low","0.9–1.3"],["Intermediate","1.3–1.7"],["High：正常腺體","1.7–2.1"],["Very high","＞2.1"]]},
