@@ -109,4 +109,85 @@ function mr(cv,o){
  g.putImageData(im,0,0)}
 function curveSVG(cu,bp,t){const X=m=>44+m*42,Y=v=>150-v*.78,pt=c=>c.map((v,i)=>`${X(i)},${Y(v)}`).join(" ");
  return`<svg class="dg" viewBox="0 0 316 186" role="img" aria-label="訊號強度時間曲線"><rect x="${X(0)}" y="14" width="84" height="136" fill="var(--soft)"/><text x="${X(1)}" y="28" text-anchor="middle">early</text><text x="${X(4)}" y="28" text-anchor="middle">delayed</text><path d="M44 14V150H300" fill="none" stroke="var(--mut)"/><polyline points="${pt(BPE[bp])}" fill="none" stroke="var(--mut)" stroke-width="1.6" stroke-dasharray="5 4"/><polyline points="${pt(CURVE[cu])}" fill="none" stroke="var(--acc)" stroke-width="2.6"/><line x1="${X(t)}" x2="${X(t)}" y1="34" y2="150" stroke="var(--ink)"/>${[0,1,2,3,4,5,6].map(i=>`<text x="${X(i)}" y="167" text-anchor="middle">${i}</text>`).join("")}<text x="300" y="183" text-anchor="end">注射後分鐘</text><text x="38" y="${Y(100)+4}" text-anchor="end">100%</text></svg>`}
-return{us,mr,curveSVG}})();
+/* ---------- 乳房攝影：胸壁在左，右側為乳頭 ---------- */
+const MA={cc:{nx:218,ny:180},mlo:{nx:224,ny:232},ml:{nx:220,ny:225}};
+/* 各投照的乳房右緣 x（<0 代表不在乳房內） */
+const edge=(v,y)=>{if(v==="cc"){const u=(y-180)/168;return Math.abs(u)<1?214*Math.pow(1-u*u,.5):-1}
+ const c=v==="mlo"?232:225,w=v==="mlo"?219:215;if(y>c){const u=(y-c)/118;return u<1?w*Math.pow(1-u*u,.5):(y<c+124?6:-1)}const k=y/c;return(v==="mlo"?104:58)+(w-(v==="mlo"?104:58))*Math.pow(Math.sin(k*1.5708),1.35)};
+const AMT={a:.07,b:.34,c:.66,d:.93};
+function mgField(o){ /* 回傳亮度陣列與工具 */
+ const W=o.W,H=o.H,B=new Float32Array(W*H),n1=field(o.seed),n2=field(o.seed+4,32),n3=field(o.seed+9,40),A=MA[o.view],amt=AMT[o.dens],R=rng(o.seed+50);
+ const L=5,lay=[];for(let i=0;i<L;i++)lay.push(field(o.seed*3+11*i+1,28));
+ const pl=o.pec===undefined?252:o.pec; /* 胸大肌下緣高度 */
+ const ten=(f,x,y)=>{const dx=A.nx+16-x,dy=y-A.ny,r=Math.sqrt(dx*dx+dy*dy),t=Math.atan2(dy,dx+8);return f(r*.032+3,t*7+9)*.55+f(x*.043+5,y*.05+2)*.3+f(x*.11,y*.12)*.15};
+ for(let y=0;y<H;y++){const e=edge(o.view,y);if(e<0)continue;const px=o.view==="cc"?-1:(1-y/pl)*(o.view==="mlo"?112:52)*(1+.10*Math.sin(Math.min(1,y/pl)*3.14));
+  for(let x=0;x<e+1&&x<W;x++){
+   const dv=o.view==="cc"?168-Math.abs(y-180):(y>A.ny?118-(y-A.ny):999),d=Math.min(e-x,dv*.9+4),th=ss(-2,34,d);
+   const cx=o.view==="cc"?104:o.view==="mlo"?112:108,cy=o.view==="cc"?172:o.view==="mlo"?182:184,rx=o.view==="cc"?106:100,ry=o.view==="cc"?118:112;
+   const q=Math.hypot((x-cx)/rx,(y-cy)/ry)+.5*(n1(x*.03,y*.03)-.5),reg=(1-ss(.62,1.1,q))*ss(5,24,d);
+   let T;if(o.slice===undefined){let s=0;for(let i=0;i<L;i++)s+=ten(lay[i],x,y);T=(s/L-.5)*2.1+.5}else{const k=ten(lay[o.slice],x,y),m=n1(x*.022+4,y*.022+1);T=((k*.68+m*.32)-.5)*1.5+.47}
+   const g=ss(1-amt-.2,1-amt+.28,T);
+   let v=.20+.05*n1(x*.05,y*.05);
+   /* Cooper's ligament：脂肪裡的細線 */
+   const ux=A.nx+30-x,uy=y-A.ny+9*(n1(x*.025,y*.02+9)-.5),ur=Math.sqrt(ux*ux+uy*uy),ut=Math.atan2(uy,ux)*1.9,rd=n3(ur*.016+2,ut*13+20),rd2=n2(ur*.03+6,ut*24+12),arc=1-Math.abs(2*n2(d*.07+2,y*.018+x*.006)-1);v+=.17*ss(.52,1,rd)*(.45+.8*n1(x*.04+5,y*.04))+.09*ss(.55,1,rd2)+.05*Math.pow(arc,12)*(1-reg*.6);
+   v+=reg*g*(.34+.16*(o.dens==="d"?1:.7)+.10*(T-.5));
+   if(px>0&&x<px){const m=ss(0,5,px-x);v=v*(1-m)+m*(.50+.06*n1(x*.05+y*.03,y*.02)+.05*(1-x/120))}
+   v*=th*.93+.07;if(d<3.4&&d>.2)v=Math.max(v,.235);
+   B[y*W+x]=v}}
+ const inB=(x,y)=>x>=0&&x<W&&y>=0&&y<H&&B[(y|0)*W+(x|0)]>0;
+ const spot=(x,y,r,a,hx=1)=>{const k=Math.ceil(r*2.2);for(let j=-k;j<=k;j++)for(let i=-k;i<=k;i++){const X=Math.round(x)+i,Y=Math.round(y)+j;if(X<0||Y<0||X>=W||Y>=H)continue;const d=Math.hypot((X-x)/r,(Y-y)/(r*hx));B[Y*W+X]+=a*(1-ss(.55,1.35,d))}};
+ const line=(p,w,a)=>{for(let i=1;i<p.length;i++){const[x0,y0]=p[i-1],[x1,y1]=p[i],n=Math.ceil(Math.hypot(x1-x0,y1-y0)/(w*.7));for(let k=0;k<n;k++)spot(x0+(x1-x0)*k/n,y0+(y1-y0)*k/n,w,a)}};
+ /* 乳頭 */
+ if(o.nip!==false)for(let y=-9;y<=9;y++)for(let x=-4;x<=13;x++){const d=Math.hypot((x-1)/12,y/8.5);if(d<1){const q=(A.ny+y)*W+A.nx+x-5;B[q]=Math.max(B[q],.30+.16*(1-d))}}
+ else for(let y=-10;y<=10;y++)for(let x=-10;x<=10;x++){const d=Math.hypot(x/9,y/9);if(d<1)B[(A.ny+4+y)*W+A.nx-34+x]+=.16*(1-ss(.7,1,d))}
+ /* 血管 */
+ const vs=(y0,am)=>{const p=[];for(let x=4;x<150;x+=3)p.push([x,y0+am*Math.sin(x*.035)+x*.12]);return p};
+ if(o.view==="cc")line(vs(258,7),1.3,.035);else line(vs(262,5),1.3,.035);
+ return{B,W,H,spot,line,inB,R,n1,n2,A}}
+function mgOut(cv,F,o){const{B,W,H}=F,R=rng(o.seed+5),g=cv.getContext("2d");cv.width=W;cv.height=H;const im=g.createImageData(W,H);
+ for(let y=0;y<H;y++)for(let x=0;x<W;x++){const q=y*W+x,p=(y*W+(o.flip?W-1-x:x))*4;let v=B[q];if(v>0){v+=(R()-.5)*.035;v=cl((v-.10)/.86,0,1);v=255*Math.pow(v,.86)}im.data[p]=im.data[p+1]=im.data[p+2]=v;im.data[p+3]=255}
+ g.putImageData(im,0,0);
+ if(o.tag){g.font="600 15px sans-serif";g.fillStyle="#fff";g.textAlign=o.flip?"left":"right";g.fillText(o.tag,o.flip?8:W-8,20)}
+ if(o.mark){g.strokeStyle="#ffd34d";g.lineWidth=2;for(const[x,y,r]of o.mark){g.beginPath();g.arc(o.flip?W-1-x:x,y,r,0,7);g.stroke()}}
+ if(o.seg){g.strokeStyle="#ffd34d";g.fillStyle="#ffd34d";g.lineWidth=1.6;g.setLineDash([6,4]);for(const[x0,y0,x1,y1]of o.seg){g.beginPath();g.moveTo(o.flip?W-1-x0:x0,y0);g.lineTo(o.flip?W-1-x1:x1,y1);g.stroke()}g.setLineDash([])}}
+function mg(cv,o){o=Object.assign({W:300,H:360,view:"cc",dens:"b",seed:5,find:[]},o);const F=mgField(o),{B,W,H,spot,line,R,n2}=F;
+ for(const f of o.find){
+  if(f.k==="mass"){const sf=shapeFn({cx:f.x,cy:f.y,a:f.a||15,b:f.b||f.a||12,shape:f.shape||"oval",margin:"circumscribed"}),a=f.a||15,soft=f.margin==="indistinct"?.55:f.margin==="obscured"?.1:.07,den={high:.42,equal:.24,low:.12,fat:-.13}[f.den||"equal"];
+   for(let y=f.y-a*2.6|0;y<f.y+a*2.6;y++)for(let x=Math.max(0,f.x-a*2.6|0);x<f.x+a*2.6&&x<W;x++){const q=y*W+x;if(!(B[q]>0))continue;let d=sf(x,y),w=1-ss(1-soft,1+soft,d);if(f.margin==="obscured")w*=1-.8*ss(.0,.75,(x-f.x)/a*.8+.45*(n2(x*.09,y*.09)-.5)+.1);
+     const hump=Math.sqrt(Math.max(0,1-d*d*.55));if(f.den==="fat"){B[q]+=w*(.02+(.16-B[q])*.75);if(Math.abs(d-1)<.1)B[q]+=.13}else B[q]=Math.max(B[q],B[q]*(1-w*.55)+w*(.22+den)*(.62+.5*hump)+w*.05*(n2(x*.13,y*.13)-.5))}
+   if(f.margin==="spiculated")for(let i=0;i<26;i++){const t=i/26*6.283+R()*.26,r0=a*.7,r1=a*(1.55+R()*1.5),p=[];for(let k=0;k<=6;k++){const r=r0+(r1-r0)*k/6;p.push([f.x+r*Math.cos(t+.05*k*(R()-.5)),f.y+r*Math.sin(t+.03*k)*.95])}for(let k=1;k<p.length;k++)line([p[k-1],p[k]],1.15-.09*k,.075-.009*k)}
+   if(f.node){for(let y=-9;y<9;y++)for(let x=-9;x<9;x++){const d=Math.hypot((x-3)/(a*.42),y/(a*.4));if(d<1){const q=(f.y+y)*W+f.x+x+1|0;B[q]-=.24*(1-ss(.6,1,d))}}}}
+  if(f.k==="ad"){const C=new Float32Array(B),r0=f.r||40;for(let y=-r0;y<r0;y++)for(let x=-r0;x<r0;x++){const r=Math.hypot(x,y),X=f.x+x,Y=f.y+y;if(r>=r0||X<0||X>=W||Y<0||Y>=H||!(C[Y*W+X]>0))continue;const w=1-ss(r0*.45,r0,r),t=Math.atan2(y,x),k=Math.abs(((t/6.283*13+.17*Math.sin(t*3)+r*.006+20)%1)-.5),li=Math.exp(-k*k*210*(.25+r/22));B[Y*W+X]=C[Y*W+X]*(1-w*.38)+w*(.155+.30*li*(1-.35*r/r0))-(f.lucent&&r<7?.10*(1-r/7):0)+(f.lucent?0:.16*(1-ss(0,8,r)))}}
+  if(f.k==="asym"){const a=f.a||24;for(let y=f.y-a*2|0;y<f.y+a*2;y++)for(let x=Math.max(0,f.x-a*2|0);x<f.x+a*2&&x<W;x++){const q=y*W+x;if(!(B[q]>0))continue;const d=Math.hypot((x-f.x)/a,(y-f.y)/(f.b||a*.75))+.8*(n2(x*.07,y*.07)-.5),w=1-ss(.45,1.15,d);B[q]+=w*(f.amp||.21)*(.55+.8*n2(x*.16+3,y*.16))}}
+  if(f.k==="calc"){const n=f.n||14;for(let i=0;i<n;i++){let x,y;const u=R(),v=R();
+    if(f.dist==="linear"){x=f.x+(u-.5)*58;y=f.y+(u-.5)*-16+(v-.5)*3}
+    else if(f.dist==="segmental"){const r=18+u*92,t=(v-.5)*.5+(f.ang||.25);x=F.A.nx-14-r*Math.cos(t);y=F.A.ny-r*Math.sin(t)}
+    else if(f.dist==="regional"){const r=Math.sqrt(u)*46,t=v*6.283;x=f.x+r*Math.cos(t)*1.1;y=f.y+r*Math.sin(t)}
+    else if(f.dist==="diffuse"){x=20+u*170;y=70+v*215}
+    else{const r=Math.sqrt(u)*9,t=v*6.283;x=f.x+r*Math.cos(t);y=f.y+r*Math.sin(t)}
+    if(F.inB(x,y))spot(x,y,f.r||.85,f.amp||.34*(.7+.6*R()))}}
+  if(f.k==="vasc"){for(const s of[-2.4,2.4])for(let x=8;x<135;x+=1.6){if(R()<.3)continue;const y=f.y+7*Math.sin(x*.035)+x*.12;spot(x,y+s,.8,.28)}}
+  if(f.k==="pop")for(let i=0;i<16;i++){const t=R()*6.283,r=Math.sqrt(R())*(f.a||10);spot(f.x+r*Math.cos(t),f.y+r*Math.sin(t),2.2+R()*2,.42)}
+  if(f.k==="clip")spot(f.x,f.y,2,1.2)}
+ if(o.fold)for(let y=40;y<180;y++){const x=Math.round(96+30*Math.sin(y*.02));for(let k=0;k<7;k++)B[y*W+x+k]+=k<5?.16:-.05}
+ mgOut(cv,F,o)}
+/* 鈣化放大攝影：視野約 30 mm */
+function mag(cv,o){o=Object.assign({W:300,H:300,type:"fine",dist:"grouped",seed:3,ml:false},o);const{W,H}=o,B=new Float32Array(W*H),n1=field(o.seed),n2=field(o.seed+2),R=rng(o.seed+20);
+ for(let y=0;y<H;y++)for(let x=0;x<W;x++)B[y*W+x]=.27+.17*n1(x*.014+y*.006,y*.016)+.07*n2(x*.04,y*.045)+.07*n1(x*.008+y*.02+3,y*.05-x*.03+9);
+ const spot=(x,y,rx,a,ry=rx,rot=0,sh=.3)=>{const k=Math.ceil(Math.max(rx,ry)*1.8+1),c=Math.cos(rot),s=Math.sin(rot);for(let j=-k;j<=k;j++)for(let i=-k;i<=k;i++){const X=Math.round(x)+i,Y=Math.round(y)+j;if(X<0||Y<0||X>=W||Y>=H)continue;const u=((X-x)*c+(Y-y)*s)/rx,v=(-(X-x)*s+(Y-y)*c)/ry,d=Math.sqrt(u*u+v*v);const w=1-ss(1-sh,1+sh,d),q=Y*W+X;B[q]=Math.max(B[q],B[q]*(1-w)+w*(B[q]+a))}};
+ const pos=()=>{const u=R(),v=R();if(o.dist==="linear")return[40+u*220,205-u*110+(v-.5)*14];if(o.dist==="segmental"){const r=30+u*225,t=.72+(v-.5)*.62;return[286-r*Math.cos(t)*1.05,278-r*Math.sin(t)]}if(o.dist==="regional"||o.dist==="diffuse")return[14+u*272,14+v*272];const r=Math.sqrt(u)*58,t=v*6.283;return[150+r*Math.cos(t),150+r*Math.sin(t)]};
+ const spread=o.dist==="grouped"?1:1.35,N=n=>Math.round(n*spread);
+ if(o.type==="amorphous")for(let i=0;i<N(36);i++){const[x,y]=pos();spot(x,y,2.2+R()*1.6,.085+.05*R(),2+R(),R()*3,.9)}
+ if(o.type==="coarse")for(let i=0;i<N(13);i++){const[x,y]=pos();for(let k=0;k<4;k++)spot(x+(R()-.5)*6,y+(R()-.5)*6,2.4+R()*2.4,.42,1.8+R()*2,R()*3)}
+ if(o.type==="fine")for(let i=0;i<N(30);i++){const[x,y]=pos(),b=.22+R()*.4;for(let k=0;k<2;k++)spot(x+(R()-.5)*2.6,y+(R()-.5)*2.6,.9+R()*1.7,b,.7+R(),R()*3)}
+ if(o.type==="linear")for(let i=0;i<N(13);i++){let[x,y]=pos(),t=o.dist==="linear"?-.46+(R()-.5)*.5:.75+(R()-.5)*.9;const br=(x,y,t,n,w)=>{for(let k=0;k<n;k++){if(R()>.13)spot(x,y,w*(.75+R()*.6),.5,w*.9,t);x+=Math.cos(t)*1.9;y+=Math.sin(t)*1.9;t+=(R()-.5)*.28;if(k===(n>>1)&&n>8&&R()>.35)br(x,y,t+.75,n>>1,w*.85)}};br(x,y,t,6+R()*11|0,1.5)}
+ if(o.type==="round")for(let i=0;i<N(15);i++){const[x,y]=pos(),r=1.6+R()*1.5;spot(x,y,r,.5,r,0,.2)}
+ if(o.type==="rod")for(let i=0;i<7;i++){let x=18+R()*200,y=20+i*40,t=.32+(R()-.5)*.2;const n=10+R()*16|0;for(let k=0;k<n;k++){spot(x,y,4.6,.56,4.2,t,.18);x+=Math.cos(t)*3.4;y+=Math.sin(t)*3.4;t+=(R()-.5)*.04}}
+ if(o.type==="pop")for(let i=0;i<30;i++){const t=R()*6.283,r=Math.sqrt(R())*44;spot(150+r*Math.cos(t),150+r*Math.sin(t)*.85,6+R()*8,.5,5+R()*7,R()*3,.2)}
+ if(o.type==="rim")for(const[x,y,r]of[[118,132,40],[206,206,20]])for(let j=-r-4;j<r+4;j++)for(let i=-r-4;i<r+4;i++){const d=Math.hypot(i,j),q=(y+j)*W+x+i;if(d<r-2)B[q]=B[q]*.45+.06;else if(d<r+1.5)B[q]+=.42}
+ if(o.type==="skin")for(let i=0;i<8;i++){const x=110+R()*90,y=105+R()*90,r=4.6+R()*1.6;for(let j=-8;j<=8;j++)for(let k=-8;k<=8;k++){const d=Math.hypot(k,j)/r,X=x+k|0,Y=y+j|0;if(d<1.15)B[Y*W+X]+=d<.5?.08:.38*(1-ss(.95,1.15,d))}}
+ if(o.type==="vasc")for(const s of[-9,9])for(let x=6;x<294;x+=2.2){if(n2(x*.09+s,3)<.36)continue;spot(x,150+34*Math.sin(x*.014)+s,1.7,.42,1.5,0)}
+ if(o.type==="layer")for(let i=0;i<13;i++){const r=Math.sqrt(R())*64,t=R()*6.283,x=150+r*Math.cos(t),y=150+r*Math.sin(t),w=4.5+R()*3.5;if(!o.ml)spot(x,y,w,.13,w*.9,0,.85);else for(let k=-w;k<=w;k+=.8){const dy=2.6*(1-(k/w)*(k/w));for(let j=0;j<dy;j+=.7)spot(x+k,y+j,.9,.5)}}
+ const g=cv.getContext("2d"),im=g.createImageData(W,H);cv.width=W;cv.height=H;for(let q=0;q<W*H;q++){const v=255*Math.pow(cl((B[q]-.12+(R()-.5)*.04)/.86,0,1),.88);im.data[q*4]=im.data[q*4+1]=im.data[q*4+2]=v;im.data[q*4+3]=255}g.putImageData(im,0,0);
+ if(o.bar!==false){g.strokeStyle=g.fillStyle="#fff";g.lineWidth=2;g.beginPath();g.moveTo(190,287);g.lineTo(290,287);g.stroke();g.font="600 13px sans-serif";g.textAlign="right";g.fillText("10 mm",290,281)}}
+return{us,mr,mg,mag,curveSVG}})();

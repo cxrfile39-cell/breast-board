@@ -72,3 +72,5 @@ table.cd,table.cd tbody,table.cd tr,table.cd td{display:block}table.cd thead{dis
 #cp{position:fixed;z-index:20;width:min(440px,calc(100vw - 24px));max-height:60vh;overflow:auto;padding:14px 16px;border:1px solid var(--acc);border-radius:12px;background:var(--panel);box-shadow:0 6px 28px rgb(0 0 0/.28);font-size:15.5px;line-height:1.6}#cp[hidden]{display:none}#cp p{margin:0 0 12px}#cp span{color:var(--mut);font-size:14.5px}#cp a{color:var(--acc);display:inline-block;padding:4px 0}
 .rf{all:unset;color:var(--acc);padding:8px 3px;margin:-8px -1px;cursor:pointer;touch-action:manipulation}.rf:focus-visible{outline:2px solid var(--acc);border-radius:4px}sup.x{padding:8px 3px;margin:-8px -1px;cursor:pointer}
 @media (max-width:700px){#cp{left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));width:auto}}
+
+@media (max-width:600px){.bar>div{flex-wrap:wrap;padding:8px 14px}#jump{order:9;flex:1 0 100%}.bar .sp{flex:1}html{scroll-padding-top:112px}}
