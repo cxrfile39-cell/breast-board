@@ -25,7 +25,7 @@ const PAGE={mod:"mg",terms:{"切面":"slice","密度":"density"},ch:[
 {id:"dens",t:"乳房密度與遮蔽",b:[
 `<p>密度分四級，寫在每一份報告裡。看的是會不會遮住病灶，不是單純的白色百分比：只要有一區夠緻密、能蓋住小腫塊，就算 C。 [[30255244]]</p>`,
 {lab:"dens"},
-{c:"30255244",th:["分級","描述"],tr:[["A","幾乎全是脂肪（almost entirely fatty）"],["B","散在的纖維腺體（scattered areas of fibroglandular density）"],["C","不均勻緻密（heterogeneously dense），可能遮住小腫塊"],["D","極度緻密（extremely dense），敏感度下降"]]},
+{c:"30255244 35258677",th:["Category","Description"],tr:[["A","The breasts are almost entirely fatty."],["B","There are scattered areas of fibroglandular density."],["C","The breasts are heterogeneously dense, which may obscure small masses."],["D","The breasts are extremely dense, which lowers the sensitivity of mammography."]]},
 `<p>敏感度從 A 的 85.7–88.8%，降到 D 的 62.2–68.1%。 [[30255244]]</p>`,
 {f:`<p>緻密乳房本身也是風險因子。大型世代研究中，C、D 級相對於 A、B 級，診斷乳癌的相對風險是 1.80；扣掉遮蔽的影響後仍有 1.73。 [[39098823]]</p>`},
 {v:`<p>極度緻密的女性，歐洲乳房影像學會（European Society of Breast Imaging，EUSOBI）建議提供 MRI 篩檢。超音波可以多找到癌症，但假陽性也會增加。告訴病人時，把好處和假陽性一起講。 [[35258677 x]]</p>`}]},
@@ -162,7 +162,7 @@ pos:{t:"MLO 擺位檢查",d:"取消勾選，看少了什麼。虛線是乳頭水
   if(!s.pec)m.push("胸大肌太短：後方與腋尾部的組織可能沒照到。");if(!s.nip)m.push("乳頭沒在側面：疊在乳房上會像一顆腫塊，也會遮住乳頭後方。");if(!s.flat)m.push("皮膚皺摺：一條亮帶，可能蓋住病灶。");
   return{out:(m.length?"<b class='big bad'>不合格</b>"+m.join("<br>"):"<b class='big ok'>合格</b>胸大肌到達乳頭水平、乳頭在側面、沒有皺摺。")+" [[36230625 41491375]]"}}},
 dens:{t:"同一顆腫塊，不同密度",d:"每張都有一顆 10 mm 左右的腫塊。先自己找，再打開標示。",view:`<canvas></canvas><div class="cap">電腦模擬影像，左側 CC。</div>`,
- ct:u=>u.sel("d","乳房密度",[["a","A：幾乎全是脂肪"],["b","B：散在的纖維腺體"],["c","C：不均勻緻密"],["d","D：極度緻密"]],"b")+u.chk("m","標出腫塊",false),refs:["30255244"],
+ ct:u=>u.sel("d","乳房密度",[["a","A: almost entirely fatty"],["b","B: scattered fibroglandular density"],["c","C: heterogeneously dense"],["d","D: extremely dense"]],"b")+u.chk("m","標出腫塊",false),refs:["30255244"],
  run(el,s){const x=106,y=196;SIM.mg(el.querySelector("canvas"),{tag:"L CC",dens:s.d,seed:5,find:[{k:"mass",x,y,a:9,b:8,margin:"indistinct",den:"equal"}],mark:s.m?[[x,y,17]]:null});
   return{out:({a:"<b class='big ok'>很容易看到</b>脂肪是黑的，腫塊是白的。",b:"<b class='big ok'>大致看得到</b>注意和旁邊的腺體島分開。",c:"<b class='big'>容易被遮住</b>部分區域夠白，足以蓋住小腫塊。",d:"<b class='big bad'>幾乎看不到</b>腫塊和腺體一樣白。這時靠結構改變、鈣化，或其他檢查。"})[s.d]+" [[30255244]]"}}},
 mass:{t:"腫塊模擬器",d:"改變形狀、邊緣與密度，看判斷怎麼變。",view:`<canvas></canvas><div class="cap">電腦模擬影像，左側 CC。</div>`,

@@ -566,7 +566,7 @@ function readHash(){
 }
 
 /* 科別選單：每部分一張卡片，兩欄勾選清單；選單用短名，完整名稱在提示與面板標題。同一部分有兩個以上 par 時加小標 */
-const TEACH=`<a href="teach/mammo.html?v=20"><b>Mammo 教學</b><span>擺位到切片</span></a><a href="teach/us.html?v=20"><b>超音波教學</b><span>調機到切片</span></a><a href="teach/mri.html?v=20"><b>MRI 教學</b><span>協定到處置</span></a>`;
+const TEACH=`<a href="teach/mammo.html?v=21"><b>Mammo 教學</b><span>擺位到切片</span></a><a href="teach/us.html?v=21"><b>超音波教學</b><span>調機到切片</span></a><a href="teach/mri.html?v=21"><b>MRI 教學</b><span>協定到處置</span></a>`;
 const SHORT={bcs:"保留手術",mast:"全切與微創",recon:"整形重建",axilla:"腋下手術",benign:"良性與高風險",risk:"遺傳與預防",periop:"圍術期與水腫",early:"早期總論",dcis:"原位癌 DCIS",hr:"HR+／HER2−",her2:"HER2 陽性",tnbc:"三陰性 TNBC",mbc:"轉移性",path:"病理標記",surv:"追蹤與支持",screen:"篩檢攝影",cem:"對比攝影 CEM",mri:"磁振造影 MRI",us:"超音波",nm:"核醫 PET",ai:"人工智慧 AI",intv:"切片與消融",rtbreast:"乳房放療",rtnodal:"胸壁與淋巴區"};
 const pickBtn = s => {const on=state.sel.includes(s.id); return `<button class="pk${on?' on':''}" data-id="${s.id}" aria-pressed="${on}" title="${esc(s.name)}"><i aria-hidden="true"></i><span>${esc(SHORT[s.id]||s.name)}</span></button>`;};
 /* 目前所在部分：按過大按鈕就記住；否則看已開面板是否都屬於同一部分 */
@@ -611,7 +611,7 @@ function linksHTML(s){
   const w = state.win ? `近 ${state.win} 天` : "不限期間";
   return `<div class="live">
     ${NHI[s.id]?`<a class="btn" href="nhi.html${NHI[s.id][0]?"#"+NHI[s.id][0]:""}"><b>健保給付規定 →</b><span>${NHI[s.id][1]} · 條文與近一年異動</span></a>`:""}
-    ${s.id==="cem"?`<a class="btn" href="teach/mammo.html?v=20#cem"><b>Mammo 教學：CEM →</b><span>resident、fellow、年輕 VS</span></a>`:""}${({screen:1,us:1,mri:1})[s.id]?`<a class="btn" href="teach/${s.id==="screen"?"mammo":s.id}.html?v=20"><b>${({screen:"Mammo 教學",us:"乳房超音波教學",mri:"乳房 MRI 教學"})[s.id]} →</b><span>resident、fellow、年輕 VS</span></a>`:""}
+    ${s.id==="cem"?`<a class="btn" href="teach/mammo.html?v=21#cem"><b>Mammo 教學：CEM →</b><span>resident、fellow、年輕 VS</span></a>`:""}${({screen:1,us:1,mri:1})[s.id]?`<a class="btn" href="teach/${s.id==="screen"?"mammo":s.id}.html?v=21"><b>${({screen:"Mammo 教學",us:"乳房超音波教學",mri:"乳房 MRI 教學"})[s.id]} →</b><span>resident、fellow、年輕 VS</span></a>`:""}
     <a class="btn" href="${latest}" target="_blank" rel="noopener"><b>PubMed：最新期刊文章 →</b><span>${w} · 專科期刊 + 乳房與腫瘤綜合期刊</span></a>
     <a class="btn" href="${guide}" target="_blank" rel="noopener"><b>PubMed：新指引 / 共識 / RADS →</b><span>${w} · 不限期刊</span></a>
     <a class="btn" href="${rev}" target="_blank" rel="noopener"><b>PubMed：最新 review →</b><span>${w}</span></a>
@@ -643,7 +643,7 @@ function render(){
   {const si=document.getElementById("seim"); if(si) si.textContent=`Se ${D.groups.length} · Im ${D.panels.length}`;}
   document.getElementById("sub").textContent = `${D.groups.length} groups · ${D.panels.length} panels · 上次更新 ${D.updated||D.latest} · 下次更新 ${nextRun()}（台北時間）`;
   const part=state.part=curPart();
-  {const t=document.getElementById("tch"); t.hidden=part!=="rad"; t.innerHTML=TEACH; if(part==="rad"&&!window.__tp){ window.__tp=1; ["mammo.html","us.html","mri.html","teach.css","teach.js","terms.js","sim.js","refs.js","us.js","mri.js","mammo.js"].forEach(f=>{const l=document.createElement("link"); l.rel="prefetch"; l.href="teach/"+f+"?v=20"; document.head.append(l);}); }}
+  {const t=document.getElementById("tch"); t.hidden=part!=="rad"; t.innerHTML=TEACH; if(part==="rad"&&!window.__tp){ window.__tp=1; ["mammo.html","us.html","mri.html","teach.css","teach.js","terms.js","sim.js","refs.js","us.js","mri.js","mammo.js"].forEach(f=>{const l=document.createElement("link"); l.rel="prefetch"; l.href="teach/"+f+"?v=21"; document.head.append(l);}); }}
   document.getElementById("parts").innerHTML=[...D.groups.map(([k,l])=>[k,l.split(" ")[0],D.panels.filter(s=>s.grp===k).length]),["all","全部",D.panels.length]].map(([k,l,n])=>`<button class="${k==="all"?"":"g-"+k}${part===k?" on":""}" data-part="${k}" aria-pressed="${part===k}">${esc(l)}<small>${n} 個主題</small></button>`).join("");
   document.getElementById("chips").innerHTML = (part==="all"?`<div class="mt"><span>已開 ${state.sel.length+state.custom.length} 個面板</span><button class="ma" id="selNone">全部清除</button></div>`:"") + D.groups.filter(([k])=>part==="all"||k===part).map(([k,l])=>menuFor(k,l)).join("")
     + (state.custom.length?`<section class="mg"><div class="mh"><b>自訂主題</b></div><div class="pg">${state.custom.map(k=>`<button class="pk on" data-c="${esc(k)}" title="點一下移除"><i aria-hidden="true"></i><span>${esc(k)}</span></button>`).join("")}</div></section>`:"");
