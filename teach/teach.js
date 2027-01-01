@@ -19,6 +19,17 @@ $("#toc").innerHTML=toc+'<b>其他</b><a href="#refs">參考文獻</a>';$("#jump
 $("#jump").onchange=e=>{location.hash="#"+e.target.value};
 const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){const id=e.target.id;document.querySelectorAll("#toc a").forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+id));$("#jump").value=id}})},{rootMargin:"-70px 0px -75% 0px"});document.querySelectorAll("section.ch").forEach(s=>io.observe(s));
 addEventListener("scroll",()=>{if(scrollY<120)document.querySelectorAll("#toc a").forEach((a,i)=>a.classList.toggle("on",!i))},{passive:true});
+/* 點引用編號：在原處跳出文獻，不離開正在讀的位置 */
+const pop=document.createElement("div");pop.id="cp";pop.hidden=true;pop.setAttribute("role","dialog");pop.setAttribute("aria-label","參考文獻");document.body.append(pop);let from=null;
+const shut=f=>{if(pop.hidden)return;pop.hidden=true;if(f)from?.focus({preventScroll:true});from=null};
+const open=(el,h)=>{from=el;pop.innerHTML=`<div>${h}</div><button type="button" class="btn">關閉</button>`;pop.hidden=false;pop.scrollTop=0;
+ if(innerWidth>700){const r=el.getBoundingClientRect(),w=pop.offsetWidth,t=pop.offsetHeight;pop.style.left=Math.max(12,Math.min(r.left-20,innerWidth-w-12))+"px";pop.style.top=(r.bottom+t+14<innerHeight?r.bottom+8:Math.max(12,r.top-t-8))+"px"}else pop.style.left=pop.style.top="";
+ pop.querySelector("button").focus({preventScroll:true})};
+addEventListener("click",e=>{const a=e.target.closest('sup a[href^="#r-"]'),x=e.target.closest("sup.x");
+ if(a){e.preventDefault();if(from===a)return shut();const s=a.closest("sup");open(a,[...s.querySelectorAll("a")].map(l=>{const k=l.getAttribute("href").slice(3),r=REFS[k];return`<p><b>${l.textContent}</b> ${E(r.t)}<br><span>${E(r.s)}${r.lv?`（${r.lv}）`:""}</span><br><a href="${r.u||"https://pubmed.ncbi.nlm.nih.gov/"+k+"/"}" target="_blank" rel="noopener">${r.u?"開啟原文網站":"開啟 PubMed"} ↗</a></p>`}).join(""))}
+ else if(x)open(x,"<p><b>編</b> 編者整理的操作經驗或說明，沒有直接文獻。</p>");
+ else if(!pop.hidden&&(e.target.closest("#cp button")||!e.target.closest("#cp")))shut(!!e.target.closest("#cp button"))});
+addEventListener("keydown",e=>{if(e.key==="Escape")shut(1)});if(innerWidth>700)addEventListener("scroll",()=>shut(),{passive:true});
 /* 程度 */
 const setLv=v=>{document.body.dataset.lv=v;LS.set("bb_tlv",v);document.querySelectorAll("#lv button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===v))};
 $("#lv").innerHTML=[["r","Resident"],["f","Fellow"],["v","年輕 VS"]].map(([k,l])=>`<button type="button" data-v="${k}">${l}</button>`).join("");
