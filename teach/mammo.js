@@ -122,8 +122,8 @@ const PAGE={mod:"mg",terms:{"切面":"slice","密度":"density"},ch:[
 `<p>兩邊的年齡、篩檢間隔和設備都不同，只能參考，不能直接比高低。 [[x]]</p>`,
 {f:`<p>BCSC 的篩檢敏感度 86.9%、特異度 88.9%；診斷性檢查每千次找到 34.7 個癌，PPV2 是 27.5%。 [[27918707 28244803]]</p>`},
 {v:`<p>召回率太低可能是漏看，太高是不敢放。兩個數字要一起看：召回率高、偵測率沒有跟著高，就回頭看自己最常召回什麼，多半是單一投照的不對稱。 [[x]]</p><p>每個月抽時間看自己召回的最後結果，以及漏掉的間隔癌舊片。v2025 也加入 BI-RADS 3 的結果追蹤。 [[42388095 x]]</p>`}]},
-{id:"rep",t:"報告範本",b:[
-`<p>召回後診斷性檢查的寫法。依序寫檢查、密度、主要發現、對照、分類與建議。[[x]]</p>`,
+{id:"rep",en:1,t:"Report template",b:[
+`<p>Diagnostic work-up after screening recall. Report in this order: exam, indication, comparison, density, findings, assessment, recommendation.[[x]]</p>`,
 `<div class="rep">Exam: Diagnostic mammography with DBT, left breast. Spot magnification CC and true lateral views.
 Indication: Recall from screening for calcifications.
 Comparison: Screening mammograms 2024 and 2022.
@@ -134,7 +134,7 @@ Left axilla: no abnormal lymph nodes in the field of view.
 
 Assessment: BI-RADS 4C, high suspicion for malignancy.
 Recommendation: Stereotactic or DBT-guided vacuum-assisted biopsy. Targeted ultrasound to look for an invasive component.</div>`,
-{v:`<p>病灶範圍一定要量。外科決定能不能保乳，看的是範圍，不是「有鈣化」三個字。[[x]]</p>`}]},
+{v:`<p>Always measure the extent of disease. Surgeons decide on breast conservation from the extent, not from the word "calcifications."[[x]]</p>`}]},
 {g:"練習",id:"quiz",t:"案例練習",b:[`<p>影像是電腦模擬的示意圖，用來練習描述與決定下一步。<span id="score"></span></p>`,{quiz:[
 {h:"52 歲，篩檢",s:"這顆腫塊怎麼描述最正確？",im:[{c:"左側 CC",tag:"L CC",dens:"b",seed:8,find:[{k:"mass",x:108,y:132,a:15,shape:"irregular",margin:"spiculated",den:"high"}]}],o:["Oval、circumscribed、equal density","Irregular、spiculated、high density","Round、obscured、low density","Focal asymmetry"],a:1,x:"不規則、有毛刺、密度高。篩檢先給 BI-RADS 0 召回；完成檢查後以切片證實。毛刺邊緣的 PPV 約 81%。 [[9648759]]"},
 {h:"47 歲，召回做放大攝影",s:"形態與分布最該懷疑什麼？",im:[{c:"放大攝影",fn:"mag",type:"linear",dist:"linear",seed:6}],o:["皮膚鈣化，不用處理","血管鈣化，BI-RADS 2","DCIS，切片","Oil cyst"],a:2,x:"細線狀、有分枝、沿一條線排列，像填在乳管裡。這種形態的合併惡性率是 78%。 [[22923222]]"},

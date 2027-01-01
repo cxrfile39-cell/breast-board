@@ -128,14 +128,14 @@ const PAGE={mod:"us",ch:[
 ["哺乳","不要因為哺乳延後檢查，切片也可以做 [[41885663]]"],
 ["乳頭分泌物","自發、單側、單孔、血性或清水樣，屬於可疑 [[29307929]]"],
 ["男性","多半是男性女乳症（gynecomastia）；有乳頭分泌物一定要做影像 [[32072386 40412845]]"]]}]},
-{id:"rep",t:"報告範本",b:[
-`<p>一個可疑腫塊的寫法。依序寫位置、大小、描述詞、相關發現、腋下、分類與建議。[[x]]</p>`,
+{id:"rep",en:1,t:"Report template",b:[
+`<p>A suspicious mass. Report in this order: location, size, descriptors, associated findings, axilla, assessment, recommendation.[[x]]</p>`,
 `<div class="rep">Right breast, 10 o'clock, 4 cm from the nipple: 14 × 11 × 12 mm irregular, hypoechoic mass, nonparallel orientation, spiculated margin, posterior shadowing. Internal vascularity is present. The finding corresponds to the mass on mammography.
 Right axilla: one level I lymph node with focal cortical thickening of 5 mm and partial loss of the fatty hilum.
 
 Assessment: BI-RADS 5, highly suggestive of malignancy.
 Recommendation: US-guided core needle biopsy of the mass, and FNA or core biopsy of the axillary node.</div>`,
-{v:`<p>BI-RADS 4 或 5 的病人離開前，確認切片已排定，或已直接通知開單醫師，並在報告寫下通知的時間與對象。[[x]]</p>`}]},
+{v:`<p>Before a patient with BI-RADS 4 or 5 leaves, confirm that the biopsy is scheduled or that the referring physician has been notified directly. Record the time and the person notified in the report.[[x]]</p>`}]},
 {g:"練習",id:"quiz",t:"案例練習",b:[`<p>影像是電腦模擬的示意圖，用來練習描述與決定下一步。<span id="score"></span></p>`,{quiz:[
 {h:"45 歲，篩檢發現",s:"最合適的判斷是什麼？",im:[{c:"B-mode",scene:"mass",echo:"anechoic",post:"enh",a:6,b:4.6,seed:3}],o:["Simple cyst，BI-RADS 2","Complicated cyst，BI-RADS 3","實質腫塊，BI-RADS 4A","需要 MRI"],a:0,x:"無回音、邊緣清楚、看不出壁厚、後方增強，是 simple cyst。不痛就不需要處理。 [[20868895]]"},
 {h:"52 歲，新摸到腫塊",s:"這顆腫塊的描述，哪一組正確？",im:[{c:"B-mode",scene:"mass",echo:"hypo",shape:"irregular",margin:"spiculated",post:"shadow",a:4.6,b:6.2,cy:16,seed:9}],o:["Oval、parallel、circumscribed","Irregular、nonparallel、spiculated、posterior shadowing","Round、parallel、indistinct","Irregular、parallel、posterior enhancement"],a:1,x:"高大於寬是 nonparallel，邊緣有放射狀的線，後方變暗。這些都是可疑徵象，切片若是良性也要當作 discordant。 [[15788607 29169231]]"},

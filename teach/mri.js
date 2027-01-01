@@ -111,7 +111,7 @@ const PAGE={mod:"mr",ch:[
 {id:"imp",t:"植入物（implant）",b:[
 {c:"41711626",th:["情況","首選"],tr:[["矽膠，沒有症狀","術後 5–6 年開始，每 2–3 年做超音波或不顯影 MRI（FDA）"],["矽膠，懷疑破裂","不顯影 MRI"],["生理食鹽水，懷疑破裂","超音波"],["懷疑植入物相關惡性腫瘤","超音波，或顯影前後 MRI"]]},
 `<p>要找癌症一定要打顯影劑；只看破裂則不用。申請單沒有寫清楚時，先打電話問。[[x]]</p>`]},
-{id:"rep",t:"報告範本",b:[
+{id:"rep",en:1,t:"Report template",b:[
 `<div class="rep">Clinical: Biopsy-proven left breast cancer, preoperative staging.
 Technique: Bilateral axial T2, DWI (b = 0, 800), and dynamic contrast-enhanced T1, 0.1 mmol/kg. Adequate quality.
 Composition: Heterogeneous fibroglandular tissue. BPE: mild, symmetric.
@@ -122,7 +122,7 @@ Right breast: no suspicious enhancement.
 Nodes: one left level I node with 6 mm cortex.
 
 Assessment: Left BI-RADS 6 (mass) and BI-RADS 4 (NME). Right BI-RADS 1.
-Recommendation: If breast conservation is planned, sample the anterior end of the NME. Axillary US with node biopsy.</div>`,`<p>[[x]]</p>`]},
+Recommendation: If breast conservation is planned, sample the anterior end of the NME. Axillary US with node biopsy.</div>`,`<p>Order: clinical information, technique, composition and BPE, findings by breast, nodes, assessment, recommendation. [[x]]</p>`]},
 {g:"練習",id:"quiz",t:"案例練習",b:[`<p>影像是電腦模擬的示意圖。左為早期相減影像，右為 T2 或延遲相，只畫出單側乳房。<span id="score"></span></p>`,{quiz:[
 {h:"27 歲，摸到腫塊",s:"邊緣清楚、有 dark internal septations、persistent、T2 亮、ADC 2.1。最可能？",im:[{c:"早期相減",kind:"sub",t:1.5,internal:"septa",curve:"persistent",shape:"lobulated",seed:5},{c:"T2",kind:"t2",internal:"septa",t2:"high",shape:"lobulated",seed:5}],o:["Fibroadenoma","侵襲癌","膿瘍","Fat necrosis"],a:0,x:"邊緣清楚、無毛刺、persistent，Kaiser score 是 1。 [[29616496 19197974]]"},
 {h:"48 歲，乳癌分期",s:"Spiculated、thick rim、washout、周圍水腫。下一步？",im:[{c:"早期相減",kind:"sub",t:1.5,shape:"irregular",margin:"spiculated",internal:"rim",curve:"washout",a:20,b:18,seed:8},{c:"T2",kind:"t2",shape:"irregular",margin:"spiculated",t2:"iso",edema:true,a:20,b:18,seed:8}],o:["BI-RADS 3，6 個月後追蹤","ADC 偏高就降級","切片；若病理是良性，視為 discordant","先等下次月經週期重做"],a:2,x:"有毛刺、washout、有水腫，Kaiser score 11。這種影像不能接受良性切片結果。 [[29616496]]"},

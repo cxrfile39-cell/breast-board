@@ -13,14 +13,14 @@ const an=(h,seen=new Set(),ab)=>{let dep=0;return String(h).split(/(<[^>]+>|\s*\
 /* 縮寫的已出現紀錄：基本內文不能靠進階段落（可能被隱藏）裡補過的 */
 const AB=()=>{const b=new Set(),x=new Set();return{base:{has:k=>b.has(k),add:k=>b.add(k)},deep:{has:k=>b.has(k)||x.has(k),add:k=>x.add(k)}}};let ab=AB();
 const LV={f:"Fellow 進階",v:"年輕 VS 臨床決策"};
-const block=b=>{ if(typeof b==="string")return cite(/class="(mp|rep)"/.test(b)?b:an(b,undefined,ab.base));
- if(b.f||b.v){const k=b.f?"f":"v";return`<div class="L ${k}"><em>${LV[k]}</em>${cite(an(b[k],undefined,ab.deep))}</div>`}
+let EN=0;const block=b=>{ if(typeof b==="string")return cite(EN||/class="(mp|rep)"/.test(b)?b:an(b,undefined,ab.base));
+ if(b.f||b.v){const k=b.f?"f":"v";return`<div class="L ${k}"><em>${EN?{f:"Fellow: advanced",v:"Young VS: clinical decision"}[k]:LV[k]}</em>${cite(EN?b[k]:an(b[k],undefined,ab.deep))}</div>`}
  if(b.th){const sn=new Set(),tb=new Set(),o=ab.base,ta={has:k=>tb.has(k),add:k=>{tb.add(k);o.add(k)}},th=b.th.map(x=>an(x,sn,ta)),tr=b.tr.map(r=>r.map((c,i)=>an(c,sn,ta)+(b.c&&i===r.length-1&&!r.join("").includes("[[")?" [["+b.c+"]]":"")));b={th,tr};return`<div class="tw"><table class="cd"><thead><tr>${b.th.map(x=>`<th>${cite(x)}</th>`).join("")}</tr></thead><tbody>${b.tr.map(r=>`<tr>${r.map((c,i)=>`<td data-h="${E(b.th[i].replace(/\s*\[\[[^\]]*\]\]|<[^>]+>/g,""))}">${cite(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`}
  if(b.lab)return`<div class="lab" data-lab="${b.lab}"></div>`;
  if(b.quiz)return b.quiz.map((q,i)=>{const qa=new Set();return`<div class="q" data-q="${i}"><div class="h">第 ${i+1} 題　${cite(an(q.h,undefined,qa))}</div><div class="two"><div>${q.im?`<div class="${q.im.length>1?"im":""}">${q.im.map((m,j)=>`<figure style="margin:0"><canvas data-i="${i}" data-j="${j}" width="300" height="${m.fn==="mag"?300:{us:240,mr:260,mg:360}[PAGE.mod]}"></canvas><figcaption class="cap">${E(an(m.c,undefined,qa))}</figcaption></figure>`).join("")}</div>`:""}</div><div><p style="margin-top:0">${cite(an(q.s,undefined,qa))}</p><div class="op">${q.o.map((o,j)=>`<button type="button" data-o="${j}">${E(an(o,undefined,qa))}</button>`).join("")}</div><div class="ex" hidden>${cite(an(q.x,undefined,qa))}</div></div></div></div>`}).join("");
  return""};
 const labRefs=JSON.stringify(Object.values(PAGE.labs).map(l=>l.refs||[]));let g="",toc="",jump="";
-$("#m").insertAdjacentHTML("beforeend",PAGE.ch.map(c=>{ab=AB();if(c.g){toc+=(`<b>${c.g}</b>`);jump+=(g?"</optgroup>":"")+`<optgroup label="${c.g}">`;g=c.g}toc+=`<a href="#${c.id}">${c.t}</a>`;jump+=`<option value="${c.id}">${c.t}</option>`;return`<section class="ch" id="${c.id}"><h2>${an(c.t)}</h2>${c.b.map(block).join("")}</section>`}).join(""));
+$("#m").insertAdjacentHTML("beforeend",PAGE.ch.map(c=>{ab=AB();EN=c.en;if(c.g){toc+=(`<b>${c.g}</b>`);jump+=(g?"</optgroup>":"")+`<optgroup label="${c.g}">`;g=c.g}toc+=`<a href="#${c.id}">${c.t}</a>`;jump+=`<option value="${c.id}">${c.t}</option>`;return`<section class="ch" id="${c.id}"><h2>${EN?c.t:an(c.t)}</h2>${EN?c.b.map(block).join("").replace(/>編</g,">Ed.<"):c.b.map(block).join("")}</section>`}).join(""));
 JSON.parse(labRefs).flat().forEach(num);
 $("#m").insertAdjacentHTML("beforeend",`<section class="ch" id="refs"><h2>參考文獻</h2><p class="sm">「全文」與「摘要」是撰寫時實際讀到的範圍。標「編」的句子是編者整理的操作經驗或說明，沒有直接文獻。</p><ol class="refs">${order.map(k=>{const r=REFS[k];return`<li id="r-${k}"><a href="${r.u||"https://pubmed.ncbi.nlm.nih.gov/"+k+"/"}" target="_blank" rel="noopener">${E(r.t)}</a> ${E(r.s)}${r.lv?`（${r.lv}）`:""}</li>`}).join("")}</ol></section>`);
 $("#toc").innerHTML=toc+'<b>其他</b><a href="#refs">參考文獻</a>';$("#jump").innerHTML=jump+'</optgroup><option value="refs">參考文獻</option>';
@@ -35,7 +35,7 @@ const open=(el,h)=>{from=el;pop.innerHTML=`<div>${h}</div><button type="button" 
  pop.querySelector("button").focus({preventScroll:true})};
 addEventListener("click",e=>{const a=e.target.closest("button.rf"),x=e.target.closest("sup.x");
  if(a){e.preventDefault();if(from===a)return shut();const s=a.closest("sup");open(a,[...s.querySelectorAll(".rf")].map(l=>{const k=l.dataset.r,r=REFS[k];return`<p><b>${l.textContent}</b> ${E(r.t)}<br><span>${E(r.s)}${r.lv?`（${r.lv}）`:""}</span><br><a href="${r.u||"https://pubmed.ncbi.nlm.nih.gov/"+k+"/"}" target="_blank" rel="noopener">${r.u?"開啟原文網站":"開啟 PubMed"} ↗</a></p>`}).join(""))}
- else if(x)open(x,"<p><b>編</b> 編者整理的操作經驗或說明，沒有直接文獻。</p>");
+ else if(x)open(x,x.textContent==="Ed."?"<p><b>Ed.</b> Editor's practical advice; no direct reference.</p>":"<p><b>編</b> 編者整理的操作經驗或說明，沒有直接文獻。</p>");
  else if(!pop.hidden&&(e.target.closest("#cp button")||!e.target.closest("#cp")))shut(!!e.target.closest("#cp button"))});
 addEventListener("keydown",e=>{if(e.key==="Escape")shut(1)});if(innerWidth>700)addEventListener("scroll",()=>shut(),{passive:true});
 /* 程度 */
