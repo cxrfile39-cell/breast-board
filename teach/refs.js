@@ -244,6 +244,11 @@ const REFS={
 "s": "Park et al. Korean J Radiol 2021;22:677-687",
 "lv": "全文"
 },
+"33650905": {
+"t": "Contrast-enhanced Mammography: State of the Art",
+"s": "Jochelson et al. Radiology 2021;299:36-48",
+"lv": "全文節錄"
+},
 "33743143": {
 "t": "Radial Scar: a management dilemma",
 "s": "Trombadori et al. Radiol Med 2021;126:774-785",
@@ -294,6 +299,11 @@ const REFS={
 "s": "Ido et al. BMC Med Imaging 2023;23:2",
 "lv": "全文"
 },
+"36605487": {
+"t": "Comparing the Diagnostic Performance of Contrast-Enhanced Mammography and Breast MRI: a Systematic Review and Meta-Analysis",
+"s": "Neeter et al. J Cancer 2023;14:174-182",
+"lv": "摘要"
+},
 "36801992": {
 "t": "Magnetic resonance imaging diagnosis of non-mass enhancement of the breast",
 "s": "Kubota et al. J Med Ultrason (2001) 2023;50:361-366",
@@ -332,6 +342,11 @@ const REFS={
 "38238012": {
 "t": "Beyond BI-RADS: Nonmass Abnormalities on Breast Ultrasound",
 "s": "Tsunoda et al. Korean J Radiol 2024;25:134-145",
+"lv": "全文"
+},
+"38332410": {
+"t": "Contrast-enhanced mammography BI-RADS: a case-based approach to radiology reporting",
+"s": "Nicosia et al. Insights Imaging 2024;15:37",
 "lv": "全文"
 },
 "38656711": {
@@ -379,6 +394,11 @@ const REFS={
 "s": "van Grinsven et al. Radiology 2025;315:e241233",
 "lv": "摘要"
 },
+"40412427": {
+"t": "Comparison of supplemental breast cancer imaging techniques-interim results from the BRAID randomised controlled trial",
+"s": "Gilbert et al. Lancet 2025;405:1935-1944",
+"lv": "摘要"
+},
 "40412845": {
 "t": "A radiological review of male nipple discharge",
 "s": "Azcona Sáenz et al. Radiologia (Engl Ed) 2025;67:319-330",
@@ -404,6 +424,16 @@ const REFS={
 "s": "Ferre et al. Acad Radiol 2025;32:6601-6611",
 "lv": "摘要"
 },
+"41146388": {
+"t": "Contrast-Enhanced Mammography: Advances, Challenges, and Case-Based Insights",
+"s": "Nissan et al. Korean J Radiol 2025;26:1022-1031",
+"lv": "全文"
+},
+"41284217": {
+"t": "Contrast-enhanced mammography-guided biopsy: principles, challenges, and opportunities",
+"s": "Alcantara et al. Insights Imaging 2025;16:262",
+"lv": "全文"
+},
 "41491375": {
 "t": "Why we still miss breast cancers: strategies for improving mammography interpretation",
 "s": "Chotai et al. Insights Imaging 2026;17:8",
@@ -412,6 +442,11 @@ const REFS={
 "41553473": {
 "t": "Vacuum-assisted breast biopsy vs core needle biopsy: a systematic review and meta-analysis",
 "s": "Sharma et al. Eur Radiol 2026;36:4449-4466",
+"lv": "全文"
+},
+"41669454": {
+"t": "Revealing artifacts in contrast-enhanced mammography: prevalence and implications for diagnostic accuracy",
+"s": "Colarieti et al. Quant Imaging Med Surg 2026;16:175",
 "lv": "全文"
 },
 "41711626": {
@@ -424,6 +459,11 @@ const REFS={
 "s": "Expert Panel on Breast Imaging et al. J Am Coll Radiol 2026;23:1768-1785",
 "lv": "摘要"
 },
+"42065648": {
+"t": "Interval Cancers after Negative Screening Contrast-enhanced Mammography",
+"s": "Amir et al. Radiol Imaging Cancer 2026;8:e250559",
+"lv": "摘要"
+},
 "42190471": {
 "t": "Ultrasound correlation modifies malignancy risk of architectural distortion on digital mammography and tomosynthesis: A systematic review and meta-analysis",
 "s": "Ferre et al. Clin Imaging 2026;136:110840",
@@ -434,9 +474,19 @@ const REFS={
 "s": "Schiavone et al. Cancers (Basel) 2026;18",
 "lv": "摘要"
 },
+"42287363": {
+"t": "Clinical significance of lesion conspicuity on contrast-enhanced mammography",
+"s": "Amir et al. Eur Radiol 2026;36:7864-7873",
+"lv": "全文"
+},
 "42301480": {
 "t": "European consensus on pre-operative imaging in breast cancer developed jointly by EUSOBI, ESSO, ESP and ESTRO",
 "s": "Camps-Herrero et al. Eur Radiol 2026;36:7806-7816",
+"lv": "全文"
+},
+"42371243": {
+"t": "How to optimise breast cancer staging with contrast-enhanced mammography: current evidence and clinical implications",
+"s": "Bellini et al. Insights Imaging 2026;17",
 "lv": "全文"
 },
 "42388095": {
@@ -444,9 +494,24 @@ const REFS={
 "s": "Eby et al. Korean J Radiol 2026;27:621-633",
 "lv": "全文"
 },
+"42479629": {
+"t": "Contrast-Enhanced Mammography for Breast Cancer Screening: A Systematic Review and Meta-Analysis",
+"s": "Saluja et al. J Breast Imaging 2026;8:354-365",
+"lv": "摘要"
+},
 "42854706": {
 "t": "Invasive interval breast cancer rates after digital breast tomosynthesis plus synthesised mammography versus digital mammography screening (TOSYMA): 24-month follow-up of the multicentre, open-label, randomised, controlled, superiority trial",
 "s": "Weigel et al. Lancet Oncol 2026;27:1382-1392",
+"lv": "摘要"
+},
+"42975301": {
+"t": "Added Value of Preoperative Contrast Enhanced Mammography in Staging of Malignant Breast Lesions (PROCEM): A Randomized Controlled Trial",
+"s": "Gardfjell et al. Radiology 2026;321:e260857",
+"lv": "摘要"
+},
+"43137774": {
+"t": "Contrast-enhanced mammography (CEM): recommendations from the European Society of Breast Imaging (EUSOBI)",
+"s": "van Nijnatten et al. Eur Radiol 2026",
 "lv": "摘要"
 },
 "7784555": {
